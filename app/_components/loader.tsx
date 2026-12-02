@@ -28,6 +28,8 @@ export function Loader() {
 
       mm.add(MQ.motion, () => {
         setScrollLocked(true);
+        // read by the pointer trail, which stays off until the curtain lifts
+        document.documentElement.setAttribute("data-loading", "");
         const count = root.current!.querySelector("[data-count-out]")!;
         const counter = { v: 0 };
         const tl = gsap.timeline({
@@ -78,10 +80,16 @@ export function Loader() {
             "out+=0.35",
           )
           .addLabel("reveal", "out+=0.75")
-          .add(() => setScrollLocked(false), "reveal+=0.4");
+          .add(() => {
+            setScrollLocked(false);
+            document.documentElement.removeAttribute("data-loading");
+          }, "reveal+=0.4");
 
         playIntro(tl);
-        return () => setScrollLocked(false);
+        return () => {
+          setScrollLocked(false);
+          document.documentElement.removeAttribute("data-loading");
+        };
       });
     },
     { scope: root },

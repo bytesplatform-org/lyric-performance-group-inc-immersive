@@ -15,6 +15,7 @@ import {
   Stats,
 } from "./_components/sections";
 import { SmoothScroll } from "./_components/smooth-scroll";
+import { Trail } from "./_components/trail";
 
 // Runs before anything paints: a reload always opens at the top of the page.
 const scrollTop = `history.scrollRestoration="manual";window.scrollTo(0,0);`;
@@ -28,6 +29,7 @@ export default function Home() {
       </noscript>
       <SmoothScroll />
       <Interactions />
+      <Trail />
       <Loader />
       <Nav />
       <main>
