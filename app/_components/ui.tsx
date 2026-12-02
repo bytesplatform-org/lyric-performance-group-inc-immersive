@@ -43,6 +43,19 @@ export function Asterisk({ className = "" }: { className?: string }) {
   );
 }
 
+/* A clipboard with a tick: work assigned and checked off on the shift. */
+export function Clipboard({ className = "" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden className={className}>
+      <g stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M9 4H7a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2" />
+        <rect x="9" y="2.5" width="6" height="3.5" rx="1" />
+        <path d="m8.5 13.5 2.5 2.5 4.5-5" />
+      </g>
+    </svg>
+  );
+}
+
 /* A word or phrase set in a pill. The background is scaled in by the reveal. */
 export function Mark({ children, dark = false }: { children: ReactNode; dark?: boolean }) {
   return (

@@ -9,7 +9,7 @@ import { GlowCanvas } from "./glow-canvas";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { Marquee } from "./marquee";
 import { useReveal } from "./reveal";
-import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Logo, Mark, Spark } from "./ui";
+import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Clipboard, Logo, Mark, Spark } from "./ui";
 
 /* ----------------------------------------------------------------- ribbons */
 
@@ -327,7 +327,7 @@ export function HowItRuns() {
                 </span>
               )}
               {step.kind === "field" && (
-                <Asterisk className="spin-slower pointer-events-none absolute right-7 bottom-24 size-20 text-white/10" />
+                <Clipboard className="pointer-events-none absolute top-6 right-6 size-10 text-white/30 transition-colors duration-500 group-hover:text-ember" />
               )}
               <div className="relative">
                 <p
