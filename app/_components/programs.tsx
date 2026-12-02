@@ -11,11 +11,12 @@ import { ArrowSwap, Button, Mark, Spark } from "./ui";
 
 const all = [leader, ...programs];
 
+// Stock photos from Unsplash (free licence), standing in for client photos.
 const photos = [
-  { src: "/images/programs/leader.jpg", alt: "A machine operator smiling at her station on a production line" },
-  { src: "/images/programs/manager.jpg", alt: "Two supervisors in hard hats shaking hands on a job site" },
-  { src: "/images/programs/safety.jpg", alt: "A maintenance worker in coveralls standing in a sunlit workshop" },
-  { src: "/images/programs/performance.jpg", alt: "Assembly workers at a long production bench" },
+  { src: "/images/programs/leader-coach.jpg", alt: "A supervisor going over paperwork with a team member in a plant aisle" },
+  { src: "/images/programs/manager-walk.jpg", alt: "A manager and a team member walking an aisle of warehouse racking together" },
+  { src: "/images/programs/safety-briefing.jpg", alt: "A leader in a high-visibility vest briefing a crew in safety gear" },
+  { src: "/images/programs/performance-floor.jpg", alt: "A manager explaining the operation from a walkway above the production floor" },
 ];
 
 const AUTO_MS = 6000;

@@ -401,19 +401,37 @@ export function Heritage() {
             </p>
           </div>
 
-          <div data-fade className="relative mt-12">
-            <GLPhoto
-              photos={[
-                {
-                  src: "/images/navy-to-business.png",
-                  alt: "A U.S. Navy sailor and a business leader standing back to back, a ship on one side and an office on the other",
-                },
-              ]}
-              sizes="(min-width: 1240px) 1240px, 100vw"
-              className="aspect-[16/9] rounded-[28px] sm:aspect-[3/1]"
-            />
-            <div className="absolute -bottom-8 left-4 hidden sm:block lg:left-10">
-              <CircleBadge text="From the deck • to the plant floor • " href="/about" label="About the firm" className="bg-ink text-white" />
+          <div className="relative mt-12 grid gap-4 sm:grid-cols-2">
+            {[
+              {
+                src: "/images/navy-chief.jpg",
+                alt: "A U.S. Navy senior chief in dress whites standing at parade rest beside his ship",
+                label: "Learned in the Navy",
+              },
+              {
+                src: "/images/plant-leaders.jpg",
+                alt: "Two men in hard hats and high-visibility vests going over a tablet together in a plant",
+                label: "Used on the plant floor",
+              },
+            ].map((panel) => (
+              <figure key={panel.src} data-fade className="relative">
+                <GLPhoto
+                  photos={[{ src: panel.src, alt: panel.alt }]}
+                  sizes="(min-width: 640px) 50vw, 100vw"
+                  className="aspect-[4/3] rounded-[28px] lg:aspect-[8/7]"
+                />
+                <figcaption className="absolute bottom-4 left-4 rounded-full bg-ember px-4 py-2 text-sm font-bold text-ink">
+                  {panel.label}
+                </figcaption>
+              </figure>
+            ))}
+            <div className="pointer-events-none absolute top-1/2 left-1/2 hidden -translate-x-1/2 -translate-y-1/2 sm:block">
+              <CircleBadge
+                text="From the deck • to the plant floor • "
+                href="/about"
+                label="About the firm"
+                className="pointer-events-auto bg-ink text-white"
+              />
             </div>
           </div>
 
