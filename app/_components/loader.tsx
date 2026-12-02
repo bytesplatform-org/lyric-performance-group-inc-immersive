@@ -1,110 +1,124 @@
 "use client";
 
 import { useRef } from "react";
-import { gsap, ScrollTrigger, useGSAP, MQ } from "./gsap";
+import { gsap, useGSAP, MQ } from "./gsap";
 import { playIntro } from "./intro";
 import { setScrollLocked } from "./smooth-scroll";
+import { Spark } from "./ui";
+
+const words = ["Lead yourself", "Lead people", "Lead the mission"];
 
 /**
- * Opening: the firm's name over a hairline that fills once, then the name
- * slips away and the panel lifts off the hero.
+ * Opening curtain: a counter runs to 100 while the three Frontline Leader
+ * pillars flick past, then the ink panel and an ember panel behind it lift
+ * away on a curve and hand the clock to the hero.
  */
 export function Loader() {
   const root = useRef<HTMLDivElement>(null);
 
   useGSAP(
     () => {
-      const el = root.current;
-      if (!el) return;
-      const done = () => {
-        el.style.display = "none";
-        setScrollLocked(false);
-        ScrollTrigger.refresh();
-      };
+      const mm = gsap.matchMedia();
 
-      if (window.matchMedia(MQ.reduce).matches) {
-        const tl = gsap.timeline({ onComplete: done });
-        tl.set(el, { autoAlpha: 0 }).addLabel("reveal", 0);
+      mm.add(MQ.reduce, () => {
+        const tl = gsap.timeline();
+        tl.to(root.current, { autoAlpha: 0, duration: 0.4 }).addLabel("reveal", 0);
         playIntro(tl);
-        return;
-      }
+      });
 
-      const lock = requestAnimationFrame(() => setScrollLocked(true));
-      const lines = el.querySelectorAll("[data-line]");
-
-      gsap
-        .timeline({
+      mm.add(MQ.motion, () => {
+        setScrollLocked(true);
+        const count = root.current!.querySelector("[data-count-out]")!;
+        const counter = { v: 0 };
+        const tl = gsap.timeline({
+          defaults: { ease: "expo.inOut" },
           onComplete: () => {
-            const tl = gsap.timeline({ onComplete: done });
-            tl.to(lines, {
-              yPercent: -110,
-              duration: 0.6,
-              ease: "power3.in",
-              stagger: 0.06,
-            })
-              .to(
-                el.querySelector("[data-track]"),
-                { autoAlpha: 0, duration: 0.3 },
-                0,
-              )
-              .to(
-                el,
-                { yPercent: -100, duration: 1.1, ease: "expo.inOut" },
-                0.35,
-              )
-              .addLabel("reveal", 0.85);
-            playIntro(tl);
+            gsap.set(root.current, { display: "none" });
           },
-        })
-        .from(lines, {
-          yPercent: 110,
-          duration: 0.9,
-          ease: "expo.out",
-          stagger: 0.08,
-        })
-        .fromTo(
-          el.querySelector("[data-bar]"),
-          { scaleX: 0 },
-          { scaleX: 1, duration: 1.3, ease: "power2.inOut" },
-          0.15,
-        );
-      return () => cancelAnimationFrame(lock);
+        });
+
+        tl.from("[data-loader-logo]", { yPercent: 120, duration: 0.9, ease: "expo.out" }, 0)
+          .to(
+            counter,
+            {
+              v: 100,
+              duration: 1.9,
+              ease: "power2.inOut",
+              onUpdate: () => {
+                count.textContent = String(Math.round(counter.v)).padStart(3, "0");
+              },
+            },
+            0.1,
+          )
+          .to("[data-loader-bar]", { scaleX: 1, duration: 1.9, ease: "power2.inOut" }, 0.1);
+
+        // pillars flick through strictly one after another: each leaves before the next arrives
+        const pillars = gsap.utils.toArray<HTMLElement>("[data-loader-word]");
+        gsap.set(pillars, { yPercent: 110, autoAlpha: 1 });
+        const flick = gsap.timeline();
+        pillars.forEach((word, i) => {
+          flick.to(word, { yPercent: 0, duration: 0.42, ease: "expo.out" });
+          if (i < pillars.length - 1) {
+            flick.to(word, { yPercent: -110, duration: 0.3, ease: "expo.in" }, "+=0.12");
+          }
+        });
+        tl.add(flick, 0.15);
+
+        tl.addLabel("out", ">-0.05")
+          .to("[data-loader-inner]", { yPercent: -30, opacity: 0, duration: 0.7, ease: "expo.in" }, "out")
+          .to(
+            "[data-loader-panel]",
+            {
+              yPercent: -100,
+              borderBottomLeftRadius: "50% 18vh",
+              borderBottomRightRadius: "50% 18vh",
+              duration: 1.1,
+              stagger: { each: 0.12, from: "end" },
+            },
+            "out+=0.35",
+          )
+          .addLabel("reveal", "out+=0.75")
+          .add(() => setScrollLocked(false), "reveal+=0.4");
+
+        playIntro(tl);
+        return () => setScrollLocked(false);
+      });
     },
     { scope: root },
   );
 
   return (
-    <div
-      ref={root}
-      aria-hidden="true"
-      className="h2-loader fixed inset-0 z-[100] flex items-center justify-center bg-abyss px-6 text-white"
-    >
-      <div className="w-full max-w-[340px]">
-        <p className="overflow-hidden">
-          <span
-            data-line
-            className="block text-[22px] leading-8 font-medium tracking-[-0.02em]"
-          >
+    <div ref={root} className="loader fixed inset-0 z-[100]" aria-hidden>
+      {/* ember panel sits behind and leaves second */}
+      <div data-loader-panel className="absolute inset-0 bg-ember" />
+      <div data-loader-panel className="absolute inset-0 bg-ink" />
+      <div data-loader-inner className="absolute inset-0 flex flex-col justify-between p-6 text-white sm:p-10">
+        <div className="overflow-hidden">
+          <div data-loader-logo className="flex items-center gap-3 text-sm font-semibold">
+            <Spark className="size-4 text-ember twinkle" />
             Lyric Performance Group
-          </span>
-        </p>
-        <p className="overflow-hidden">
-          <span
-            data-line
-            className="h2-serif block text-xl leading-7 text-ember"
-          >
-            Frontline 360
-          </span>
-        </p>
-        <span
-          data-track
-          className="mt-6 block h-px w-full overflow-hidden bg-white/15"
-        >
-          <span
-            data-bar
-            className="block h-full w-full origin-left scale-x-0 bg-white"
-          />
-        </span>
+          </div>
+        </div>
+
+        <div className="relative h-[1.1em] overflow-hidden text-[clamp(2.6rem,8vw,7.5rem)] leading-none font-semibold tracking-[-0.04em]">
+          {words.map((w) => (
+            <span key={w} data-loader-word className="invisible absolute inset-0">
+              {w}
+            </span>
+          ))}
+        </div>
+
+        <div>
+          <div className="mb-4 flex items-end justify-between">
+            <span className="text-sm text-ash">Frontline 360™</span>
+            <span data-count-out className="wide text-[clamp(3rem,9vw,8rem)] leading-[0.8] font-extrabold text-ember tabular-nums">
+              000
+            </span>
+          </div>
+          <div className="h-px w-full bg-white/15">
+            <div data-loader-bar className="h-full origin-left scale-x-0 bg-ember" />
+          </div>
+        </div>
       </div>
     </div>
   );

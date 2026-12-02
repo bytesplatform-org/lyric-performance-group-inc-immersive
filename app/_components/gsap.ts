@@ -21,6 +21,8 @@ export const MQ = {
   reduce: "(prefers-reduced-motion: reduce)",
   desktopMotion: "(prefers-reduced-motion: no-preference) and (min-width: 1024px)",
   mobileMotion: "(prefers-reduced-motion: no-preference) and (max-width: 1023.98px)",
+  /** a mouse or trackpad, not a touch screen */
+  finePointer: "(hover: hover) and (pointer: fine)",
 } as const;
 
 export { gsap, ScrollTrigger, SplitText, useGSAP };

@@ -1,94 +1,418 @@
 @import "tailwindcss";
 
 /*
-  Paper and mist for the light sections, navy and abyss for the dark ones,
-  and one accent: ember.
+  A dark ink page with one accent, ember. Light sections use fog and peach.
+  Everything is set in Archivo; `.wide` pushes its width axis out for the
+  big marquee lines.
 */
 @theme inline {
-  --color-paper: #f7f4ee;
+  --color-ink: #080c14;
+  --color-coal: #0f1522;
+  --color-slate: #171f31;
+  --color-line: #263046;
+  --color-ash: #9ba5b8;
 
   --color-ember: #f0782a;
-
+  --color-ember-2: #ffa25e;
+  --color-peach: #fdeadb;
+  --color-fog: #f1f2f4;
   --color-navy: #12213a;
-  --color-navy-2: #536079;
+  --color-navy-2: #55617a;
   --color-mist: #f3f2ee;
-  --color-abyss: #0a1322;
 
   --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-back: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 html {
-  scroll-behavior: smooth;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+  background: var(--color-ink);
 }
 
 body {
-  background: var(--color-paper);
-  color: var(--color-navy);
+  background: var(--color-ink);
+  color: #fff;
+  overflow-x: clip;
+}
+
+::selection {
+  background: var(--color-ember);
+  color: var(--color-ink);
 }
 
 :focus-visible {
   outline: 2px solid var(--color-ember);
-  outline-offset: 2px;
+  outline-offset: 3px;
+  border-radius: 6px;
 }
 
-
-/* The one accent voice: an italic serif word inside the grotesque headlines. */
-.h2-serif {
-  font-family: var(--font-h2-serif), ui-serif, Georgia, serif;
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
+.light :focus-visible {
+  outline-color: var(--color-navy);
 }
 
-/* Lenis drives scrolling, so native smooth scroll must stay off. */
-html.lenis {
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
   scroll-behavior: auto !important;
 }
-html.lenis.lenis-stopped {
-  overflow: clip;
+.lenis.lenis-stopped {
+  overflow: hidden;
 }
 
-/* The hero wordmark: the site grotesque at its condensed width. */
-.h2-display {
-  font-family: var(--font-h2), var(--font-archivo), ui-sans-serif, sans-serif;
-  font-stretch: 62%;
-  font-weight: 700;
-  line-height: 0.88;
-  text-transform: uppercase;
+/* ------------------------------------------------------------------ type */
+
+.wide {
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125;
 }
 
-@keyframes h2-scroll-hint {
-  0% {
-    transform: scaleY(0);
-    transform-origin: top;
+.display {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 0.98;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* A word or phrase set inside an ember pill. */
+.mark {
+  position: relative;
+  display: inline-block;
+  padding: 0 0.2em 0.04em;
+  margin: 0 0.02em;
+  color: var(--color-ink);
+  white-space: nowrap;
+  isolation: isolate;
+}
+.mark-bg {
+  position: absolute;
+  inset: 0.06em 0 0;
+  z-index: -1;
+  border-radius: 0.22em;
+  background: var(--color-ember);
+  transform-origin: 0 50%;
+}
+.mark.is-dark {
+  color: #fff;
+}
+.mark.is-dark .mark-bg {
+  background: var(--color-navy);
+}
+
+/* --------------------------------------------------------------- buttons */
+
+.btn {
+  --btn-bg: var(--color-ember);
+  --btn-fg: var(--color-ink);
+  --btn-dot: var(--color-ink);
+  --btn-dot-fg: #fff;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 0.4rem 0.4rem 0.4rem 1.4rem;
+  border-radius: 999px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  transition:
+    background-color 0.4s var(--ease-out),
+    color 0.4s var(--ease-out),
+    border-color 0.4s var(--ease-out);
+}
+.btn-light {
+  --btn-bg: #fff;
+  --btn-fg: var(--color-ink);
+  --btn-dot: var(--color-ember);
+  --btn-dot-fg: var(--color-ink);
+}
+.btn-dark {
+  --btn-bg: var(--color-ink);
+  --btn-fg: #fff;
+  --btn-dot: var(--color-ember);
+  --btn-dot-fg: var(--color-ink);
+}
+.btn-ghost {
+  --btn-bg: rgb(255 255 255 / 0.06);
+  --btn-fg: #fff;
+  --btn-dot: #fff;
+  --btn-dot-fg: var(--color-ink);
+  border: 1px solid rgb(255 255 255 / 0.18);
+  backdrop-filter: blur(10px);
+}
+.btn-ghost:hover {
+  --btn-bg: rgb(255 255 255 / 0.14);
+}
+.btn-outline {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-ink);
+  --btn-dot: var(--color-ink);
+  --btn-dot-fg: #fff;
+  border: 1px solid rgb(8 12 20 / 0.3);
+}
+.btn-outline:hover {
+  --btn-bg: rgb(8 12 20 / 0.08);
+}
+
+/* The label rolls up and a copy follows it in. */
+.btn-label {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  height: 1.35em;
+  line-height: 1.35;
+}
+.btn-label > span,
+.btn-label::after {
+  display: block;
+  height: 1.35em;
+  transition: transform 0.5s var(--ease-out);
+}
+.btn-label::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+.btn:hover .btn-label > span,
+.btn:hover .btn-label::after {
+  transform: translateY(-100%);
+}
+
+.btn-dot {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--btn-dot);
+  color: var(--btn-dot-fg);
+  transition: transform 0.5s var(--ease-back);
+}
+.btn:hover .btn-dot {
+  transform: scale(1.08);
+}
+
+/* An arrow that flies out the top-right corner and back in from bottom-left. */
+.arrow-swap {
+  position: relative;
+  display: block;
+  width: 1em;
+  height: 1em;
+  overflow: hidden;
+}
+.arrow-swap > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s var(--ease-out);
+}
+.arrow-swap > svg:last-child {
+  transform: translate(-110%, 110%);
+}
+.btn:hover .arrow-swap > svg:first-child,
+.group:hover .arrow-swap > svg:first-child {
+  transform: translate(110%, -110%);
+}
+.btn:hover .arrow-swap > svg:last-child,
+.group:hover .arrow-swap > svg:last-child {
+  transform: translate(0, 0);
+}
+
+/* ----------------------------------------------------------------- cards */
+
+/* A soft light that follows the pointer across a card. */
+.spot {
+  position: relative;
+  isolation: isolate;
+}
+.spot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: radial-gradient(
+    420px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(240 120 42 / 0.2),
+    transparent 62%
+  );
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-out);
+  pointer-events: none;
+}
+.spot:hover::before {
+  opacity: 1;
+}
+.spot-light::before {
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 50%),
+    rgb(240 120 42 / 0.16),
+    transparent 62%
+  );
+}
+
+/* The cut corner on the session cards. */
+.fold {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-bottom-left-radius: 1.1rem;
+  transition: transform 0.6s var(--ease-out);
+  transform-origin: 100% 0;
+}
+.group:hover .fold {
+  transform: scale(1.18);
+}
+
+/* Fine film grain over the darkest panels. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------- motion */
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 18s linear infinite;
+}
+.spin-slower {
+  animation: spin-slow 40s linear infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    transform: scale(1) rotate(0deg);
   }
   50% {
-    transform: scaleY(1);
-    transform-origin: top;
+    transform: scale(0.72) rotate(45deg);
   }
-  51% {
-    transform: scaleY(1);
-    transform-origin: bottom;
+}
+.twinkle {
+  animation: twinkle 4.5s ease-in-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
   }
   100% {
-    transform: scaleY(0);
-    transform-origin: bottom;
+    transform: scale(2.6);
+    opacity: 0;
   }
 }
-.h2-scroll-hint {
-  animation: h2-scroll-hint 2.2s var(--ease-out) infinite;
+.pulse-dot {
+  position: relative;
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-ember);
 }
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--color-ember);
+  animation: pulse-ring 2s var(--ease-out) infinite;
+}
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+.float-y {
+  animation: float-y 6s ease-in-out infinite;
+}
+
+/* Marquee without JavaScript or with reduced motion: a slow CSS drift. */
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+/* The pointer follower. */
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0;
+}
+.cursor-ball {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  height: 5.5rem;
+  margin: -2.75rem 0 0 -2.75rem;
+  border-radius: 999px;
+  background: var(--color-ember);
+  color: var(--color-ink);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  transform: scale(0);
+}
+
+
 @media (prefers-reduced-motion: reduce) {
-  .h2-scroll-hint {
+  .spin-slow,
+  .spin-slower,
+  .twinkle,
+  .float-y,
+  .pulse-dot::after {
     animation: none;
+  }
+  .btn-label > span,
+  .btn-label::after,
+  .arrow-swap > svg,
+  .btn-dot,
+  .fold {
+    transition: none;
   }
 }
