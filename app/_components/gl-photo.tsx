@@ -8,8 +8,8 @@ import { gsap, useGSAP, MQ } from "./gsap";
 type Photo = { src: string; alt: string };
 
 /**
- * One or more photos drawn through the photo shader: vivid colour with a
- * pool of light under the pointer, a noise-field change between photos and
+ * One or more photos drawn through the photo shader: black and white with a
+ * pool of colour under the pointer, a noise-field change between photos and
  * a little scroll parallax. The DOM images are the fallback and the source
  * of the textures.
  */
@@ -60,7 +60,7 @@ export function GLPhoto({
           },
         );
       });
-      // touch screens have no pointer to hover with, so lift the photo as it scrolls through
+      // touch screens have no pointer to hover with, so let colour in as it scrolls through
       mm.add("(hover: none)", () => {
         gsap.to(c, {
           color: 1,
@@ -95,7 +95,7 @@ export function GLPhoto({
           sizes={sizes}
           loading={photos.length > 1 ? "eager" : undefined}
           aria-hidden={i !== active}
-          className={`object-cover saturate-[1.2] contrast-[1.05] transition-opacity duration-700 ${i === active ? "opacity-100" : "opacity-0"}`}
+          className={`object-cover grayscale transition-opacity duration-700 ${i === active ? "opacity-100" : "opacity-0"}`}
         />
       ))}
       <canvas ref={canvas} className="absolute inset-0 size-full opacity-0" aria-hidden />
