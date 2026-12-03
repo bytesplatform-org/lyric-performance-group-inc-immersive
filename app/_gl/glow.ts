@@ -4,7 +4,7 @@
  * Satin: slow folds of light drifting across a panel, built from warped
  * noise with a narrow specular band running through it. The folds lean
  * toward the pointer and a soft highlight follows it. Used behind the
- * programs panel (ink), and as the ember call-to-action card.
+ * programs panel (ink), and as the navy call-to-action card with its gold sheen.
  */
 import { createProgram, draw, runScene, trackPointer } from "./core";
 
@@ -51,8 +51,8 @@ const hex = (h: string) => {
 };
 
 export const palettes = {
-  ink: { a: "#080c14", b: "#18233a", c: "#f0782a", sheen: 0.55 },
-  ember: { a: "#d95e12", b: "#f68a3c", c: "#ffe2c4", sheen: 0.75 },
+  ink: { a: "#0f3672", b: "#1d56ac", c: "#f4c457", sheen: 0.5 },
+  navy: { a: "#0b2d66", b: "#1c55aa", c: "#f6c75c", sheen: 0.42 },
 } as const;
 
 export function startGlow(

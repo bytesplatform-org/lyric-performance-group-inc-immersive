@@ -69,13 +69,13 @@ export function Mark({ children, dark = false }: { children: ReactNode; dark?: b
 type ButtonProps = {
   href: string;
   children: string;
-  tone?: "ember" | "light" | "dark" | "ghost" | "outline";
+  tone?: "gold" | "light" | "dark" | "ghost" | "outline";
   className?: string;
 } & Omit<ComponentProps<typeof Link>, "href" | "children" | "className">;
 
 /* The pill button: label that rolls on hover, arrow in a circle. */
-export function Button({ href, children, tone = "ember", className = "", ...rest }: ButtonProps) {
-  const toneClass = tone === "ember" ? "" : `btn-${tone}`;
+export function Button({ href, children, tone = "gold", className = "", ...rest }: ButtonProps) {
+  const toneClass = tone === "gold" ? "" : `btn-${tone}`;
   const external = href.startsWith("tel:") || href.startsWith("mailto:");
   const inner = (
     <>
@@ -128,7 +128,7 @@ export function CircleBadge({
           <textPath href="#badge-circle">{text}</textPath>
         </text>
       </svg>
-      <span className="grid size-16 place-items-center rounded-full bg-ember text-ink transition-transform duration-500 ease-(--ease-back) group-hover:scale-110 group-hover:rotate-45">
+      <span className="grid size-16 place-items-center rounded-full bg-gold text-ink transition-transform duration-500 ease-(--ease-back) group-hover:scale-110 group-hover:rotate-45">
         <Arrow className="size-6 rotate-90" />
       </span>
     </a>
@@ -139,7 +139,7 @@ export function CircleBadge({
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <span className="flex items-center gap-2.5">
-      <span className="grid size-9 place-items-center rounded-full bg-ember text-[0.8rem] font-extrabold tracking-tight text-ink">
+      <span className="grid size-9 place-items-center rounded-full bg-gold text-[0.8rem] font-extrabold tracking-tight text-ink">
         LP
       </span>
       <span className={`leading-none ${light ? "text-ink" : "text-white"}`}>

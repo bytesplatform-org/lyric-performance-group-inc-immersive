@@ -163,13 +163,15 @@ export function Hero() {
       >
         <div data-hero-photo className="absolute inset-0">
           <div ref={media} className="absolute inset-0">
-            <div className="absolute inset-0 grayscale contrast-125">
+            <div className="absolute inset-0 saturate-[1.15] contrast-[1.12] brightness-[1.06] hue-rotate-[22deg]">
               <Image src="/images/hero.jpg" alt="" fill preload sizes="100vw" className="object-cover" />
               <HeroVideos />
             </div>
           </div>
         </div>
-        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(8_12_20/0.55)_0%,rgb(8_12_20/0)_30%,rgb(8_12_20/0.15)_55%,rgb(8_12_20/0.92)_100%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(12_43_94/0.4)_0%,rgb(12_43_94/0)_25%,rgb(12_43_94/0)_55%,rgb(12_43_94/0.85)_100%)]" />
+        {/* Keeps the headline readable over the colour footage. */}
+        <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(12_43_94/0.5)_0%,rgb(12_43_94/0.15)_45%,rgb(12_43_94/0)_65%)]" />
 
         <div
           data-hero-content
@@ -205,7 +207,7 @@ export function Hero() {
                   data-hero-in
                   className="flex items-center gap-2 rounded-full border border-white/15 bg-ink/40 px-4 py-2 text-sm font-medium backdrop-blur-md"
                 >
-                  <Spark className="size-3 text-ember" />
+                  <Spark className="size-3 text-gold" />
                   {pillar}
                 </li>
               ))}

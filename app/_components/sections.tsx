@@ -13,7 +13,7 @@ import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Clipboard, Logo, Mark,
 
 /* ----------------------------------------------------------------- ribbons */
 
-/** Two crossing bands under the hero: the programs in ember, the facts in white. */
+/** Two crossing bands under the hero: the programs in gold, the facts in white. */
 export function Ribbons() {
   const names = [leader.name, ...programs.map((p) => p.name)];
   return (
@@ -23,12 +23,12 @@ export function Ribbons() {
           {facts.map((f) => (
             <span key={f} className="flex items-center gap-6 pr-6 text-base font-semibold whitespace-nowrap sm:text-lg">
               {f}
-              <Spark className="size-4 text-ember" />
+              <Spark className="size-4 text-gold" />
             </span>
           ))}
         </Marquee>
       </div>
-      <div className="relative -rotate-[2.5deg] bg-ember py-4 text-ink shadow-[0_20px_60px_-20px_rgb(240_120_42/0.6)] sm:py-5">
+      <div className="relative -rotate-[2.5deg] bg-gold py-4 text-ink shadow-[0_20px_60px_-20px_rgb(201_165_90/0.45)] sm:py-5">
         <Marquee speed={36}>
           {names.map((n) => (
             <span
@@ -71,10 +71,10 @@ export function Stats() {
             <p className="wide flex items-baseline text-[clamp(2.6rem,5vw,4.4rem)] leading-none font-extrabold tracking-[-0.04em]">
               {s.before && <span className="mr-2 text-[0.45em] font-bold text-white/60">{s.before.trim()}</span>}
               <span data-count={s.value}>{s.value}</span>
-              {s.after && <span className="text-ember">{s.after}</span>}
+              {s.after && <span className="text-gold">{s.after}</span>}
             </p>
             <p className="mt-3 max-w-[22ch] text-sm leading-snug text-white/60">{s.label}</p>
-            {i === 0 && <Spark className="twinkle absolute top-5 right-5 size-5 text-ember" />}
+            {i === 0 && <Spark className="twinkle absolute top-5 right-5 size-5 text-gold" />}
           </div>
         ))}
       </div>
@@ -113,7 +113,7 @@ export function About() {
         <div className="grid gap-10 lg:grid-cols-[1.45fr_1fr] lg:gap-16">
           <div>
             <p data-fade className="eyebrow mb-6 text-white/60">
-              <Spark className="size-3 text-ember" /> Who we are
+              <Spark className="size-3 text-gold" /> Who we are
             </p>
             <h2 id="about-title" data-split className="text-[clamp(2rem,4.3vw,3.9rem)] leading-[1.04] font-semibold tracking-[-0.035em]">
               Lyric Performance Group helps industrial organizations strengthen frontline leadership{" "}
@@ -147,28 +147,28 @@ export function About() {
         <div className="mt-14 grid gap-4 sm:mt-20 md:grid-cols-[0.8fr_1.3fr_0.9fr] md:items-start">
           <div data-float-a className="relative md:mt-24">
             <GLPhoto
-              photos={[{ src: "/images/programs/safety.jpg", alt: "A maintenance worker in coveralls standing in a sunlit workshop" }]}
+              photos={[{ src: "/images/about/performance-review.jpg", alt: "A plant manager pointing out the day's numbers on a performance dashboard" }]}
               sizes="(min-width: 768px) 26vw, 100vw"
-              className="aspect-[4/5] rounded-[28px]"
+              className="aspect-square rounded-[28px]"
             />
-            <span className="absolute top-5 left-5 rounded-full bg-ember px-4 py-2 text-sm font-bold text-ink">
+            <span className="absolute bottom-5 left-5 rounded-full bg-gold px-4 py-2 text-sm font-bold text-ink">
               On site, at your plant
             </span>
           </div>
 
           <div className="relative">
             <GLPhoto
-              photos={[{ src: "/images/programs/manager.jpg", alt: "Two supervisors in hard hats shaking hands on a job site" }]}
+              photos={[{ src: "/images/about/shift-huddle.jpg", alt: "A manager leading a shift huddle with his team beside a safety, quality, delivery and cost board" }]}
               sizes="(min-width: 768px) 42vw, 100vw"
               className="aspect-[4/3] rounded-[28px] md:aspect-[5/6]"
             />
-            <div className="absolute right-0 bottom-0 left-0 m-4 flex items-center justify-between gap-3 rounded-[20px] bg-ember py-3 pr-3 pl-5 text-ink">
+            <div className="absolute right-0 bottom-0 left-0 m-4 flex items-center justify-between gap-3 rounded-[20px] bg-gold py-3 pr-3 pl-5 text-ink">
               <span className="text-sm font-bold sm:text-base">Field assignments on your own shift</span>
-              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-ink text-ember">
+              <span className="grid size-10 shrink-0 place-items-center rounded-full bg-ink text-gold">
                 <Spark className="size-4 spin-slower" />
               </span>
             </div>
-            <Spark className="float-y absolute -top-6 -right-4 size-12 text-ember" />
+            <Spark className="float-y absolute -top-6 -right-4 size-12 text-gold" />
           </div>
 
           <div data-float-b className="spot relative flex flex-col gap-5 rounded-[28px] border border-white/10 bg-coal p-6 md:mt-40">
@@ -179,7 +179,7 @@ export function About() {
                   key={h}
                   className="flex items-center gap-3 rounded-full bg-white/[0.05] py-1.5 pr-4 pl-1.5 text-[0.95rem] font-semibold"
                 >
-                  <span className="grid size-8 place-items-center rounded-full bg-ember text-xs font-bold text-ink">
+                  <span className="grid size-8 place-items-center rounded-full bg-gold text-xs font-bold text-ink">
                     {i + 1}
                   </span>
                   {h}
@@ -212,7 +212,7 @@ export function PillarsMarquee() {
             }`}
           >
             {p}
-            <Spark className="size-[0.45em] text-ember spin-slower" />
+            <Spark className="size-[0.45em] text-gold spin-slower" />
           </span>
         ))}
       </Marquee>
@@ -290,9 +290,9 @@ export function HowItRuns() {
 
   return (
     <section ref={root} aria-labelledby="how-title">
-      <div data-pin className="flex min-h-[100svh] flex-col justify-center overflow-hidden py-16 lg:py-10">
+      <div data-pin className="flex min-h-[100svh] flex-col justify-center overflow-hidden py-16 lg:h-svh lg:py-[clamp(1.5rem,5svh,2.5rem)]">
         <div className="mx-auto flex w-full max-w-[1240px] flex-col gap-6 px-5 sm:px-8 lg:flex-row lg:items-end lg:justify-between">
-          <h2 id="how-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
+          <h2 id="how-title" data-split className="display text-[clamp(2.6rem,min(6vw,9svh),5.6rem)]">
             Taught in the room, <Mark>used on the shift</Mark>
           </h2>
           <p data-fade className="max-w-sm text-lg leading-relaxed text-white/70">
@@ -303,31 +303,31 @@ export function HowItRuns() {
 
         <ol
           ref={track}
-          className="mt-12 flex flex-col gap-4 px-5 sm:px-8 lg:mt-14 lg:w-max lg:flex-row lg:items-stretch lg:pl-[max(2rem,calc((100vw-1240px)/2+2rem))]"
+          className="mt-12 flex flex-col gap-4 px-5 sm:px-8 lg:mt-[clamp(1.5rem,5svh,3.5rem)] lg:max-h-[400px] lg:min-h-[260px] lg:w-max lg:flex-1 lg:flex-row lg:items-stretch lg:pl-[max(2rem,calc((100vw-1240px)/2+2rem))]"
         >
           {steps.map((step, i) => (
             <li
               key={i}
               data-step
-              className={`group relative flex min-h-[230px] flex-col justify-between overflow-hidden rounded-[28px] p-7 lg:h-[400px] lg:w-[340px] ${
+              className={`group relative flex min-h-[230px] flex-col justify-between overflow-hidden rounded-[28px] p-7 lg:p-[clamp(1.25rem,3svh,1.75rem)] lg:w-[340px] ${
                 step.kind === "session"
                   ? "bg-white text-ink"
                   : step.kind === "field"
                     ? "spot border border-dashed border-white/25 bg-slate text-white lg:w-[300px]"
-                    : "bg-ember text-ink lg:w-[280px]"
+                    : "bg-gold text-ink lg:w-[280px]"
               }`}
             >
-              {step.kind === "session" && <span className="fold bg-ember" aria-hidden />}
+              {step.kind === "session" && <span className="fold bg-gold" aria-hidden />}
               {step.kind === "session" && (
                 <span
                   aria-hidden
-                  className="wide pointer-events-none absolute right-6 bottom-16 text-[7rem] opacity-70 lg:opacity-100 lg:right-6 sm:text-[8.5rem] leading-none font-extrabold tracking-[-0.06em] text-peach transition-colors duration-500 group-hover:text-ember lg:bottom-20 lg:text-[10rem]"
+                  className="wide pointer-events-none absolute right-6 bottom-16 text-[7rem] opacity-70 lg:opacity-100 lg:right-6 sm:text-[8.5rem] leading-none font-extrabold tracking-[-0.06em] text-cream transition-colors duration-500 group-hover:text-gold lg:bottom-[clamp(3.5rem,10svh,5rem)] lg:text-[min(10rem,20svh)]"
                 >
                   {step.week.replace("Week ", "")}
                 </span>
               )}
               {step.kind === "field" && (
-                <Clipboard className="pointer-events-none absolute top-6 right-6 size-10 text-white/30 transition-colors duration-500 group-hover:text-ember" />
+                <Clipboard className="pointer-events-none absolute top-6 right-6 size-10 text-white/30 transition-colors duration-500 group-hover:text-gold" />
               )}
               <div className="relative">
                 <p
@@ -350,9 +350,9 @@ export function HowItRuns() {
           ))}
         </ol>
 
-        <div className="mx-auto mt-10 hidden w-full max-w-[1240px] px-8 lg:block" aria-hidden>
+        <div className="mx-auto mt-10 hidden w-full max-w-[1240px] px-8 lg:mt-[clamp(1rem,4svh,2.5rem)] lg:block" aria-hidden>
           <div className="h-[3px] rounded-full bg-white/10">
-            <div data-how-progress className="h-full origin-left scale-x-0 rounded-full bg-ember" />
+            <div data-how-progress className="h-full origin-left scale-x-0 rounded-full bg-gold" />
           </div>
         </div>
       </div>
@@ -420,7 +420,7 @@ export function Heritage() {
                   sizes="(min-width: 640px) 50vw, 100vw"
                   className="aspect-[4/3] rounded-[28px] lg:aspect-[8/7]"
                 />
-                <figcaption className="absolute bottom-4 left-4 rounded-full bg-ember px-4 py-2 text-sm font-bold text-ink">
+                <figcaption className="absolute bottom-4 left-4 rounded-full bg-gold px-4 py-2 text-sm font-bold text-ink">
                   {panel.label}
                 </figcaption>
               </figure>
@@ -471,8 +471,8 @@ export function Heritage() {
                   data-tilt
                   className="group relative flex min-h-[210px] flex-col justify-between overflow-hidden rounded-[28px] border border-ink/8 bg-white p-6 transition-colors duration-500 hover:bg-ink hover:text-white"
                 >
-                  <span className="fold bg-peach transition-colors duration-500 group-hover:bg-ember" aria-hidden />
-                  <Spark className="size-6 text-ember transition-transform duration-700 group-hover:rotate-180" />
+                  <span className="fold bg-cream transition-colors duration-500 group-hover:bg-gold" aria-hidden />
+                  <Spark className="size-6 text-gold transition-transform duration-700 group-hover:rotate-180" />
                   <div>
                     <h3 className="text-2xl font-semibold tracking-tight">{tool.name}</h3>
                     <p className="mt-2 text-[0.95rem] leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
@@ -499,7 +499,7 @@ export function Posts() {
       <div className="mx-auto max-w-[1240px] border-t border-ink/10 pt-16">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 id="posts-title" data-split className="display text-[clamp(2.4rem,5vw,4.6rem)]">
-            Notes from the <Mark>floor</Mark>
+            Notes from the <Mark>DeckPlate</Mark>
           </h2>
           <div data-fade>
             <Button href="/blog" tone="outline">
@@ -512,7 +512,7 @@ export function Posts() {
             <li key={post.href} data-pop>
               <Link
                 href={post.href}
-                className="group relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[28px] bg-white p-7 transition-colors duration-500 hover:bg-ember"
+                className="group relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[28px] bg-white p-7 transition-colors duration-500 hover:bg-gold"
               >
                 <span className="flex items-center justify-between">
                   <span className="rounded-full bg-fog px-3 py-1.5 text-xs font-semibold transition-colors duration-500 group-hover:bg-ink group-hover:text-white">
@@ -562,30 +562,30 @@ export function Cta() {
 
   return (
     <section ref={root} className="bg-fog px-3 pb-3 sm:px-6 sm:pb-6" aria-labelledby="cta-title">
-      <div data-cta-card className="relative mx-auto max-w-[1400px] overflow-hidden rounded-[40px] bg-ember text-ink">
-        <GlowCanvas palette="ember" />
+      <div data-cta-card className="relative mx-auto max-w-[1400px] overflow-hidden rounded-[40px] bg-navy text-white">
+        <GlowCanvas palette="navy" />
         <div className="relative grid gap-10 px-6 py-16 sm:px-12 sm:py-24 lg:grid-cols-[1.6fr_1fr] lg:items-end">
           <div>
-            <p data-fade className="eyebrow mb-6 text-ink/70">
-              <span className="pulse-dot bg-ink! after:bg-ink!" /> Ready when your team is
+            <p data-fade className="eyebrow mb-6 text-white/70">
+              <span className="pulse-dot" /> Ready when your team is
             </p>
             <h2 id="cta-title" data-split className="display text-[clamp(2.8rem,7.4vw,7.2rem)]">
-              Bring frontline leadership to <Mark dark>your plant</Mark>
+              Bring frontline leadership to <Mark>your plant</Mark>
             </h2>
           </div>
           <div className="flex flex-col gap-6 lg:items-end">
             <div data-fade className="flex flex-wrap gap-3">
-              <Button href="/contact" tone="dark">
+              <Button href="/contact">
                 Talk to us
               </Button>
-              <Button href={contact.phoneHref} tone="outline">
+              <Button href={contact.phoneHref} tone="ghost">
                 {contact.phone}
               </Button>
             </div>
             <a
               data-fade
               href={`mailto:${contact.email}`}
-              className="text-sm font-semibold break-all underline decoration-ink/30 underline-offset-4 transition-colors hover:decoration-ink"
+              className="text-sm font-semibold break-all underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-gold"
             >
               {contact.email}
             </a>

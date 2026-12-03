@@ -10,7 +10,7 @@ const words = ["Lead yourself", "Lead people", "Lead the mission"];
 
 /**
  * Opening curtain: a counter runs to 100 while the three Frontline Leader
- * pillars flick past, then the ink panel and an ember panel behind it lift
+ * pillars flick past, then the ink panel and an gold panel behind it lift
  * away on a curve and hand the clock to the hero.
  */
 export function Loader() {
@@ -97,13 +97,13 @@ export function Loader() {
 
   return (
     <div ref={root} className="loader fixed inset-0 z-[100]" aria-hidden>
-      {/* ember panel sits behind and leaves second */}
-      <div data-loader-panel className="absolute inset-0 bg-ember" />
+      {/* gold panel sits behind and leaves second */}
+      <div data-loader-panel className="absolute inset-0 bg-gold" />
       <div data-loader-panel className="absolute inset-0 bg-ink" />
       <div data-loader-inner className="absolute inset-0 flex flex-col justify-between p-6 text-white sm:p-10">
         <div className="overflow-hidden">
           <div data-loader-logo className="flex items-center gap-3 text-sm font-semibold">
-            <Spark className="size-4 text-ember twinkle" />
+            <Spark className="size-4 text-gold twinkle" />
             Lyric Performance Group
           </div>
         </div>
@@ -119,12 +119,12 @@ export function Loader() {
         <div>
           <div className="mb-4 flex items-end justify-between">
             <span className="text-sm text-ash">Frontline 360™</span>
-            <span data-count-out className="wide text-[clamp(3rem,9vw,8rem)] leading-[0.8] font-extrabold text-ember tabular-nums">
+            <span data-count-out className="wide text-[clamp(3rem,9vw,8rem)] leading-[0.8] font-extrabold text-gold tabular-nums">
               000
             </span>
           </div>
           <div className="h-px w-full bg-white/15">
-            <div data-loader-bar className="h-full origin-left scale-x-0 bg-ember" />
+            <div data-loader-bar className="h-full origin-left scale-x-0 bg-gold" />
           </div>
         </div>
       </div>

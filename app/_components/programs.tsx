@@ -103,7 +103,7 @@ export function Programs() {
         {/* side tab */}
         <div className="absolute top-0 bottom-0 left-0 hidden w-16 items-center justify-center border-r border-white/10 xl:flex">
           <span className="eyebrow -rotate-90 whitespace-nowrap text-white/60">
-            <Spark className="size-3 text-ember" /> Frontline 360 programs
+            <Spark className="size-3 text-gold" /> Frontline 360 programs
           </span>
         </div>
 
@@ -133,7 +133,7 @@ export function Programs() {
                       onMouseEnter={() => window.matchMedia(MQ.finePointer).matches && choose(i)}
                       aria-pressed={on}
                       className={`group relative flex w-full items-center gap-4 overflow-hidden rounded-full border py-2 pr-2 pl-2 text-left transition-colors duration-500 ${
-                        on ? "border-ember bg-ember text-ink" : "border-white/12 bg-white/[0.03] text-white hover:border-white/30"
+                        on ? "border-gold bg-gold text-ink" : "border-white/12 bg-white/[0.03] text-white hover:border-white/30"
                       }`}
                     >
                       <span
@@ -146,7 +146,7 @@ export function Programs() {
                       <span className="flex-1 text-lg font-semibold tracking-tight sm:text-xl">{p.name}</span>
                       <span
                         className={`grid size-11 shrink-0 place-items-center rounded-full transition-all duration-500 ${
-                          on ? "rotate-0 bg-ink text-ember" : "rotate-45 bg-white/8 text-white"
+                          on ? "rotate-0 bg-ink text-gold" : "rotate-45 bg-white/8 text-white"
                         }`}
                       >
                         <ArrowSwap className="size-4" />
@@ -185,7 +185,7 @@ export function Programs() {
                 data-cursor="Explore"
               />
               <div className="pointer-events-none absolute bottom-4 left-4 flex flex-wrap items-center gap-2 pr-4">
-                <span className="rounded-full bg-ember px-4 py-2 text-xs font-bold whitespace-nowrap text-ink sm:text-sm">{program.name}</span>
+                <span className="rounded-full bg-gold px-4 py-2 text-xs font-bold whitespace-nowrap text-ink sm:text-sm">{program.name}</span>
                 <span className="rounded-full bg-ink/70 px-4 py-2 text-xs font-medium whitespace-nowrap backdrop-blur-md sm:text-sm">
                   {program.format}
                 </span>
@@ -223,13 +223,13 @@ export function Programs() {
               <Link
                 href="/contact"
                 data-fade
-                className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-[28px] bg-ember p-6 text-ink"
+                className="group relative flex items-center justify-between gap-4 overflow-hidden rounded-[28px] bg-gold p-6 text-ink"
               >
                 <span>
                   <span className="block text-xl leading-tight font-semibold tracking-tight">Not sure which one fits?</span>
                   <span className="mt-1 block text-sm text-ink/75">Tell us who you want to develop.</span>
                 </span>
-                <span className="grid size-14 shrink-0 place-items-center rounded-full bg-ink text-ember transition-transform duration-500 ease-(--ease-back) group-hover:scale-110">
+                <span className="grid size-14 shrink-0 place-items-center rounded-full bg-ink text-gold transition-transform duration-500 ease-(--ease-back) group-hover:scale-110">
                   <ArrowSwap className="size-5" />
                 </span>
               </Link>

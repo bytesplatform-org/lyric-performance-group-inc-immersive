@@ -1,10 +1,10 @@
 "use client";
 
 /**
- * Photos sit in black and white. Under the pointer, colour seeps back in
- * through a soft, uneven pool that grows while you stay and drains when you
- * leave. With several photos, switching between them pulls the old one apart
- * along a noise field while the new one settles in from a slight zoom.
+ * Photos in full, slightly heightened colour. Under the pointer a soft,
+ * uneven pool of light grows while you stay and drains when you leave. With
+ * several photos, switching between them pulls the old one apart along a
+ * noise field while the new one settles in from a slight zoom.
  */
 import { bindTexture, createProgram, draw, imageTexture, runScene, trackPointer, whenLoaded } from "./core";
 
@@ -22,10 +22,13 @@ uniform float uShift;
 uniform float uColor;
 varying vec2 vUv;
 
-vec3 grade(vec3 c, float colour) {
+vec3 grade(vec3 c, float lift) {
   float l = luma(c);
-  vec3 mono = mix(vec3(0.035, 0.05, 0.08), vec3(0.97, 0.96, 0.94), smoothstep(0.04, 0.92, l));
-  return mix(mono, c * 1.05, colour);
+  vec3 col = mix(vec3(l), c, 1.22 + lift * 0.18);          // richer colour
+  col = (col - 0.5) * 1.08 + 0.5;                           // a little more contrast
+  col *= mix(vec3(0.94, 0.98, 1.07), vec3(1.0), smoothstep(0.1, 0.6, l)); // cool, navy-leaning shadows
+  col *= 1.0 + lift * 0.07;                                 // lifts under the pointer
+  return clamp(col, 0.0, 1.0);
 }
 
 void main() {
@@ -48,18 +51,18 @@ void main() {
   vec3 b = texture2D(uTo, uvB).rgb;
   vec3 c = mix(b, a, edge);
 
-  // colour pool under the pointer
+  // a pool of light under the pointer
   float aspect = uRes.x / uRes.y;
   vec2 d = vUv - uPoint;
   d.x *= aspect;
   float wob = fbm(vUv * 5.0 + uTime * 0.25) * 0.18;
   float pool = 1.0 - smoothstep(uPool * 0.55, uPool * 0.55 + 0.12, length(d) + wob);
-  float colour = max(pool * step(0.001, uPool), uColor);
+  float lift = max(pool * step(0.001, uPool), uColor);
 
-  vec3 outCol = grade(c, colour);
-  // a thin ember rim where colour meets mono
+  vec3 outCol = grade(c, lift);
+  // a thin gold rim around the pool
   float rim = smoothstep(0.0, 0.5, pool) * (1.0 - smoothstep(0.5, 1.0, pool));
-  outCol += vec3(0.94, 0.47, 0.16) * rim * 0.35 * (1.0 - uColor);
+  outCol += vec3(0.97, 0.75, 0.27) * rim * 0.2 * (1.0 - uColor);
   outCol += (hash(vUv * uRes + fract(uTime) * 37.0) - 0.5) * 0.04;
   gl_FragColor = vec4(outCol, 1.0);
 }`;

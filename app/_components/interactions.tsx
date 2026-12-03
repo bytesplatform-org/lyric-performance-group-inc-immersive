@@ -7,7 +7,7 @@ import { gsap, MQ } from "./gsap";
  * Pointer interactions for the whole page, set up once with delegated
  * listeners so sections only need data attributes:
  *
- * - a follower that grows into a labelled ember ball over [data-cursor="Label"]
+ * - a follower that grows into a labelled gold ball over [data-cursor="Label"]
  * - [data-magnetic] elements lean toward the pointer and spring back
  * - .spot cards get --mx / --my for their light
  * - [data-tilt] cards tip in 3D toward the pointer
