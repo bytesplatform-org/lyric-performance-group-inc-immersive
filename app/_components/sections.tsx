@@ -476,7 +476,12 @@ export function Heritage() {
                   <Spark className="size-6 text-gold transition-transform duration-700 group-hover:rotate-180" />
                   <div>
                     <h3 className="text-2xl font-semibold tracking-tight">{tool.name}</h3>
-                    <p className="mt-2 text-[0.95rem] leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
+                    {tool.civilian && (
+                      <p className="mt-2 inline-flex rounded-full bg-cream px-3 py-1 text-sm font-semibold text-navy transition-colors duration-500 group-hover:bg-gold group-hover:text-ink">
+                        {tool.civilian}
+                      </p>
+                    )}
+                    <p className="mt-3 text-[0.95rem] leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
                       {tool.does}
                     </p>
                   </div>

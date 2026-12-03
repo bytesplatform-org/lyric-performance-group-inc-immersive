@@ -79,23 +79,28 @@ export const programs: Program[] = [
   },
 ];
 
-// Four NCO tools adapted for manufacturing in Frontline Leader.
-export const ncoTools = [
+// Four NCO tools adapted for manufacturing in Frontline Leader. Each keeps its
+// military name, paired with the plant-floor name that says what it does.
+// After Action Review is already used widely outside the military, so it has none.
+export const ncoTools: { name: string; civilian?: string; does: string }[] = [
   {
     name: "Commander’s Intent",
-    does: "The purpose and what done right looks like, so people can adapt",
+    civilian: "Purpose & End State",
+    does: "Explain why the work matters and what success looks like, so people can make good decisions when the plan changes.",
   },
   {
     name: "Brief-back",
-    does: "The listener explains the task back before starting",
+    civilian: "Confirm-Back",
+    does: "The team repeats the plan in their own words, so the leader knows it landed and wasn’t just heard.",
   },
   {
-    name: "Watch turnover",
-    does: "The off-going leader owns the shift until the oncoming leader confirms",
+    name: "Watch Turnover",
+    civilian: "Shift Handoff",
+    does: "A structured pass-down of status, open issues and risks, so nothing gets lost between shifts.",
   },
   {
     name: "After Action Review",
-    does: "Four questions to learn from any shift or event, without blame",
+    does: "Four questions to learn from any shift or event, without blame.",
   },
 ];
 
