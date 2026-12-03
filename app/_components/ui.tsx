@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { ComponentProps, ReactNode } from "react";
 
@@ -135,12 +136,12 @@ export function CircleBadge({
   );
 }
 
-/* The site mark: the LP monogram on white plus the name. */
+/* The site mark: the LP monogram on a white disc (the artwork is navy) plus the name. */
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <span className="flex items-center gap-2.5">
-      <span className="grid size-9 place-items-center rounded-full bg-gold text-[0.8rem] font-extrabold tracking-tight text-ink">
-        LP
+      <span className="grid size-11 place-items-center rounded-full bg-white">
+        <Image src="/images/logo-mark.png" alt="" width={40} height={40} className="rounded-full" />
       </span>
       <span className={`leading-none ${light ? "text-ink" : "text-white"}`}>
         <span className="block text-[0.95rem] font-bold tracking-tight">Lyric</span>
