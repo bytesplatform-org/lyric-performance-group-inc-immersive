@@ -51,7 +51,7 @@ const stats = [
   { value: 4, before: "", after: "", label: "Programs in one leadership system" },
   { value: 3, before: "", after: "hr", label: "Sessions, about a week apart" },
   { value: 20, before: "", after: "+", label: "Years in plant and operations leadership" },
-  { value: 30, before: "Day ", after: "", label: "Follow-up once the plan is in motion" },
+  { value: 30, before: "Day ", after: "", label: "First follow-up, 30 days after the program ends" },
 ];
 
 export function Stats() {
@@ -233,8 +233,8 @@ const steps: Step[] = [
   { kind: "session", week: "Week 2", title: leader.pillars[1], text: "Turn a group of individuals into a crew that trusts you and delivers for you." },
   { kind: "field", title: "Field assignment", text: "Another week of practice with their own crew." },
   { kind: "session", week: "Week 3", title: leader.pillars[2], text: "Execute the plan, solve problems at the source, and own the outcome." },
-  { kind: "follow", title: "Day 30", text: "Follow-up on the 30-Day Action Plan once it is in motion." },
-  { kind: "follow", title: "Day 60", text: "A second follow-up to keep the plan moving." },
+  { kind: "follow", title: "Day 30", text: "90 minutes, 30 days after the program ends, on site or on Teams, to review the 30-Day Action Plan." },
+  { kind: "follow", title: "Day 60", text: "90 minutes, 60 days after the program ends, on site or on Teams, to keep the plan moving." },
 ];
 
 export function HowItRuns() {
@@ -297,7 +297,7 @@ export function HowItRuns() {
           </h2>
           <p data-fade className="max-w-sm text-lg leading-relaxed text-white/70">
             Frontline Leader on a calendar: three sessions a week apart, field work in between, and follow-ups
-            after the plan is in motion.
+            30 and 60 days after the program ends.
           </p>
         </div>
 
@@ -333,7 +333,7 @@ export function HowItRuns() {
                 <p
                   className={`eyebrow ${step.kind === "session" ? "text-navy-2" : step.kind === "field" ? "text-white/60" : "text-ink/70"}`}
                 >
-                  {step.kind === "session" ? `${step.week} · 3 hours` : step.kind === "field" ? "Between sessions" : "After the sessions"}
+                  {step.kind === "session" ? `${step.week} · 3 hours` : step.kind === "field" ? "Between sessions" : "After the program"}
                 </p>
                 <h3
                   className={`mt-4 leading-none font-semibold tracking-[-0.04em] ${

@@ -18,7 +18,7 @@ export const facts = [
   "On site, at your plant",
   "Three-hour sessions, a week apart",
   "Field assignments on your own shift",
-  "Follow-up at Day 30",
+  "Follow-ups 30 and 60 days after the program",
 ];
 
 // The start-of-shift huddle from Frontline Leader, Session 3.
