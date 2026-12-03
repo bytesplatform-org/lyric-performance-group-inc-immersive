@@ -228,11 +228,11 @@ type Step =
   | { kind: "follow"; title: string; text: string };
 
 const steps: Step[] = [
-  { kind: "session", week: "Week 1", title: leader.pillars[0], text: "Three hours in the room, at your plant, with the supervisors you want to develop." },
+  { kind: "session", week: "Week 1", title: leader.pillars[0], text: "Build the discipline, habits, and composure others can count on." },
   { kind: "field", title: "Field assignment", text: "Put the session to work on their own shift before the next one." },
-  { kind: "session", week: "Week 2", title: leader.pillars[1], text: "Three hours, a week later, building on what they tried on the floor." },
+  { kind: "session", week: "Week 2", title: leader.pillars[1], text: "Turn a group of individuals into a crew that trusts you and delivers for you." },
   { kind: "field", title: "Field assignment", text: "Another week of practice with their own crew." },
-  { kind: "session", week: "Week 3", title: leader.pillars[2], text: "Three hours that close on the start-of-shift huddle and a 30-Day Action Plan." },
+  { kind: "session", week: "Week 3", title: leader.pillars[2], text: "Execute the plan, solve problems at the source, and own the outcome." },
   { kind: "follow", title: "Day 30", text: "Follow-up on the 30-Day Action Plan once it is in motion." },
   { kind: "follow", title: "Day 60", text: "A second follow-up to keep the plan moving." },
 ];
@@ -452,9 +452,10 @@ export function Heritage() {
                 </figcaption>
               </div>
               <p className="mt-5 text-[0.98rem] leading-relaxed text-navy-2">
-                More than 20 years of executive and operations leadership, with roles including Plant Manager and
-                Director of Operations. His U.S. Navy service shaped the discipline, accountability and people
-                development the programs teach.
+                More than 20 years leading manufacturing operations across multiple sites, from the plant floor to
+                the executive suite, including roles as Plant Manager and Director of Operations. He served in the
+                U.S. Navy and deployed three times aboard guided-missile cruisers. That service shaped the
+                discipline, accountability and people development at the core of every program he teaches.
               </p>
               <div className="mt-auto pt-6">
                 <Button href="/about" tone="dark">
