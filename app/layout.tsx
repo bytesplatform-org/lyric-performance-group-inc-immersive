@@ -17,7 +17,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${archivo.variable} antialiased`}>
+    // The page's inline script marks <html> as loading before hydration.
+    <html lang="en" className={`${archivo.variable} antialiased`} suppressHydrationWarning>
       <body className="font-sans">{children}</body>
     </html>
   );

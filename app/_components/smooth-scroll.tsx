@@ -5,9 +5,14 @@ import Lenis from "lenis";
 import { gsap, ScrollTrigger, MQ } from "./gsap";
 
 let lenisInstance: Lenis | null = null;
+let scrollLocked = false;
 
-/** Freeze or release page scroll (the loader holds it until it lifts). */
+/**
+ * Freeze or release page scroll (the loader holds it until it lifts). The lock
+ * is remembered, so a Lenis instance created after it starts out stopped.
+ */
 export function setScrollLocked(locked: boolean) {
+  scrollLocked = locked;
   if (lenisInstance) {
     if (locked) lenisInstance.stop();
     else lenisInstance.start();
@@ -40,6 +45,7 @@ export function SmoothScroll() {
     if (window.matchMedia(MQ.motion).matches) {
       lenis = new Lenis({ lerp: 0.1, anchors: true, autoRaf: false });
       lenisInstance = lenis;
+      if (scrollLocked) lenis.stop();
       lenis.on("scroll", ScrollTrigger.update);
       tick = (time: number) => lenis?.raf(time * 1000);
       gsap.ticker.add(tick);

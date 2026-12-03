@@ -57,6 +57,14 @@ body {
   outline-color: var(--color-navy);
 }
 
+/* Held still while the loader is up (set in page.tsx, cleared by the loader). */
+html[data-loading],
+html[data-loading] body {
+  overflow: hidden;
+  overscroll-behavior: none;
+  touch-action: none;
+}
+
 /* Lenis */
 html.lenis,
 html.lenis body {

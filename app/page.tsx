@@ -17,8 +17,10 @@ import {
 import { SmoothScroll } from "./_components/smooth-scroll";
 import { Trail } from "./_components/trail";
 
-// Runs before anything paints: a reload always opens at the top of the page.
-const scrollTop = `history.scrollRestoration="manual";window.scrollTo(0,0);`;
+// Runs before anything paints: a reload always opens at the top of the page,
+// and with motion on, scrolling is held until the loader lifts (globals.css
+// reads data-loading; the loader removes it).
+const scrollTop = `history.scrollRestoration="manual";window.scrollTo(0,0);if(matchMedia("(prefers-reduced-motion: no-preference)").matches)document.documentElement.setAttribute("data-loading","");`;
 
 export default function Home() {
   return (
