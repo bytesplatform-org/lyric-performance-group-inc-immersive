@@ -26,6 +26,7 @@ const names: Record<string, string> = {
   "/privacy-policy": "Privacy",
   "/terms-and-conditions": "Terms",
   "/accessibility-statement": "Accessibility",
+  "/fractional-executive-services": "Fractional",
   [leader.href]: leader.name,
   ...Object.fromEntries(programs.map((p) => [p.href, p.name])),
 };

@@ -347,6 +347,15 @@ function Why() {
           <p data-fade className="mt-8 text-lg font-semibold">
             One system. Four offerings. Built for manufacturing and industrial teams.
           </p>
+          <p data-fade className="mt-3 text-navy-2">
+            Also available: experienced operational leadership on a part-time basis.{" "}
+            <Link
+              href="/fractional-executive-services"
+              className="font-semibold text-ink underline decoration-ink/25 underline-offset-4 transition-colors hover:decoration-gold"
+            >
+              Fractional Executive Services
+            </Link>
+          </p>
         </div>
       </div>
     </section>

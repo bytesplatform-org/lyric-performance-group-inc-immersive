@@ -138,6 +138,7 @@ export const footerColumns = [
     links: [
       { label: "About", href: "/about" },
       { label: "What is Frontline 360?", href: "/frontline-360" },
+      { label: "Fractional Executive Services", href: "/fractional-executive-services" },
       { label: "Blog", href: "/blog" },
       { label: "Contact", href: "/contact" },
     ],
@@ -260,4 +261,54 @@ export const foundations = [
   },
 ];
 
-export const interests = ["Frontline Leader", "Frontline Manager", "Frontline Safety", "Frontline Performance", "Other"];
+export const interests = ["Frontline Leader", "Frontline Manager", "Frontline Safety", "Frontline Performance", "Fractional Executive Services", "Other"];
+
+// Fractional Executive Services: a secondary offering alongside Frontline 360.
+// The headline, summary, advantage and closing lines are the client's words from
+// the old page. No prices or day counts: the old offer is out of date, so the
+// page leaves terms to the conversation.
+export const fractional = {
+  href: "/fractional-executive-services",
+  name: "Fractional Executive Services",
+  summary:
+    "Experienced operational leadership on a part-time basis to guide strategy, stabilize operations, and strengthen leadership teams.",
+  advantage:
+    "Get senior-level leadership, safety and operational expertise exactly when you need it, without the cost and commitment of a full-time hire. Fractional support plugs proven, Navy NCO-grounded leadership directly into your frontline, builds lasting capability in your teams, and scales up or down as your operation evolves.",
+  does: [
+    {
+      title: "Guide strategy",
+      text: "Set clear priorities with the leadership team and turn the plan into work the shift can actually carry out.",
+      proof: "Strategic planning and organizational development",
+    },
+    {
+      title: "Stabilize operations",
+      text: "Find where the operation is losing time, safety or money, and put the standards and rhythm in place to hold it steady.",
+      proof: "Operational turnarounds and lean manufacturing",
+    },
+    {
+      title: "Strengthen leadership teams",
+      text: "Coach the leaders you already have, so the capability stays in your business after the engagement ends.",
+      proof: "He has developed high-functioning leadership teams",
+    },
+  ],
+  principles: [
+    {
+      name: "Discipline",
+      text: "Clear standards, a steady rhythm of meetings and follow-through, and problems raised early instead of worked around.",
+    },
+    {
+      name: "Accountability",
+      text: "Every commitment has an owner and a date, and leaders hold themselves to the standard first.",
+    },
+    {
+      name: "Execution",
+      text: "The plan isn’t done when it’s agreed. It’s done when it shows up on the floor, shift after shift.",
+    },
+  ],
+  results: [
+    "Shorter order and value-stream cycle times",
+    "Production schedule attainment at industry-leading levels",
+    "Significant savings",
+    "Higher gross margins",
+  ],
+};

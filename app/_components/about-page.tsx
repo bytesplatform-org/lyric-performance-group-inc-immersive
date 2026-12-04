@@ -10,7 +10,7 @@ import { entranceDelay } from "./page-transition";
 import { useReveal } from "./reveal";
 import { Cta } from "./sections";
 import { Sheen } from "./sheen";
-import { Button, CircleBadge, Mark, Spark } from "./ui";
+import { ArrowSwap, Button, CircleBadge, Mark, Spark } from "./ui";
 
 /**
  * The About page, in the home page's language (navy, gold pills, wide type,
@@ -222,6 +222,18 @@ function Profile() {
               {p}
             </p>
           ))}
+          <Link
+            data-fade
+            href="/fractional-executive-services"
+            className="group mt-8 inline-flex items-center gap-3 font-semibold text-gold"
+          >
+            <span className="underline decoration-gold/40 underline-offset-4 transition-colors group-hover:decoration-gold">
+              Fractional Executive Services
+            </span>
+            <span className="grid size-9 place-items-center rounded-full bg-gold text-ink transition-transform duration-500 ease-(--ease-back) group-hover:rotate-45">
+              <ArrowSwap className="size-3.5" />
+            </span>
+          </Link>
           <figure data-pop className="relative mt-12 overflow-hidden rounded-[28px]">
             <div className="relative aspect-[16/10]">
               <Image
