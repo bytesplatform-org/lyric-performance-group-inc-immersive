@@ -23,6 +23,9 @@ const names: Record<string, string> = {
   "/frontline-360": "Frontline 360",
   "/blog": "Blog",
   "/contact": "Contact",
+  "/privacy-policy": "Privacy",
+  "/terms-and-conditions": "Terms",
+  "/accessibility-statement": "Accessibility",
   [leader.href]: leader.name,
   ...Object.fromEntries(programs.map((p) => [p.href, p.name])),
 };
