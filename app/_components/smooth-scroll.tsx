@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import Lenis from "lenis";
 import { gsap, ScrollTrigger, MQ } from "./gsap";
+import { hasNavigated } from "./page-transition";
 
 let lenisInstance: Lenis | null = null;
 let scrollLocked = false;
@@ -26,16 +27,26 @@ export function setScrollLocked(locked: boolean) {
  */
 export function SmoothScroll() {
   useEffect(() => {
+    // Arriving from another page at a #section (the nav's Programs link):
+    // go there once the layout has settled, instead of starting at the top.
+    const target = hasNavigated() && window.location.hash ? window.location.hash : "";
+    let jumped = false;
     const refresh = () => {
       ScrollTrigger.sort();
       ScrollTrigger.refresh();
+      const el = target && !jumped ? document.querySelector<HTMLElement>(target) : null;
+      if (el) {
+        jumped = true;
+        if (lenis) lenis.scrollTo(el, { immediate: true, force: true });
+        else el.scrollIntoView();
+      }
     };
 
     // A reload always starts at the top: no restored position, no leftover
     // #section in the address, and nothing remembered by ScrollTrigger.
     history.scrollRestoration = "manual";
     ScrollTrigger.clearScrollMemory("manual");
-    if (window.location.hash) {
+    if (window.location.hash && !target) {
       history.replaceState(null, "", window.location.pathname + window.location.search);
     }
     window.scrollTo(0, 0);

@@ -10,7 +10,7 @@ export const contact = {
 export const navLinks = [
   { label: "About", href: "/about" },
   { label: "Frontline 360", href: "/frontline-360" },
-  { label: "Programs", href: "#programs" },
+  { label: "Programs", href: "/#programs" },
   { label: "Blog", href: "/blog" },
 ];
 
@@ -149,3 +149,115 @@ export const legalLinks = [
   { label: "Accessibility Statement", href: "/accessibility-statement" },
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
 ];
+
+/* ------------------------------------------------------------ inner pages */
+
+// Every article from the blog, newest first. Excerpts are the opening lines.
+export const allPosts = [
+  {
+    title: "The Leadership Gap Starts at the Point of Execution",
+    date: "Nov 17",
+    slug: "the-leadership-gap-starts-at-the-point-of-execution",
+    excerpt:
+      "The point of execution is where strategy becomes daily behavior. It is where a team decides whether a standard will be followed, whether a problem will be raised, and whether a customer commitment will be met.",
+  },
+  {
+    title: "Who Is Training the Frontline Leader?",
+    date: "Nov 17",
+    slug: "who-is-training-the-frontline-leader",
+    excerpt:
+      "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error.",
+  },
+  {
+    title: "Executive Coaching for the Few, Practical Leadership Support for the Many",
+    date: "Nov 17",
+    slug: "executive-coaching-for-the-fewpractical-leadership-support-for-the-many",
+    excerpt:
+      "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of frontline leaders make decisions every day without comparable support.",
+  },
+  {
+    title: "Investing in Employee Development for Manufacturing Success",
+    date: "Oct 27",
+    slug: "investing-in-employee-development-for-manufacturing-success",
+    excerpt:
+      "The key to sustained success in manufacturing lies not just in advanced machinery or innovative products, but in the people behind them.",
+  },
+  {
+    title: "Boost Safety Standards in Industrial Manufacturing Today",
+    date: "Oct 27",
+    slug: "boost-safety-standards-in-industrial-manufacturing-today",
+    excerpt:
+      "With more complex operations and new technology on the floor, the need for robust safety standards has never been more critical.",
+  },
+  {
+    title: "Enhancing Efficiency in Manufacturing Operations: Top Strategies",
+    date: "Oct 27",
+    slug: "enhancing-efficiency-in-manufacturing-operations-top-strategies",
+    excerpt:
+      "Manufacturing operations often face challenges that hold back productivity. Practical strategies, with examples, to help a plant run better.",
+  },
+].map((p) => ({ ...p, href: `/post/${p.slug}` }));
+
+// About page: Steven's full bio, in the client's words.
+export const bio = [
+  "Steven Wieske is the Managing Principal of Lyric Performance Group, a Wisconsin-based operational leadership and business performance advisory firm serving industrial and manufacturing organizations. With more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through fractional executive leadership and practical operational guidance.",
+  "His experience spans continuous-process manufacturing, aviation, industrial fabrication, construction products, and flexible packaging. He has led multi-site operations and developed high-functioning leadership teams.",
+  "Steven’s work has produced measurable results, including shorter order and value-stream cycle times, production schedule attainment at industry-leading levels, significant savings and higher gross margins. He has managed the scaling of several organizations in different industry sectors.",
+  "Before founding Lyric Performance Group, Steven held leadership positions in manufacturing companies producing aviation components, machined parts, industrial processing and metal fabrication. His U.S. Navy service shaped the operational discipline, accountability, servant leadership, and people-development principles that guide his work today.",
+  "Steven partners with business and leadership teams to strengthen systems, close performance gaps, and turn strategy into action.",
+];
+
+export const roles = ["Director of Operations", "Plant Manager", "Operations Manager", "Multi-Site Operations Leader"];
+
+export const industries = [
+  "Continuous-process manufacturing",
+  "Aviation",
+  "Industrial fabrication",
+  "Construction products",
+  "Flexible packaging",
+];
+
+// Business development: Leverage, Partnerships, Growth.
+export const lpg = [
+  { letter: "L", name: "Leverage", text: "Unlock the relationships, assets and insights you already have." },
+  { letter: "P", name: "Partnerships", text: "Build strategic alliances that open new markets and opportunities." },
+  { letter: "G", name: "Growth", text: "Turn opportunity into measurable, sustainable revenue." },
+];
+
+// Frontline 360 page: what each offering does, and its focus in a few words.
+export const foundations = [
+  {
+    name: "Frontline Leader",
+    href: "/frontline-leader",
+    focus: "Leading people and crews on the floor",
+    text: "Builds the core leadership skills supervisors need to set expectations, communicate clearly, and lead their crews with confidence.",
+    image: "/images/programs/leader-coach.jpg",
+    alt: "A supervisor going over paperwork with a team member in a plant aisle",
+  },
+  {
+    name: "Frontline Manager",
+    href: "/frontline-manager",
+    focus: "Managing teams, priorities, and processes",
+    text: "Equips managers to plan, coordinate, and support the supervisors who keep operations running day to day.",
+    image: "/images/programs/manager-walk.jpg",
+    alt: "A manager and a team member walking an aisle of warehouse racking together",
+  },
+  {
+    name: "Frontline Safety",
+    href: "/frontline-safety",
+    focus: "Building safe work habits and accountability",
+    text: "Helps frontline leaders own safety on the floor, model safe behavior, and hold the line on standards that protect their people.",
+    image: "/images/programs/safety-briefing.jpg",
+    alt: "A leader in a high-visibility vest briefing a crew in safety gear",
+  },
+  {
+    name: "Frontline Performance",
+    href: "/frontline-performance",
+    focus: "Driving consistent operational results",
+    text: "Connects leadership to results, giving frontline teams practical tools to improve execution and hit their targets consistently.",
+    image: "/images/programs/performance-floor.jpg",
+    alt: "A manager explaining the operation from a walkway above the production floor",
+  },
+];
+
+export const interests = ["Frontline Leader", "Frontline Manager", "Frontline Safety", "Frontline Performance", "Other"];

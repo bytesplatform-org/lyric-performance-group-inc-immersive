@@ -2,6 +2,7 @@
 
 import type { RefObject } from "react";
 import { gsap, ScrollTrigger, SplitText, useGSAP, MQ } from "./gsap";
+import { entranceDelay } from "./page-transition";
 
 /**
  * Entrances for a section, driven by data attributes inside it:
@@ -20,6 +21,9 @@ export function useReveal(scope: RefObject<HTMLElement | null>) {
       const mm = gsap.matchMedia();
       mm.add(MQ.motion, () => {
         const q = gsap.utils.selector(scope);
+        // While the page curtain is still up, hold whatever is already on screen until it lifts.
+        const liftsAt = performance.now() + entranceDelay() * 1000;
+        const wait = () => Math.max(0, (liftsAt - performance.now()) / 1000);
 
         q("[data-split]").forEach((el: HTMLElement) => {
           const marks = el.querySelectorAll("[data-mark]");
@@ -32,9 +36,11 @@ export function useReveal(scope: RefObject<HTMLElement | null>) {
               const tl = gsap.timeline({
                 scrollTrigger: { trigger: el, start: "top 86%", once: true },
               });
-              tl.from(self.words, { yPercent: 115, rotate: 4, duration: 1.05, stagger: 0.055, ease: "expo.out" });
+              // a heading already on screen starts once the curtain has lifted
+              const at = el.getBoundingClientRect().top < window.innerHeight ? wait() : 0;
+              tl.from(self.words, { yPercent: 115, rotate: 4, duration: 1.05, stagger: 0.055, ease: "expo.out" }, at);
               if (marks.length) {
-                tl.to(marks, { scaleX: 1, duration: 0.9, stagger: 0.12, ease: "expo.inOut" }, 0.25);
+                tl.to(marks, { scaleX: 1, duration: 0.9, stagger: 0.12, ease: "expo.inOut" }, at + 0.25);
               }
               return tl;
             },
@@ -57,7 +63,7 @@ export function useReveal(scope: RefObject<HTMLElement | null>) {
           start: "top 90%",
           once: true,
           onEnter: (batch) =>
-            gsap.to(batch, { y: 0, opacity: 1, duration: 1.1, stagger: 0.09, ease: "expo.out", overwrite: true }),
+            gsap.to(batch, { y: 0, opacity: 1, duration: 1.1, stagger: 0.09, ease: "expo.out", overwrite: true, delay: wait() }),
         });
 
         const pops = q("[data-pop]");
@@ -75,6 +81,7 @@ export function useReveal(scope: RefObject<HTMLElement | null>) {
               stagger: 0.1,
               ease: "expo.out",
               overwrite: true,
+              delay: wait(),
             }),
         });
 

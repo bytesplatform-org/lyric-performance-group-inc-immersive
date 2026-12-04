@@ -2,7 +2,8 @@
 
 import { useRef } from "react";
 import { gsap, useGSAP, MQ } from "./gsap";
-import { playIntro } from "./intro";
+import { playIntro, resetIntro } from "./intro";
+import { hasNavigated } from "./page-transition";
 import { setScrollLocked } from "./smooth-scroll";
 import { Spark } from "./ui";
 
@@ -18,6 +19,8 @@ export function Loader() {
 
   useGSAP(
     () => {
+      // a fresh intro for this visit to the page
+      resetIntro();
       const mm = gsap.matchMedia();
 
       mm.add(MQ.reduce, () => {
@@ -27,6 +30,15 @@ export function Loader() {
       });
 
       mm.add(MQ.motion, () => {
+        // Arriving from another page: the page curtain has already played, so
+        // skip the counter and let the hero's entrance run as the curtain lifts.
+        if (hasNavigated()) {
+          gsap.set(root.current, { display: "none" });
+          const tl = gsap.timeline();
+          tl.addLabel("reveal", 0.35).to({}, { duration: 2.5 }, 0);
+          playIntro(tl);
+          return;
+        }
         setScrollLocked(true);
         // read by the pointer trail, which stays off until the curtain lifts
         document.documentElement.setAttribute("data-loading", "");

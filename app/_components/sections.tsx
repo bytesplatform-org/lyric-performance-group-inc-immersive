@@ -2,12 +2,13 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
 import { contact, facts, footerColumns, huddle, leader, legalLinks, ncoTools, posts, programs } from "../content";
 import { GLPhoto } from "./gl-photo";
 import { GlowCanvas } from "./glow-canvas";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { Marquee } from "./marquee";
+import { Sheen } from "./sheen";
 import { useReveal } from "./reveal";
 import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Clipboard, Logo, Mark, Spark } from "./ui";
 
@@ -542,7 +543,27 @@ export function Posts() {
 
 /* --------------------------------------------------------------------- cta */
 
-export function Cta() {
+export function Cta({
+  kicker = "Ready when your team is",
+  title = (
+    <>
+      Bring frontline leadership to <Mark>your plant</Mark>
+    </>
+  ),
+  text,
+  action = "Talk to us",
+  bg = "bg-fog",
+  shader = true,
+}: {
+  kicker?: string;
+  title?: ReactNode;
+  text?: string;
+  action?: string;
+  /** colour behind the card, to match the section above */
+  bg?: string;
+  /** false on pages that carry no WebGL: the light becomes drifting CSS gradients */
+  shader?: boolean;
+} = {}) {
   const root = useRef<HTMLElement>(null);
   useReveal(root);
 
@@ -567,22 +588,27 @@ export function Cta() {
   );
 
   return (
-    <section ref={root} className="bg-fog px-3 pb-3 sm:px-6 sm:pb-6" aria-labelledby="cta-title">
+    <section ref={root} className={`${bg} px-3 pb-3 sm:px-6 sm:pb-6`} aria-labelledby="cta-title">
       <div data-cta-card className="relative mx-auto max-w-[1400px] overflow-hidden rounded-[40px] bg-navy text-white">
-        <GlowCanvas palette="navy" />
+        {shader ? <GlowCanvas palette="navy" /> : <Sheen />}
         <div className="relative grid gap-10 px-6 py-16 sm:px-12 sm:py-24 lg:grid-cols-[1.6fr_1fr] lg:items-end">
           <div>
             <p data-fade className="eyebrow mb-6 text-white/70">
-              <span className="pulse-dot" /> Ready when your team is
+              <span className="pulse-dot" /> {kicker}
             </p>
             <h2 id="cta-title" data-split className="display text-[clamp(2.8rem,7.4vw,7.2rem)]">
-              Bring frontline leadership to <Mark>your plant</Mark>
+              {title}
             </h2>
+            {text && (
+              <p data-fade className="mt-6 max-w-xl text-lg leading-relaxed text-white/75">
+                {text}
+              </p>
+            )}
           </div>
           <div className="flex flex-col gap-6 lg:items-end">
             <div data-fade className="flex flex-wrap gap-3">
               <Button href="/contact">
-                Talk to us
+                {action}
               </Button>
               <Button href={contact.phoneHref} tone="ghost">
                 {contact.phone}
