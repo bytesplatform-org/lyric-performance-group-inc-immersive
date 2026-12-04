@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRef } from "react";
 import { allPosts } from "../content";
+import { postBodies } from "../post-content";
 import { CrossRibbons } from "./cross-ribbons";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { PageHero } from "./page-hero";
@@ -37,6 +38,9 @@ export function BlogPage() {
 }
 
 const topics = ["Frontline leadership", "Safety", "Efficiency", "Employee development", "Coaching"];
+
+/** topic and reading time for a post */
+const meta = (slug: string) => postBodies.find((p) => p.slug === slug)!;
 
 /** The three newest articles as cards dealt one under another as the page arrives. */
 function Stack() {
@@ -112,6 +116,7 @@ function Articles() {
               <span className="flex flex-wrap items-center gap-3">
                 <span className="rounded-full bg-gold px-3 py-1.5 text-xs font-bold text-ink">Latest</span>
                 <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{lead.date}</span>
+                <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{meta(lead.slug).minutes} min read</span>
               </span>
               <span className="display mt-8 block text-[clamp(2.2rem,4.6vw,4.2rem)]">{lead.title}</span>
             </span>
@@ -140,9 +145,14 @@ function Articles() {
                 href={post.href}
                 className="group relative flex h-full min-h-[320px] flex-col justify-between gap-10 overflow-hidden rounded-[28px] bg-white p-7 transition-colors duration-500 hover:bg-gold"
               >
-                <span className="flex items-center justify-between">
-                  <span className="rounded-full bg-fog px-3 py-1.5 text-xs font-semibold transition-colors duration-500 group-hover:bg-ink group-hover:text-white">
-                    {post.date}
+                <span className="flex items-center justify-between gap-4">
+                  <span className="flex flex-wrap gap-2 text-xs font-semibold">
+                    <span className="rounded-full bg-fog px-3 py-1.5 transition-colors duration-500 group-hover:bg-ink group-hover:text-white">
+                      {meta(post.slug).topic}
+                    </span>
+                    <span className="rounded-full bg-fog px-3 py-1.5 transition-colors duration-500 group-hover:bg-white/60">
+                      {post.date} · {meta(post.slug).minutes} min
+                    </span>
                   </span>
                   <span className="grid size-12 place-items-center rounded-full bg-ink text-white transition-transform duration-500 ease-(--ease-back) group-hover:scale-110 group-hover:rotate-[360deg]">
                     <ArrowSwap className="size-4" />
