@@ -147,19 +147,18 @@ export function CircleBadge({
   );
 }
 
-/* The full logo (no tagline) on a white panel, since the artwork is navy and grey
-   and there is no light version for dark backgrounds yet. Cropped from the
-   tagline version; swap in Steven's own no-tagline file when it arrives. */
+/* The full logo, as supplied with its tagline, on a white panel: the artwork is
+   navy and grey and there is no light version for dark backgrounds yet. */
 export function Logo() {
   return (
-    <Link href="/" className="inline-block rounded-[24px] bg-white px-6 py-5 transition-transform duration-500 ease-(--ease-back) hover:-rotate-2">
+    <Link href="/" className="inline-block rounded-[24px] bg-white px-4 py-3 transition-transform duration-500 ease-(--ease-back) hover:-rotate-2">
       <Image
-        src="/images/logo/lyric-logo.png"
+        src="/images/logo/lyric-logo-tagline.png"
         alt="Lyric Performance Group"
-        width={1084}
-        height={910}
-        sizes="160px"
-        className="h-auto w-[150px]"
+        width={2386}
+        height={1226}
+        sizes="300px"
+        className="h-auto w-[260px] sm:w-[290px]"
       />
     </Link>
   );

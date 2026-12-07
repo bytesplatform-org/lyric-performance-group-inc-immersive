@@ -688,8 +688,8 @@ export function Footer() {
   return (
     <footer ref={root} className="overflow-hidden bg-ink px-5 pt-20 sm:px-8">
       <div className="mx-auto max-w-[1240px]">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
-          <div>
+        <div className="grid gap-12 md:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
+          <div className="md:col-span-3 lg:col-span-1">
             <Logo />
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/60">
               Leadership at the point of execution. On-site training for the people who run the work in
