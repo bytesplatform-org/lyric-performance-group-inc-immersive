@@ -680,13 +680,33 @@ export function Footer() {
           duration: 1.4,
           scrollTrigger: { trigger: "[data-word]", start: "top 98%", once: true },
         });
+        // the photo drifts a little slower than the page as the footer comes up
+        gsap.fromTo(
+          "[data-footer-photo]",
+          { yPercent: -8 },
+          { yPercent: 0, ease: "none", scrollTrigger: { trigger: root.current, start: "top bottom", end: "bottom bottom", scrub: true } },
+        );
       });
     },
     { scope: root },
   );
 
   return (
-    <footer ref={root} className="overflow-hidden bg-ink px-5 pt-20 sm:px-8">
+    <footer ref={root} className="relative isolate overflow-hidden bg-ink px-5 pt-20 sm:px-8">
+      {/* Lyric, the company's namesake, at the lake: toned into the navy, clearest
+          behind her name at the bottom. Decorative, so hidden from screen readers. */}
+      <div aria-hidden className="absolute inset-0 -z-10">
+        <div data-footer-photo className="absolute inset-x-0 top-[4%] -bottom-[6%] [mask-image:linear-gradient(to_bottom,transparent,black_30%)] lg:top-[14%]">
+          <Image
+            src="/images/footer/lyric-at-the-lake.jpg"
+            alt=""
+            fill
+            sizes="100vw"
+            className="object-cover object-[50%_0%] opacity-45 mix-blend-luminosity"
+          />
+        </div>
+        <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgb(17_58_122)_0%,rgb(17_58_122/0.92)_30%,rgb(17_58_122/0.6)_62%,rgb(17_58_122/0.35)_100%)]" />
+      </div>
       <div className="mx-auto max-w-[1240px]">
         <div className="grid gap-12 md:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1.2fr]">
           <div className="md:col-span-3 lg:col-span-1">
@@ -730,7 +750,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/10 pt-6 text-xs text-white/45">
+        <div className="mt-16 flex flex-wrap gap-x-6 gap-y-2 border-t border-white/15 pt-6 text-xs text-white/75">
           <span>© Lyric Performance Group, Inc.</span>
           {legalLinks.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-white">
@@ -743,7 +763,7 @@ export function Footer() {
       <p
         data-word
         aria-hidden
-        className="wide mt-6 flex justify-center overflow-hidden text-[24vw] leading-[0.78] font-extrabold tracking-[-0.06em] text-white/[0.06] select-none"
+        className="wide mt-6 flex justify-center overflow-hidden text-[24vw] leading-[0.78] font-extrabold tracking-[-0.06em] text-white/[0.1] select-none"
       >
         {"Lyric".split("").map((c, i) => (
           <span key={i} className="inline-block">
