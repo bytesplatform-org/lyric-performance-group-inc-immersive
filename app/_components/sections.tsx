@@ -3,14 +3,15 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, type ReactNode } from "react";
-import { contact, facts, footerColumns, huddle, leader, legalLinks, ncoTools, posts, programs } from "../content";
+import { contact, facts, footerColumns, huddle, leader, legalLinks, ncoTools, programs } from "../content";
+import { formatDate, postBodies, postHref } from "../post-content";
 import { GLPhoto } from "./gl-photo";
 import { GlowCanvas } from "./glow-canvas";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { Marquee } from "./marquee";
 import { Sheen } from "./sheen";
 import { useReveal } from "./reveal";
-import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Clipboard, Logo, Mark, Spark } from "./ui";
+import { Arrow, ArrowSwap, Asterisk, Button, CircleBadge, Clipboard, EmailText, Logo, Mark, Spark } from "./ui";
 
 /* ----------------------------------------------------------------- ribbons */
 
@@ -397,7 +398,7 @@ export function Heritage() {
               Built on how <Mark dark>Navy NCOs</Mark> lead
             </h2>
             <p data-fade className="max-w-md text-lg leading-relaxed text-navy-2 lg:justify-self-end">
-              Four NCO tools, adapted for the plant floor. Supervisors practise all four in Frontline Leader, then
+              Four NCO tools, adapted for the plant floor. Supervisors practice all four in Frontline Leader, then
               use them on their own shift.
             </p>
           </div>
@@ -496,6 +497,41 @@ export function Heritage() {
   );
 }
 
+/* -------------------------------------------------------------- fractional */
+
+/** A short band pointing to Fractional Executive Services, the offer beside Frontline 360. */
+export function FractionalBand() {
+  const root = useRef<HTMLElement>(null);
+  useReveal(root);
+  return (
+    <section ref={root} className="light bg-fog px-5 pb-20 text-ink sm:px-8 sm:pb-24" aria-labelledby="fractional-title">
+      <div
+        data-pop
+        className="relative mx-auto grid max-w-[1240px] gap-8 overflow-hidden rounded-[32px] bg-ink p-7 text-white sm:p-12 lg:grid-cols-[1.5fr_auto] lg:items-end lg:gap-16"
+      >
+        <Sheen />
+        <span aria-hidden className="fold bg-gold" />
+        <div className="relative">
+          <p className="eyebrow text-white/70">
+            <Spark className="size-3 text-gold" /> Also from Lyric
+          </p>
+          <h2 id="fractional-title" className="wide mt-5 text-[clamp(2rem,4vw,3.4rem)] leading-[1.02] font-extrabold tracking-[-0.04em]">
+            Senior operations leadership, part time
+          </h2>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">
+            Fractional Executive Services brings experienced operational leadership into your business on a part-time
+            basis, to guide strategy, stabilize operations and strengthen leadership teams. It can run alongside
+            Frontline 360 or on its own.
+          </p>
+        </div>
+        <div className="relative">
+          <Button href="/fractional-executive-services">Explore Fractional Services</Button>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ------------------------------------------------------------------- posts */
 
 export function Posts() {
@@ -506,7 +542,7 @@ export function Posts() {
       <div className="mx-auto max-w-[1240px] border-t border-ink/10 pt-16">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <h2 id="posts-title" data-split className="display text-[clamp(2.4rem,5vw,4.6rem)]">
-            Notes from the <Mark>DeckPlate</Mark>
+            Notes from the <Mark>Deckplate</Mark>
           </h2>
           <div data-fade>
             <Button href="/blog" tone="outline">
@@ -515,15 +551,15 @@ export function Posts() {
           </div>
         </div>
         <ul className="mt-10 grid gap-4 md:grid-cols-3">
-          {posts.map((post) => (
-            <li key={post.href} data-pop>
+          {postBodies.slice(0, 3).map((post) => (
+            <li key={post.slug} data-pop>
               <Link
-                href={post.href}
+                href={postHref(post.slug)}
                 className="group relative flex h-full min-h-[300px] flex-col justify-between overflow-hidden rounded-[28px] bg-white p-7 transition-colors duration-500 hover:bg-gold"
               >
                 <span className="flex items-center justify-between">
                   <span className="rounded-full bg-fog px-3 py-1.5 text-xs font-semibold transition-colors duration-500 group-hover:bg-ink group-hover:text-white">
-                    {post.date}
+                    {formatDate(post.date)}
                   </span>
                   <span className="grid size-12 place-items-center rounded-full bg-ink text-white transition-transform duration-500 ease-(--ease-back) group-hover:scale-110 group-hover:rotate-[360deg]">
                     <ArrowSwap className="size-4" />
@@ -551,7 +587,7 @@ export function Cta({
     </>
   ),
   text,
-  action = "Talk to us",
+  action = "Talk to Steven",
   bg = "bg-fog",
   shader = true,
 }: {
@@ -617,9 +653,9 @@ export function Cta({
             <a
               data-fade
               href={`mailto:${contact.email}`}
-              className="text-sm font-semibold break-all underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-gold"
+              className="text-sm font-semibold underline decoration-white/30 underline-offset-4 transition-colors hover:decoration-gold"
             >
-              {contact.email}
+              <EmailText email={contact.email} />
             </a>
           </div>
         </div>
@@ -686,8 +722,8 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <a href={`mailto:${contact.email}`} className="break-all text-white/85 hover:text-white">
-                  {contact.email}
+                <a href={`mailto:${contact.email}`} className="text-white/85 hover:text-white">
+                  <EmailText email={contact.email} />
                 </a>
               </li>
             </ul>

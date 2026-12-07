@@ -7,10 +7,12 @@ export const contact = {
   email: "stevenw@lyricperformancegroupinc.com",
 };
 
-export const navLinks = [
+// `mobile` is the fuller label used in the mobile menu, where there is room for it.
+export const navLinks: { label: string; mobile?: string; href: string }[] = [
   { label: "About", href: "/about" },
   { label: "Frontline 360", href: "/frontline-360" },
   { label: "Programs", href: "/#programs" },
+  { label: "Fractional Services", mobile: "Fractional Executive Services", href: "/fractional-executive-services" },
   { label: "Blog", href: "/blog" },
 ];
 
@@ -89,7 +91,7 @@ export const ncoTools: { name: string; civilian?: string; does: string }[] = [
     does: "Explain why the work matters and what success looks like, so people can make good decisions when the plan changes.",
   },
   {
-    name: "Brief-back",
+    name: "Brief-Back",
     civilian: "Confirm-Back",
     does: "The team repeats the plan in their own words, so the leader knows it landed and wasn’t just heard.",
   },
@@ -101,25 +103,6 @@ export const ncoTools: { name: string; civilian?: string; does: string }[] = [
   {
     name: "After Action Review",
     does: "Four questions to learn from any shift or event, without blame.",
-  },
-];
-
-export const posts = [
-  {
-    title: "The Leadership Gap Starts at the Point of Execution",
-    date: "Nov 17",
-    href: "/post/the-leadership-gap-starts-at-the-point-of-execution",
-  },
-  {
-    title: "Who Is Training the Frontline Leader?",
-    date: "Nov 17",
-    href: "/post/who-is-training-the-frontline-leader",
-  },
-  {
-    title:
-      "Executive Coaching for the Few, Practical Leadership Support for the Many",
-    date: "Nov 17",
-    href: "/post/executive-coaching-for-the-fewpractical-leadership-support-for-the-many",
   },
 ];
 
@@ -153,52 +136,6 @@ export const legalLinks = [
 
 /* ------------------------------------------------------------ inner pages */
 
-// Every article from the blog, newest first. Excerpts are the opening lines.
-export const allPosts = [
-  {
-    title: "The Leadership Gap Starts at the Point of Execution",
-    date: "Nov 17",
-    slug: "the-leadership-gap-starts-at-the-point-of-execution",
-    excerpt:
-      "The point of execution is where strategy becomes daily behavior. It is where a team decides whether a standard will be followed, whether a problem will be raised, and whether a customer commitment will be met.",
-  },
-  {
-    title: "Who Is Training the Frontline Leader?",
-    date: "Nov 17",
-    slug: "who-is-training-the-frontline-leader",
-    excerpt:
-      "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error.",
-  },
-  {
-    title: "Executive Coaching for the Few, Practical Leadership Support for the Many",
-    date: "Nov 17",
-    slug: "executive-coaching-for-the-fewpractical-leadership-support-for-the-many",
-    excerpt:
-      "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of frontline leaders make decisions every day without comparable support.",
-  },
-  {
-    title: "Investing in Employee Development for Manufacturing Success",
-    date: "Oct 27",
-    slug: "investing-in-employee-development-for-manufacturing-success",
-    excerpt:
-      "The key to sustained success in manufacturing lies not just in advanced machinery or innovative products, but in the people behind them.",
-  },
-  {
-    title: "Boost Safety Standards in Industrial Manufacturing Today",
-    date: "Oct 27",
-    slug: "boost-safety-standards-in-industrial-manufacturing-today",
-    excerpt:
-      "With more complex operations and new technology on the floor, the need for robust safety standards has never been more critical.",
-  },
-  {
-    title: "Enhancing Efficiency in Manufacturing Operations: Top Strategies",
-    date: "Oct 27",
-    slug: "enhancing-efficiency-in-manufacturing-operations-top-strategies",
-    excerpt:
-      "Manufacturing operations often face challenges that hold back productivity. Practical strategies, with examples, to help a plant run better.",
-  },
-].map((p) => ({ ...p, href: `/post/${p.slug}` }));
-
 // About page: Steven's full bio, in the client's words.
 export const bio = [
   "Steven Wieske is the Managing Principal of Lyric Performance Group, a Wisconsin-based operational leadership and business performance advisory firm serving industrial and manufacturing organizations. With more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through fractional executive leadership and practical operational guidance.",
@@ -218,13 +155,15 @@ export const industries = [
   "Flexible packaging",
 ];
 
-// Frontline 360 page: what each offering does, and its focus in a few words.
+// Frontline 360 page: who each program is for and what they leave with, its focus
+// in a few words, and its session format (from the program data above).
 export const foundations = [
   {
     name: "Frontline Leader",
     href: "/frontline-leader",
     focus: "Leading people and crews on the floor",
-    text: "Builds the core leadership skills supervisors need to set expectations, communicate clearly, and lead their crews with confidence.",
+    format: leader.format,
+    text: "For new and developing supervisors and leads, including people just promoted from the floor. They learn to lead themselves, then their people, then the mission, and leave with a 30-Day Action Plan.",
     image: "/images/programs/leader-coach.jpg",
     alt: "A supervisor going over paperwork with a team member in a plant aisle",
   },
@@ -232,7 +171,8 @@ export const foundations = [
     name: "Frontline Manager",
     href: "/frontline-manager",
     focus: "Managing teams, priorities, and processes",
-    text: "Equips managers to plan, coordinate, and support the supervisors who keep operations running day to day.",
+    format: programs[0].format,
+    text: "For leads and supervisors newly promoted into a manager’s role. They learn to own the area’s results, lead through other leaders, make sound trade-offs and build the bench, and leave with a Manager Portfolio.",
     image: "/images/programs/manager-walk.jpg",
     alt: "A manager and a team member walking an aisle of warehouse racking together",
   },
@@ -240,7 +180,8 @@ export const foundations = [
     name: "Frontline Safety",
     href: "/frontline-safety",
     focus: "Building safe work habits and accountability",
-    text: "Helps frontline leaders own safety on the floor, model safe behavior, and hold the line on standards that protect their people.",
+    format: programs[1].format,
+    text: "For a mixed group from the floor to the executive team. Leaders learn who owns what on safety, how a concern reaches the person who can act and how the answer gets back. They leave with a Safety Cadence Plan.",
     image: "/images/programs/safety-briefing.jpg",
     alt: "A leader in a high-visibility vest briefing a crew in safety gear",
   },
@@ -248,7 +189,8 @@ export const foundations = [
     name: "Frontline Performance",
     href: "/frontline-performance",
     focus: "Driving consistent operational results",
-    text: "Connects leadership to results, giving frontline teams practical tools to improve execution and hit their targets consistently.",
+    format: programs[2].format,
+    text: "For a manager or supervisor and the leads who report to them. They learn to read their board, see problems coming, act on what it shows and talk about the numbers without blame, and leave with a Board Playbook.",
     image: "/images/programs/performance-floor.jpg",
     alt: "A manager explaining the operation from a walkway above the production floor",
   },

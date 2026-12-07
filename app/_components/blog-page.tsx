@@ -2,8 +2,7 @@
 
 import Link from "next/link";
 import { useRef } from "react";
-import { allPosts } from "../content";
-import { postBodies } from "../post-content";
+import { formatDate, postBodies as allPosts, postHref } from "../post-content";
 import { CrossRibbons } from "./cross-ribbons";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { PageHero } from "./page-hero";
@@ -20,7 +19,7 @@ export function BlogPage() {
         crumb="Blog"
         title={
           <>
-            Notes from the <Mark>DeckPlate</Mark>
+            Notes from the <Mark>Deckplate</Mark>
           </>
         }
         intro="Short reads on leading at the point of execution: who trains the frontline leader, what good support looks like, and how plants raise their standards on safety and efficiency."
@@ -38,9 +37,6 @@ export function BlogPage() {
 }
 
 const topics = ["Frontline leadership", "Safety", "Efficiency", "Employee development", "Coaching"];
-
-/** topic and reading time for a post */
-const meta = (slug: string) => postBodies.find((p) => p.slug === slug)!;
 
 /** The three newest articles as cards dealt one under another as the page arrives. */
 function Stack() {
@@ -74,13 +70,13 @@ function Stack() {
     <div ref={root} className="mx-auto flex w-full max-w-[460px] flex-col gap-3 lg:mr-0">
       {cards.map((post, i) => (
         <Link
-          key={post.href}
-          href={post.href}
+          key={post.slug}
+          href={postHref(post.slug)}
           data-card
           className={`group flex items-center gap-4 rounded-[24px] p-4 pl-5 shadow-[0_24px_50px_-28px_rgb(0_0_0/0.55)] transition-[translate] duration-500 hover:-translate-y-1.5 ${tones[i]} ${shift[i]}`}
         >
           <span className="min-w-0 flex-1">
-            <span className={`text-xs font-semibold ${i === 2 ? "text-white/55" : "text-ink/60"}`}>{post.date}</span>
+            <span className={`text-xs font-semibold ${i === 2 ? "text-white/55" : "text-ink/60"}`}>{formatDate(post.date)}</span>
             <span className="mt-1 line-clamp-2 block text-[1.08rem] leading-snug font-semibold tracking-[-0.02em]">
               {post.title}
             </span>
@@ -105,7 +101,7 @@ function Articles() {
     <section ref={root} aria-label="Articles" className="light bg-fog px-5 pt-20 pb-24 text-ink sm:px-8 sm:pt-24">
       <div className="mx-auto max-w-[1240px]">
         <Link
-          href={lead.href}
+          href={postHref(lead.slug)}
           data-pop
           className="group relative block overflow-hidden rounded-[32px] bg-navy text-white"
           data-cursor="Read"
@@ -115,8 +111,8 @@ function Articles() {
             <span>
               <span className="flex flex-wrap items-center gap-3">
                 <span className="rounded-full bg-gold px-3 py-1.5 text-xs font-bold text-ink">Latest</span>
-                <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{lead.date}</span>
-                <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{meta(lead.slug).minutes} min read</span>
+                <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{formatDate(lead.date)}</span>
+                <span className="rounded-full bg-white/10 px-3 py-1.5 text-xs font-semibold">{lead.minutes} min read</span>
               </span>
               <span className="display mt-8 block text-[clamp(2.2rem,4.6vw,4.2rem)]">{lead.title}</span>
             </span>
@@ -140,18 +136,18 @@ function Articles() {
 
         <ul className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {rest.map((post, i) => (
-            <li key={post.href} data-pop className={i === 0 ? "lg:col-span-2" : ""}>
+            <li key={post.slug} data-pop className={i === 0 ? "lg:col-span-2" : ""}>
               <Link
-                href={post.href}
+                href={postHref(post.slug)}
                 className="group relative flex h-full min-h-[320px] flex-col justify-between gap-10 overflow-hidden rounded-[28px] bg-white p-7 transition-colors duration-500 hover:bg-gold"
               >
                 <span className="flex items-center justify-between gap-4">
                   <span className="flex flex-wrap gap-2 text-xs font-semibold">
                     <span className="rounded-full bg-fog px-3 py-1.5 transition-colors duration-500 group-hover:bg-ink group-hover:text-white">
-                      {meta(post.slug).topic}
+                      {post.topic}
                     </span>
                     <span className="rounded-full bg-fog px-3 py-1.5 transition-colors duration-500 group-hover:bg-white/60">
-                      {post.date} · {meta(post.slug).minutes} min
+                      {formatDate(post.date)} · {post.minutes} min
                     </span>
                   </span>
                   <span className="grid size-12 place-items-center rounded-full bg-ink text-white transition-transform duration-500 ease-(--ease-back) group-hover:scale-110 group-hover:rotate-[360deg]">

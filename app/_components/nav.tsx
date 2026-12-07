@@ -90,21 +90,21 @@ export function Nav() {
       data-open={open}
       className="pointer-events-none fixed inset-x-0 top-4 z-[70] flex justify-center px-4"
     >
-      <div data-pill className="pointer-events-auto relative w-full max-w-[760px]">
+      <div data-pill className="pointer-events-auto relative w-full max-w-[760px] lg:max-w-[920px]">
         <div className="flex h-14 items-center justify-between rounded-full border border-navy/10 bg-white/85 pr-1.5 pl-2 text-navy backdrop-blur-md">
           <Link href="/" className="flex items-center gap-2.5 text-[15px] font-semibold">
             <Image
               src="/images/logo-mark.png"
-              alt=""
+              alt="Lyric Performance Group"
               width={40}
               height={40}
               className="rounded-full"
             />
-            <span className="hidden sm:inline">Lyric Performance Group</span>
-            <span className="sm:hidden">Lyric</span>
+            <span aria-hidden className="hidden lg:inline">Lyric Performance Group</span>
+            <span aria-hidden className="lg:hidden">Lyric</span>
           </Link>
           <nav aria-label="Main" className="hidden md:block">
-            <ul className="flex items-center gap-7">
+            <ul className="flex items-center gap-5 whitespace-nowrap lg:gap-7">
               {navLinks.map((link) =>
                 link.label === "Programs" ? (
                   <ProgramsMenu key={link.href} href={link.href} />
@@ -150,9 +150,9 @@ export function Nav() {
                 <Link
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className="flex h-14 items-center rounded-2xl px-4 text-2xl font-medium tracking-[-0.02em] transition-colors duration-200 hover:bg-mist"
+                  className="flex min-h-14 items-center rounded-2xl px-4 py-2 text-2xl leading-tight font-medium tracking-[-0.02em] transition-colors duration-200 hover:bg-mist"
                 >
-                  {link.label}
+                  {link.mobile ?? link.label}
                 </Link>
                 {link.label === "Programs" && (
                   <ul className="mb-2 ml-4 border-l border-navy/10 pl-3">

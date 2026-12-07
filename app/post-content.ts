@@ -9,7 +9,10 @@ export type PostBlock =
 export type Post = {
   slug: string;
   title: string;
+  /** publish date as YYYY-MM-DD */
   date: string;
+  /** a line or two for cards and search results */
+  excerpt: string;
   topic: string;
   /** the post's own header image, where it has one */
   image: string | null;
@@ -18,11 +21,13 @@ export type Post = {
   body: PostBlock[];
 };
 
-export const postBodies: Post[] = [
+const allPostBodies: Post[] = [
   {
     slug: "the-leadership-gap-starts-at-the-point-of-execution",
     title: "The Leadership Gap Starts at the Point of Execution",
-    date: "Nov 17",
+    date: "2026-11-17",
+    excerpt:
+      "The point of execution is where strategy becomes daily behavior. It is where a team decides whether a standard will be followed, whether a problem will be raised, and whether a customer commitment will be met.",
     topic: "Frontline leadership",
     image: null,
     imageAlt: null,
@@ -65,7 +70,9 @@ export const postBodies: Post[] = [
   {
     slug: "who-is-training-the-frontline-leader",
     title: "Who Is Training the Frontline Leader?",
-    date: "Nov 17",
+    date: "2026-11-17",
+    excerpt:
+      "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error.",
     topic: "Frontline leadership",
     image: null,
     imageAlt: null,
@@ -109,7 +116,9 @@ export const postBodies: Post[] = [
     slug: "executive-coaching-for-the-fewpractical-leadership-support-for-the-many",
     title:
       "Executive Coaching for the Few—Practical Leadership Support for the Many",
-    date: "Nov 17",
+    date: "2026-11-17",
+    excerpt:
+      "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of frontline leaders make decisions every day without comparable support.",
     topic: "Coaching",
     image: null,
     imageAlt: null,
@@ -152,7 +161,9 @@ export const postBodies: Post[] = [
   {
     slug: "investing-in-employee-development-for-manufacturing-success",
     title: "Investing in Employee Development for Manufacturing Success",
-    date: "Oct 27",
+    date: "2026-10-27",
+    excerpt:
+      "The key to sustained success in manufacturing lies not just in advanced machinery or innovative products, but in the people behind them.",
     topic: "Employee development",
     image:
       "/images/blog/investing-in-employee-development-for-manufacturing-success.jpg",
@@ -353,7 +364,9 @@ export const postBodies: Post[] = [
   {
     slug: "boost-safety-standards-in-industrial-manufacturing-today",
     title: "Boost Safety Standards in Industrial Manufacturing Today",
-    date: "Oct 27",
+    date: "2026-10-27",
+    excerpt:
+      "With more complex operations and new technology on the floor, the need for robust safety standards has never been more critical.",
     topic: "Safety",
     image:
       "/images/blog/boost-safety-standards-in-industrial-manufacturing-today.jpg",
@@ -584,7 +597,9 @@ export const postBodies: Post[] = [
   {
     slug: "enhancing-efficiency-in-manufacturing-operations-top-strategies",
     title: "Enhancing Efficiency in Manufacturing Operations: Top Strategies",
-    date: "Oct 27",
+    date: "2026-10-27",
+    excerpt:
+      "Manufacturing operations often face challenges that hold back productivity. Practical strategies, with examples, to help a plant run better.",
     topic: "Efficiency",
     image:
       "/images/blog/enhancing-efficiency-in-manufacturing-operations-top-strategies.jpg",
@@ -859,3 +874,18 @@ export const postBodies: Post[] = [
     ],
   },
 ];
+
+/** Every post, newest first. Posts with the same date keep the order above. */
+export const postBodies = [...allPostBodies].sort((a, b) => b.date.localeCompare(a.date));
+
+export const postHref = (slug: string) => `/post/${slug}`;
+
+/** "2026-11-17" → "Nov 17, 2026" */
+export function formatDate(date: string) {
+  return new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+}

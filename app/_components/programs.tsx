@@ -227,7 +227,7 @@ export function Programs() {
               >
                 <span>
                   <span className="block text-xl leading-tight font-semibold tracking-tight">Not sure which one fits?</span>
-                  <span className="mt-1 block text-sm text-ink/75">Tell us who you want to develop.</span>
+                  <span className="mt-1 block text-sm text-ink/75">Tell Steven who you want to develop.</span>
                 </span>
                 <span className="grid size-14 shrink-0 place-items-center rounded-full bg-ink text-gold transition-transform duration-500 ease-(--ease-back) group-hover:scale-110">
                   <ArrowSwap className="size-5" />

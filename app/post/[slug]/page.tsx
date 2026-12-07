@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { InnerShell } from "../../_components/inner/shell";
 import { PostPage } from "../../_components/post-page";
-import { allPosts } from "../../content";
 import { postBodies } from "../../post-content";
 
 export function generateStaticParams() {
@@ -13,7 +12,7 @@ export async function generateMetadata({ params }: PageProps<"/post/[slug]">): P
   const { slug } = await params;
   const post = postBodies.find((p) => p.slug === slug);
   if (!post) return {};
-  const excerpt = allPosts.find((p) => p.slug === slug)?.excerpt;
+  const excerpt = post.excerpt;
   return {
     title: post.title,
     description: excerpt,

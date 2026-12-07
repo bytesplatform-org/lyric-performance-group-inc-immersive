@@ -3,8 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useRef } from "react";
-import { allPosts } from "../content";
-import type { Post, PostBlock } from "../post-content";
+import { formatDate, type Post, type PostBlock } from "../post-content";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { entranceDelay } from "./page-transition";
 import { Photo } from "./photo";
@@ -97,7 +96,7 @@ function Header({ post, lede }: { post: Post; lede: string }) {
               {post.topic}
             </span>
             <span data-meta className="rounded-full bg-white/10 px-3 py-1.5">
-              {post.date}
+              {formatDate(post.date)}
             </span>
             <span data-meta className="rounded-full bg-white/10 px-3 py-1.5">
               {post.minutes} min read
@@ -229,7 +228,6 @@ function Body({ post, body, headings }: { post: Post; body: PostBlock[]; heading
 function KeepReading({ posts }: { posts: Post[] }) {
   const root = useRef<HTMLElement>(null);
   useReveal(root);
-  const excerpt = (slug: string) => allPosts.find((p) => p.slug === slug)?.excerpt ?? "";
 
   return (
     <section ref={root} className="light bg-fog px-5 pb-24 text-ink sm:px-8" aria-labelledby="more-title">
@@ -265,7 +263,7 @@ function KeepReading({ posts }: { posts: Post[] }) {
                 <span>
                   <span className="block text-[1.7rem] leading-[1.12] font-semibold tracking-[-0.03em]">{p.title}</span>
                   <span className="mt-4 line-clamp-2 block leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-ink/80">
-                    {excerpt(p.slug)}
+                    {p.excerpt}
                   </span>
                 </span>
               </Link>

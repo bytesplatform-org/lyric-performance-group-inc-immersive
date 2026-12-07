@@ -7,6 +7,7 @@ import {
   About,
   Cta,
   Footer,
+  FractionalBand,
   Heritage,
   HowItRuns,
   PillarsMarquee,
@@ -43,6 +44,7 @@ export default function Home() {
         <PillarsMarquee />
         <HowItRuns />
         <Heritage />
+        <FractionalBand />
         <Posts />
         <Cta />
       </main>

@@ -233,7 +233,17 @@ function Profile() {
               <ArrowSwap className="size-3.5" />
             </span>
           </Link>
-          <figure data-pop className="relative mt-12 overflow-hidden rounded-[28px]">
+          <div data-pop className="mt-12 grid place-items-center rounded-[28px] bg-white px-6 py-8 sm:py-10">
+            <Image
+              src="/images/logo/lyric-logo-tagline.png"
+              alt="Lyric Performance Group"
+              width={2386}
+              height={1226}
+              sizes="(min-width: 640px) 420px, 80vw"
+              className="h-auto w-full max-w-[420px]"
+            />
+          </div>
+          <figure data-pop className="relative mt-4 overflow-hidden rounded-[28px]">
             <div className="relative aspect-[16/10]">
               <Image
                 src="/images/about/shift-huddle.jpg"

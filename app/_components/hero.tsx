@@ -164,7 +164,7 @@ export function Hero() {
         <div data-hero-photo className="absolute inset-0">
           <div ref={media} className="absolute inset-0">
             <div className="absolute inset-0 saturate-[1.15] contrast-[1.12] brightness-[1.06] hue-rotate-[22deg]">
-              <Image src="/images/hero.jpg" alt="" fill preload sizes="100vw" className="object-cover" />
+              <Image src="/images/hero.jpg" alt="Plant leaders in hard hats talking on a manufacturing floor" fill preload sizes="100vw" className="object-cover" />
               <HeroVideos />
             </div>
           </div>
@@ -193,7 +193,7 @@ export function Hero() {
                 manufacturing plants, on site and around your shifts.
               </p>
               <div data-hero-in className="pointer-events-auto mt-7 flex flex-wrap gap-3">
-                <Button href="/contact">Talk to us</Button>
+                <Button href="/contact">Talk to Steven</Button>
                 <Button href="#programs" tone="ghost">
                   See the programs
                 </Button>

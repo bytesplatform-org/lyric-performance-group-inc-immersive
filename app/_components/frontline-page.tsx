@@ -22,12 +22,12 @@ export function FrontlinePage() {
             Frontline 360: lead where <Mark>work happens</Mark>
           </>
         }
-        intro="A practical development system for those who lead work at the point of execution. Four connected offerings. One system built for manufacturing and industrial teams."
+        intro="A practical development system for those who lead work at the point of execution. Four connected programs. One system built for manufacturing and industrial teams."
         actions={
           <>
-            <Button href="/contact">Talk to our team</Button>
+            <Button href="/contact">Talk to Steven</Button>
             <Button href="#foundations" tone="ghost">
-              See the four offerings
+              See the four programs
             </Button>
           </>
         }
@@ -41,13 +41,13 @@ export function FrontlinePage() {
               className="aspect-square rounded-[32px]"
             />
             <span className="float-y absolute bottom-6 -left-3 rounded-full bg-gold px-4 py-2 text-sm font-bold text-ink shadow-[0_14px_40px_-12px_rgb(239_184_63/0.7)] sm:-left-6">
-              Four offerings, one system
+              Four programs, one system
             </span>
             <div className="absolute -top-12 -right-10 hidden text-white sm:block">
               <CircleBadge
                 text="Leader • Manager • Safety • Performance • "
                 href="#foundations"
-                label="See the four offerings"
+                label="See the four programs"
                 className="spin-slow-host bg-ink/70 backdrop-blur-md"
               />
             </div>
@@ -68,8 +68,8 @@ export function FrontlinePage() {
             Ready to build stronger leadership at the point of <Mark>execution?</Mark>
           </>
         }
-        text="Talk with Lyric Performance Group about putting Frontline 360 to work across your leaders, managers, safety, and performance."
-        action="Talk to our team"
+        text="Talk with Steven about putting Frontline 360 to work across your leaders, managers, safety, and performance."
+        action="Talk to Steven"
         shader={false}
       />
     </>
@@ -90,7 +90,7 @@ function arc(from: number, to: number, r = R) {
 }
 
 /**
- * Four quarters of one ring, one per offering. The active quarter lights up
+ * Four quarters of one ring, one per program. The active quarter lights up
  * and the ring turns it to the top; the labels ride along but stay upright.
  */
 function Wheel({ active }: { active: number }) {
@@ -174,7 +174,7 @@ function Foundations() {
   const [active, setActive] = useState(0);
   useReveal(root);
 
-  // as each offering crosses the middle of the screen, the wheel turns to it
+  // as each program crosses the middle of the screen, the wheel turns to it
   useGSAP(
     () => {
       const triggers = gsap.utils.toArray<HTMLElement>("[data-foundation]").map((el, i) =>
@@ -199,7 +199,7 @@ function Foundations() {
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70 lg:justify-self-end">
             Frontline 360 is Lyric Performance Group’s development system for the people who lead work at the point
-            of execution. Four connected offerings build the skills your supervisors, managers, and teams use on the
+            of execution. Four connected programs build the skills your supervisors, managers and teams use on the
             floor every shift.
           </p>
         </div>
@@ -244,7 +244,8 @@ function Foundations() {
                           <ArrowSwap className="size-4" />
                         </span>
                       </span>
-                      <span className="mt-1 block text-sm font-semibold text-gold">{f.focus}</span>
+                      <span className="mt-1 block text-sm text-white/60">{f.format}</span>
+                      <span className="mt-2 block text-sm font-semibold text-gold">{f.focus}</span>
                     </span>
                     <span className="text-[1rem] leading-relaxed text-white/70">{f.text}</span>
                   </span>
@@ -307,8 +308,13 @@ function Why() {
                 Results on the floor depend on the supervisors, leads, and managers running each shift.
               </p>
               <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">
-                Frontline 360 connects four focused offerings into one system, so your people build the skills they
+                Frontline 360 connects four focused programs into one system, so your people build the skills they
                 need for safe, efficient, consistent operations.
+              </p>
+              <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">
+                Every program is delivered on site, at your plant, in three-hour sessions about a week apart. Between
+                sessions, participants put what they learned to work on their own shift, and structured follow-ups
+                after the program keep the habits in place.
               </p>
             </div>
             <figure className="relative">
@@ -345,7 +351,7 @@ function Why() {
             ))}
           </ul>
           <p data-fade className="mt-8 text-lg font-semibold">
-            One system. Four offerings. Built for manufacturing and industrial teams.
+            One system. Four programs. Built for manufacturing and industrial teams.
           </p>
           <p data-fade className="mt-3 text-navy-2">
             Also available: experienced operational leadership on a part-time basis.{" "}

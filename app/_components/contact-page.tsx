@@ -8,7 +8,7 @@ import { gsap, useGSAP, MQ } from "./gsap";
 import { PageHero } from "./page-hero";
 import { entranceDelay } from "./page-transition";
 import { useReveal } from "./reveal";
-import { ArrowSwap, CircleBadge, Mark, Spark } from "./ui";
+import { ArrowSwap, CircleBadge, EmailText, Mark, Spark } from "./ui";
 
 export function ContactPage() {
   return (
@@ -48,7 +48,7 @@ function Direct() {
   );
 
   return (
-    <div ref={root} className="relative mx-auto w-full max-w-[440px] lg:mr-0">
+    <div ref={root} className="relative mx-auto w-full max-w-[440px] sm:mb-8 lg:mr-0">
       <div data-direct className="relative rounded-[32px] bg-white p-6 text-ink shadow-[0_40px_80px_-40px_rgb(0_0_0/0.55)] sm:p-7">
         <span className="fold bg-gold" aria-hidden />
         <div data-direct-line className="flex items-center gap-4">
@@ -78,12 +78,22 @@ function Direct() {
         <a
           data-direct-line
           href={`mailto:${contact.email}`}
-          className="mt-3 block text-sm font-semibold break-all underline decoration-ink/25 underline-offset-4 hover:decoration-gold"
+          className="mt-3 block text-sm font-semibold underline decoration-ink/25 underline-offset-4 hover:decoration-gold"
         >
-          {contact.email}
+          <EmailText email={contact.email} />
         </a>
+        <div data-direct-line className="mt-6 border-t border-dashed border-ink/20 pt-5">
+          <Image
+            src="/images/logo/lyric-logo-tagline.png"
+            alt="Lyric Performance Group"
+            width={2386}
+            height={1226}
+            sizes="400px"
+            className="h-auto w-full"
+          />
+        </div>
       </div>
-      <div data-direct-badge className="absolute -right-8 -bottom-20 hidden text-white sm:block">
+      <div data-direct-badge className="absolute -right-8 -bottom-28 hidden text-white sm:block">
         <CircleBadge
           text="Send an inquiry • On site at your plant • "
           href="#inquiry"
@@ -169,7 +179,7 @@ function Inquiry() {
                 <ArrowSwap className="size-4" />
               </span>
             </span>
-            <span className="text-lg font-semibold break-all">{contact.email}</span>
+            <span className="text-lg font-semibold"><EmailText email={contact.email} /></span>
           </a>
           <a
             data-pop
@@ -203,7 +213,7 @@ function Inquiry() {
                 Your email app should have opened with the inquiry filled in. Send it from there. If nothing opened,
                 write to{" "}
                 <a href={`mailto:${contact.email}`} className="font-semibold text-ink underline underline-offset-4">
-                  {contact.email}
+                  <EmailText email={contact.email} />
                 </a>{" "}
                 or call {contact.phone}.
               </p>

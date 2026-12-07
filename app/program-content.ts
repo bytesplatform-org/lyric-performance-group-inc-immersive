@@ -83,7 +83,7 @@ export const leaderDetail: ProgramDetail = {
     {
       title: "Lead People",
       tag: "Pillar two",
-      text: "Clear direction, listening and feedback, accountability and the difficult conversation, practised in a role play with the Leadership Partner.",
+      text: "Clear direction, listening and feedback, accountability and the difficult conversation, practiced in a role play with the Leadership Partner.",
       tools: ["Four-Part Directive", "Commander’s Intent", "Brief-Back", "Behavior, Impact, Next Step", "Accountability Plan", "Prepare, Open, Listen, Close"],
       field: {
         title: "Lead people on the floor",
@@ -272,7 +272,7 @@ export const safetyDetail: ProgramDetail = {
     {
       title: "Sustain It: Run the Safety Cadence",
       tag: "Sustain It",
-      text: "Build the meeting rhythm for every level, practise brief, execute, debrief, and build the site’s own Safety Cadence Plan as the capstone.",
+      text: "Build the meeting rhythm for every level, practice brief, execute, debrief, and build the site’s own Safety Cadence Plan as the capstone.",
       tools: ["Cadence Meeting Cards", "Leading Indicator Board", "Brief Triggers", "Pre-Work Brief", "Debrief and After Action Review"],
     },
   ],

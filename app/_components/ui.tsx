@@ -57,6 +57,17 @@ export function Clipboard({ className = "" }: { className?: string }) {
   );
 }
 
+/* An email address that can only wrap after the "@", never mid-word. */
+export function EmailText({ email }: { email: string }) {
+  const [user, domain] = email.split("@");
+  return (
+    <>
+      {user}@<wbr />
+      {domain}
+    </>
+  );
+}
+
 /* A word or phrase set in a pill. The background is scaled in by the reveal. */
 export function Mark({ children, dark = false }: { children: ReactNode; dark?: boolean }) {
   return (
@@ -136,19 +147,20 @@ export function CircleBadge({
   );
 }
 
-/* The site mark: the LP monogram on a white disc (the artwork is navy) plus the name. */
-export function Logo({ light = false }: { light?: boolean }) {
+/* The full logo (no tagline) on a white panel, since the artwork is navy and grey
+   and there is no light version for dark backgrounds yet. Cropped from the
+   tagline version; swap in Steven's own no-tagline file when it arrives. */
+export function Logo() {
   return (
-    <span className="flex items-center gap-2.5">
-      <span className="grid size-11 place-items-center rounded-full bg-white">
-        <Image src="/images/logo-mark.png" alt="" width={40} height={40} className="rounded-full" />
-      </span>
-      <span className={`leading-none ${light ? "text-ink" : "text-white"}`}>
-        <span className="block text-[0.95rem] font-bold tracking-tight">Lyric</span>
-        <span className={`block text-[0.62rem] font-medium ${light ? "text-navy-2" : "text-ash"}`}>
-          Performance Group
-        </span>
-      </span>
-    </span>
+    <Link href="/" className="inline-block rounded-[24px] bg-white px-6 py-5 transition-transform duration-500 ease-(--ease-back) hover:-rotate-2">
+      <Image
+        src="/images/logo/lyric-logo.png"
+        alt="Lyric Performance Group"
+        width={1084}
+        height={910}
+        sizes="160px"
+        className="h-auto w-[150px]"
+      />
+    </Link>
   );
 }
