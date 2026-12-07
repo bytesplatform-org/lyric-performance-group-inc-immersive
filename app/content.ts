@@ -218,13 +218,6 @@ export const industries = [
   "Flexible packaging",
 ];
 
-// Business development: Leverage, Partnerships, Growth.
-export const lpg = [
-  { letter: "L", name: "Leverage", text: "Unlock the relationships, assets and insights you already have." },
-  { letter: "P", name: "Partnerships", text: "Build strategic alliances that open new markets and opportunities." },
-  { letter: "G", name: "Growth", text: "Turn opportunity into measurable, sustainable revenue." },
-];
-
 // Frontline 360 page: what each offering does, and its focus in a few words.
 export const foundations = [
   {

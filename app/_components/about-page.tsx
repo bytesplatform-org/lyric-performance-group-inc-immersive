@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef } from "react";
-import { bio, contact, industries, lpg, roles } from "../content";
+import { bio, contact, industries, roles } from "../content";
 import { gsap, useGSAP, MQ } from "./gsap";
 import { CrossRibbons } from "./cross-ribbons";
 import { entranceDelay } from "./page-transition";
@@ -28,7 +28,6 @@ export function AboutPage() {
       <Profile />
       <Numbers />
       <Service />
-      <Development />
       <Cta
         shader={false}
         kicker="Work with Steven"
@@ -334,7 +333,7 @@ function Service() {
 
   return (
     <section ref={root} className="light relative" aria-labelledby="service-title">
-      <div data-sheet className="origin-top rounded-t-[40px] bg-fog px-5 pt-20 pb-12 text-ink sm:px-8 sm:pt-28">
+      <div data-sheet className="origin-top rounded-t-[40px] bg-fog px-5 pt-20 pb-24 text-ink sm:px-8 sm:pt-28 sm:pb-28">
         <div className="mx-auto max-w-[1240px]">
           <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
             <h2 id="service-title" data-split className="display text-[clamp(2.6rem,6.2vw,5.8rem)]">
@@ -382,63 +381,6 @@ function Service() {
             ))}
           </ul>
         </div>
-      </div>
-    </section>
-  );
-}
-
-/* --------------------------------------------------- business development */
-
-function Development() {
-  const root = useRef<HTMLElement>(null);
-  useReveal(root);
-
-  return (
-    <section ref={root} className="light bg-fog px-5 pt-16 pb-24 text-ink sm:px-8 sm:pb-28" aria-labelledby="bd-title">
-      <div className="mx-auto max-w-[1240px] border-t border-ink/10 pt-16">
-        <p data-fade className="eyebrow mb-6 text-navy-2">
-          <Spark className="size-3 text-gold" /> Business development
-        </p>
-        <div className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
-          <h2 id="bd-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-            Leadership potential, turned into <Mark dark>daily execution</Mark>
-          </h2>
-          <div className="space-y-5 text-lg leading-relaxed text-navy-2">
-            <p data-fade>
-              We build clearer communication, stronger accountability, and habits that support safe, consistent
-              performance in the people closest to the work.
-            </p>
-            <p data-fade>
-              Our approach connects frontline leadership, management, performance, and safety awareness in ways that
-              fit the real pace of industrial operations.
-            </p>
-          </div>
-        </div>
-
-        <ul className="mt-14 grid gap-4 md:grid-cols-3" style={{ perspective: "1000px" }}>
-          {lpg.map((item) => (
-            <li
-              key={item.name}
-              data-pop
-              data-tilt
-              className="group relative flex min-h-[320px] flex-col justify-between overflow-hidden rounded-[28px] border border-ink/8 bg-white p-7 transition-colors duration-500 hover:bg-ink hover:text-white"
-            >
-              <span className="fold bg-cream transition-colors duration-500 group-hover:bg-gold" aria-hidden />
-              <span
-                aria-hidden
-                className="wide text-[clamp(7rem,12vw,10rem)] leading-[0.8] font-extrabold tracking-[-0.06em] text-transparent transition-colors duration-500 [-webkit-text-stroke:2px_var(--color-ink)] group-hover:text-gold group-hover:[-webkit-text-stroke:2px_var(--color-gold)]"
-              >
-                {item.letter}
-              </span>
-              <div>
-                <h3 className="text-[2rem] leading-none font-semibold tracking-[-0.03em]">{item.name}</h3>
-                <p className="mt-3 text-[1.02rem] leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
-                  {item.text}
-                </p>
-              </div>
-            </li>
-          ))}
-        </ul>
       </div>
     </section>
   );
