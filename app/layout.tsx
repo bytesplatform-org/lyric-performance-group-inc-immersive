@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Archivo } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { PageTransition } from "./_components/page-transition";
 
@@ -8,6 +9,13 @@ const archivo = Archivo({
   variable: "--font-archivo",
   subsets: ["latin"],
   axes: ["wdth"],
+});
+
+// Roman capitals for the footer's "Lyric" wordmark only (SIL OFL).
+const constantine = localFont({
+  src: "./fonts/Constantine.ttf",
+  variable: "--font-constantine",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -22,7 +30,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     // The page's inline script marks <html> as loading before hydration.
-    <html lang="en" className={`${archivo.variable} antialiased`} suppressHydrationWarning>
+    <html lang="en" className={`${archivo.variable} ${constantine.variable} antialiased`} suppressHydrationWarning>
       <body className="font-sans">
         {children}
         <PageTransition />

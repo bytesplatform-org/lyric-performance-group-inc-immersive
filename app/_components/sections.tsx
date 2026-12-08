@@ -763,7 +763,7 @@ export function Footer() {
       <p
         data-word
         aria-hidden
-        className="wide mt-6 flex justify-center overflow-hidden text-[24vw] leading-[0.78] font-extrabold tracking-[-0.06em] text-white/[0.1] select-none"
+        className="mt-6 flex justify-center overflow-hidden font-roman text-[24vw] leading-[0.8] tracking-[-0.02em] text-white/40 select-none"
       >
         {"Lyric".split("").map((c, i) => (
           <span key={i} className="inline-block">
