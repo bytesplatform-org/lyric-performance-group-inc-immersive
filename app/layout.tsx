@@ -3,6 +3,7 @@ import { Archivo } from "next/font/google";
 import localFont from "next/font/local";
 import "./globals.css";
 import { PageTransition } from "./_components/page-transition";
+import { siteUrl } from "./site";
 
 // One family for everything. Its width axis gives the condensed headlines.
 const archivo = Archivo({
@@ -19,12 +20,16 @@ const constantine = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Lyric Performance Group | Frontline 360",
     template: "%s | Lyric Performance Group",
   },
   description:
     "On-site leadership training for the supervisors, leads and managers who run the work in manufacturing plants.",
+  verification: {
+    google: "8EPypX2fSteNja28PPF-TeHpG0SR4it3iaXcALXD2oA",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
