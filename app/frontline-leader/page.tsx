@@ -6,8 +6,11 @@ import { Mark } from "../_components/ui";
 import { leaderDetail } from "../program-content";
 
 export const metadata: Metadata = {
-  title: "Frontline Leader",
-  description: "Three sessions that turn a new frontline supervisor into a leader who leads themselves, their people and the mission, with a 30-Day Action Plan and two follow-ups.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Supervisor & Team Lead Training for Manufacturers" },
+  description:
+    "On-site supervisor and team lead training for manufacturers in Waukesha and the Milwaukee area. Three sessions plus follow-ups. Request a consultation.",
+  keywords: ["supervisor training Waukesha"],
 };
 
 export default function Page() {

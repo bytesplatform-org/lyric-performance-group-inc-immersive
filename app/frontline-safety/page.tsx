@@ -6,8 +6,11 @@ import { Mark } from "../_components/ui";
 import { safetyDetail } from "../program-content";
 
 export const metadata: Metadata = {
-  title: "Frontline Safety",
-  description: "A leadership development program for every level of a site: who owns what on safety, how concerns move up and decisions come back down, and the cadence that keeps it going.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Safety Leadership & Communication Training" },
+  description:
+    "Safety leadership training for plant teams: safety communication, shift handoffs, pre-job briefings and after action reviews. Ask about on-site sessions.",
+  keywords: ["safety leadership training"],
 };
 
 export default function Page() {

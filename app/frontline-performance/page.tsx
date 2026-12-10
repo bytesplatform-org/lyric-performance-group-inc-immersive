@@ -6,8 +6,11 @@ import { Mark } from "../_components/ui";
 import { performanceDetail } from "../program-content";
 
 export const metadata: Metadata = {
-  title: "Frontline Performance",
-  description: "Leads and managers learn to lead from the board with the data the plant already has: read it, see problems coming, act on it and talk about it without blame.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Leading With Data: KPI Training for Supervisors" },
+  description:
+    "KPI training that teaches supervisors and managers to lead with the production metrics your plant already tracks. On site in Wisconsin. Get in touch.",
+  keywords: ["KPI training for supervisors"],
 };
 
 export default function Page() {

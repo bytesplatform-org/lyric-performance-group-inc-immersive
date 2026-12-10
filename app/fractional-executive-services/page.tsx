@@ -3,9 +3,11 @@ import { FractionalPage } from "../_components/fractional-page";
 import { InnerShell } from "../_components/inner/shell";
 
 export const metadata: Metadata = {
-  title: "Fractional Executive Services",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Fractional Operations Executive | Southeast Wisconsin" },
   description:
-    "Strategic capacity without the full-time overhead: experienced operational leadership on a part-time basis, built on Navy NCO principles of discipline, accountability and execution.",
+    "Part-time operations leadership for Wisconsin manufacturers: guide strategy, stabilize operations and strengthen leadership teams. Talk to Steven today.",
+  keywords: ["fractional operations executive Wisconsin"],
 };
 
 export default function Page() {

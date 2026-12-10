@@ -4,8 +4,11 @@ import { LegalPage } from "../_components/legal-page";
 import { accessibility } from "../legal-content";
 
 export const metadata: Metadata = {
-  title: "Accessibility Statement",
-  description: "How the Lyric Performance Group website works for everyone, and how to tell us about a barrier.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Accessibility Statement | Lyric Performance Group" },
+  description:
+    "Our commitment to a website that works for everyone: the WCAG 2.2 AA standard we follow, known limitations and how to report an accessibility barrier.",
+  keywords: ["Lyric Performance Group accessibility"],
 };
 
 export default function Page() {

@@ -6,8 +6,11 @@ import { Mark } from "../_components/ui";
 import { managerDetail } from "../program-content";
 
 export const metadata: Metadata = {
-  title: "Frontline Manager",
-  description: "Six sessions for newly promoted frontline managers: own the area's results, lead through other leaders, make sound trade-offs and build the bench.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "New Manager Training for Manufacturing Leaders" },
+  description:
+    "Six-session manager training for manufacturing: delegate, coach, hold leaders accountable and plan succession. On site in southeast Wisconsin. Call today.",
+  keywords: ["manager training for manufacturing"],
 };
 
 export default function Page() {

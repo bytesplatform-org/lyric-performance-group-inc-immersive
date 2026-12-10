@@ -3,9 +3,11 @@ import { BlogPage } from "../_components/blog-page";
 import { InnerShell } from "../_components/inner/shell";
 
 export const metadata: Metadata = {
-  title: "Blog",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Manufacturing Leadership Blog | Notes from the Deckplate" },
   description:
-    "Articles on frontline leadership, safety and efficiency in manufacturing from Lyric Performance Group.",
+    "Practical articles on frontline leadership, plant safety and production performance for supervisors and managers at manufacturers. Read the latest posts.",
+  keywords: ["manufacturing leadership blog"],
 };
 
 export default function Page() {

@@ -3,9 +3,11 @@ import { AboutPage } from "../_components/about-page";
 import { InnerShell } from "../_components/inner/shell";
 
 export const metadata: Metadata = {
-  title: "About",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "About Steven Wieske | Veteran-Owned, Pewaukee WI" },
   description:
-    "Steven Wieske and Lyric Performance Group: a Wisconsin-based operational leadership and business performance advisory firm serving industrial and manufacturing organizations.",
+    "Steven Wieske: Navy veteran and former plant manager with 20+ years in manufacturing operations. Veteran-owned, based in Pewaukee, WI. Meet Steven.",
+  keywords: ["veteran-owned manufacturing consultant"],
 };
 
 export default function Page() {

@@ -4,8 +4,11 @@ import { LegalPage } from "../_components/legal-page";
 import { privacy } from "../legal-content";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
-  description: "How Lyric Performance Group handles information when you visit this website or get in touch.",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Privacy Policy | Lyric Performance Group" },
+  description:
+    "How Lyric Performance Group collects, uses, shares and protects your information when you visit our website or send us a consultation request.",
+  keywords: ["Lyric Performance Group privacy policy"],
 };
 
 export default function Page() {

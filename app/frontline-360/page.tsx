@@ -3,9 +3,11 @@ import { FrontlinePage } from "../_components/frontline-page";
 import { InnerShell } from "../_components/inner/shell";
 
 export const metadata: Metadata = {
-  title: "Frontline 360",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Frontline 360 Leadership Development System" },
   description:
-    "Frontline 360 is a practical development system for those who lead work at the point of execution: Frontline Leader, Manager, Safety and Performance.",
+    "Frontline 360 is a leadership development program for manufacturers, covering supervisors, managers, safety and performance. Request a consultation.",
+  keywords: ["leadership development program for manufacturers"],
 };
 
 export default function Page() {

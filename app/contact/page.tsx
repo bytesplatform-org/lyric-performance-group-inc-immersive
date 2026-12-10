@@ -3,9 +3,11 @@ import { ContactPage } from "../_components/contact-page";
 import { InnerShell } from "../_components/inner/shell";
 
 export const metadata: Metadata = {
-  title: "Contact",
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Request a Consultation | Lyric Performance Group" },
   description:
-    "Bring frontline leadership to your team. Contact Lyric Performance Group by email, phone or the inquiry form.",
+    "Talk to a manufacturing training consultant serving Waukesha, Milwaukee and southeast Wisconsin. Call 262-212-8742 or send a consultation request.",
+  keywords: ["manufacturing training consultant Milwaukee"],
 };
 
 export default function Page() {

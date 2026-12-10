@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Hero } from "./_components/hero";
 import { Interactions } from "./_components/interactions";
 import { Loader } from "./_components/loader";
@@ -17,6 +18,14 @@ import {
 } from "./_components/sections";
 import { SmoothScroll } from "./_components/smooth-scroll";
 import { Trail } from "./_components/trail";
+
+export const metadata: Metadata = {
+  // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
+  title: { absolute: "Manufacturing Leadership Training | Waukesha, WI" },
+  description:
+    "On-site leadership training for supervisors, team leads and managers at Wisconsin manufacturers. Serving Waukesha County. Request a consultation.",
+  keywords: ["manufacturing leadership training Wisconsin"],
+};
 
 // Runs before anything paints: a reload always opens at the top of the page,
 // and with motion on, scrolling is held until the loader lifts (globals.css
