@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { InnerShell } from "../../_components/inner/shell";
 import { PostPage } from "../../_components/post-page";
-import { postBodies } from "../../post-content";
+import { postBodies, postHref } from "../../post-content";
 
 export function generateStaticParams() {
   return postBodies.map((p) => ({ slug: p.slug }));
@@ -16,6 +16,7 @@ export async function generateMetadata({ params }: PageProps<"/post/[slug]">): P
   return {
     title: post.title,
     description: excerpt,
+    alternates: { canonical: postHref(post.slug) },
     openGraph: { type: "article", title: post.title, description: excerpt, images: post.image ? [post.image] : undefined },
   };
 }

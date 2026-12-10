@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Talk to a manufacturing training consultant serving Waukesha, Milwaukee and southeast Wisconsin. Call 262-212-8742 or send a consultation request.",
   keywords: ["manufacturing training consultant Milwaukee"],
+  alternates: { canonical: "/contact" },
 };
 
 export default function Page() {

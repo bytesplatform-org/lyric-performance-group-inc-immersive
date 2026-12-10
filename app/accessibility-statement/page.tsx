@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     "Our commitment to a website that works for everyone: the WCAG 2.2 AA standard we follow, known limitations and how to report an accessibility barrier.",
   keywords: ["Lyric Performance Group accessibility"],
+  alternates: { canonical: "/accessibility-statement" },
 };
 
 export default function Page() {

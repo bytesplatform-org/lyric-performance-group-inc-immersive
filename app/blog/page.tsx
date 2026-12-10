@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Practical articles on frontline leadership, plant safety and production performance for supervisors and managers at manufacturers. Read the latest posts.",
   keywords: ["manufacturing leadership blog"],
+  alternates: { canonical: "/blog" },
 };
 
 export default function Page() {

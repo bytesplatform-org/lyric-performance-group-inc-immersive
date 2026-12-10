@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     "How Lyric Performance Group collects, uses, shares and protects your information when you visit our website or send us a consultation request.",
   keywords: ["Lyric Performance Group privacy policy"],
+  alternates: { canonical: "/privacy-policy" },
 };
 
 export default function Page() {

@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   description:
     "On-site leadership training for supervisors, team leads and managers at Wisconsin manufacturers. Serving Waukesha County. Request a consultation.",
   keywords: ["manufacturing leadership training Wisconsin"],
+  alternates: { canonical: "/" },
 };
 
 // Runs before anything paints: a reload always opens at the top of the page,

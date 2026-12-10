@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   description:
     "The terms for using the Lyric Performance Group website, covering our content, acceptable use, links to other sites, warranties and limits of liability.",
   keywords: ["Lyric Performance Group terms and conditions"],
+  alternates: { canonical: "/terms-and-conditions" },
 };
 
 export default function Page() {

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description:
     "Six-session manager training for manufacturing: delegate, coach, hold leaders accountable and plan succession. On site in southeast Wisconsin. Call today.",
   keywords: ["manager training for manufacturing"],
+  alternates: { canonical: "/frontline-manager" },
 };
 
 export default function Page() {

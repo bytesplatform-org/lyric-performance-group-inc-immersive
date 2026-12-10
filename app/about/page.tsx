@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Steven Wieske: Navy veteran and former plant manager with 20+ years in manufacturing operations. Veteran-owned, based in Pewaukee, WI. Meet Steven.",
   keywords: ["veteran-owned manufacturing consultant"],
+  alternates: { canonical: "/about" },
 };
 
 export default function Page() {

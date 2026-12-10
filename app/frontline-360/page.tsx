@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Frontline 360 is a leadership development program for manufacturers, covering supervisors, managers, safety and performance. Request a consultation.",
   keywords: ["leadership development program for manufacturers"],
+  alternates: { canonical: "/frontline-360" },
 };
 
 export default function Page() {

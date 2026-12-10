@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   description:
     "Safety leadership training for plant teams: safety communication, shift handoffs, pre-job briefings and after action reviews. Ask about on-site sessions.",
   keywords: ["safety leadership training"],
+  alternates: { canonical: "/frontline-safety" },
 };
 
 export default function Page() {

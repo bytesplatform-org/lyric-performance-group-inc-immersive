@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   description:
     "Part-time operations leadership for Wisconsin manufacturers: guide strategy, stabilize operations and strengthen leadership teams. Talk to Steven today.",
   keywords: ["fractional operations executive Wisconsin"],
+  alternates: { canonical: "/fractional-executive-services" },
 };
 
 export default function Page() {
