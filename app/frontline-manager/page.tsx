@@ -21,9 +21,10 @@ export default function Page() {
         d={managerDetail}
         title={
           <>
-            Lead the leaders, <Mark>build the bench</Mark>
+            <Mark>Manager</Mark> Training for Manufacturing Leaders
           </>
         }
+        tagline="Lead the leaders, build the bench"
         signature={<BenchMap />}
         ctaTitle={
           <>

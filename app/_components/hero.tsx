@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useRef } from "react";
-import { leader } from "../content";
+import { contact, leader } from "../content";
 import { gsap, SplitText, useGSAP, MQ } from "./gsap";
 import { onIntro } from "./intro";
 import { Button, CircleBadge, Mark, Spark } from "./ui";
@@ -156,7 +156,7 @@ export function Hero() {
   );
 
   return (
-    <section ref={root} className="relative h-[100svh] min-h-[680px]" aria-labelledby="hero-title">
+    <section ref={root} className="relative h-[100svh] min-h-[820px] sm:min-h-[720px]" aria-labelledby="hero-title">
       <div
         ref={card}
         className="absolute inset-0 overflow-hidden bg-ink will-change-transform"
@@ -171,6 +171,7 @@ export function Hero() {
         </div>
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgb(12_43_94/0.4)_0%,rgb(12_43_94/0)_25%,rgb(12_43_94/0)_55%,rgb(12_43_94/0.85)_100%)]" />
         {/* Keeps the headline readable over the colour footage. */}
+        <div className="pointer-events-none absolute inset-0 bg-ink/45 sm:hidden" />
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgb(12_43_94/0.5)_0%,rgb(12_43_94/0.15)_45%,rgb(12_43_94/0)_65%)]" />
 
         <div
@@ -181,21 +182,30 @@ export function Hero() {
           <h1
             id="hero-title"
             data-hero-title
-            className="display max-w-[14ch] text-[clamp(3.1rem,9.2vw,9.6rem)]"
+            className="display max-w-[17ch] text-[clamp(2.5rem,min(6.6vw,12svh),7rem)]"
           >
-            Leadership at the <Mark>point</Mark> of <Mark>execution</Mark>
+            Manufacturing <Mark>Leadership</Mark> Training for Wisconsin <Mark>Plants</Mark>
           </h1>
+          <p
+            data-hero-in
+            className="wide mt-6 text-[clamp(1.25rem,2.4vw,2.2rem)] leading-tight font-extrabold tracking-[-0.025em] text-gold"
+          >
+            Leadership at the Point of Execution
+          </p>
 
-          <div className="mt-8 flex flex-col gap-8 sm:mt-10 lg:flex-row lg:items-end lg:justify-between">
-            <div className="max-w-md">
-              <p data-hero-in className="text-base leading-relaxed text-white/75 sm:text-lg">
-                Lyric Performance Group trains the supervisors, leads and managers who run the work in
-                manufacturing plants, on site and around your shifts.
+          <div className="mt-5 flex flex-col gap-8 sm:mt-6 lg:flex-row lg:items-end lg:justify-between">
+            <div className="max-w-2xl">
+              <p data-hero-in className="max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
+                Lyric Performance Group provides manufacturing leadership training in Wisconsin for the supervisors,
+                leads and managers who run the work, on site and around your shifts.
               </p>
               <div data-hero-in className="pointer-events-auto mt-7 flex flex-wrap gap-3">
                 <Button href="/contact">Talk to Steven</Button>
                 <Button href="#programs" tone="ghost">
                   See the programs
+                </Button>
+                <Button href={contact.phoneHref} tone="ghost">
+                  {contact.phone}
                 </Button>
               </div>
             </div>

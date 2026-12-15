@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, useState } from "react";
-import { foundations } from "../content";
+import { contact, foundations, serviceArea } from "../content";
 import { CrossRibbons } from "./cross-ribbons";
 import { Photo } from "./photo";
 import { gsap, ScrollTrigger, useGSAP, MQ } from "./gsap";
@@ -19,15 +19,19 @@ export function FrontlinePage() {
         crumb="Frontline 360"
         title={
           <>
-            Frontline 360: lead where <Mark>work happens</Mark>
+            Frontline 360: A <Mark>Leadership</Mark> Development Program for Manufacturers
           </>
         }
-        intro="A practical development system for those who lead work at the point of execution. Four connected programs. One system built for manufacturing and industrial teams."
+        tagline="Lead where work happens"
+        intro="A practical leadership development program for those who lead work at the point of execution. Four connected programs. One system built for manufacturing and industrial teams."
         actions={
           <>
             <Button href="/contact">Talk to Steven</Button>
             <Button href="#foundations" tone="ghost">
               See the four programs
+            </Button>
+            <Button href={contact.phoneHref} tone="ghost">
+              {contact.phone}
             </Button>
           </>
         }
@@ -198,8 +202,8 @@ function Foundations() {
             One system. <Mark>Four foundations.</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70 lg:justify-self-end">
-            Frontline 360 is Lyric Performance Group’s development system for the people who lead work at the point
-            of execution. Four connected programs build the skills your supervisors, managers and teams use on the
+            Frontline 360 is Lyric Performance Group’s supervisor and manager development program for the people who
+            lead work at the point of execution. Four connected programs build the skills your supervisors, managers and teams use on the
             floor every shift.
           </p>
         </div>
@@ -302,18 +306,18 @@ function Why() {
           <div className="grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:items-center">
             <div>
               <h2 id="why-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-                Why <Mark dark>Frontline 360?</Mark>
+                Why <Mark dark>Frontline 360</Mark> for plant leadership training?
               </h2>
               <p data-fade className="mt-8 max-w-xl text-xl leading-relaxed text-ink">
                 Results on the floor depend on the supervisors, leads, and managers running each shift.
               </p>
               <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">
-                Frontline 360 connects four focused programs into one system, so your people build the skills they
-                need for safe, efficient, consistent operations.
+                Frontline 360 connects four focused programs into one system of plant leadership training, so your
+                people build the skills they need for safe, efficient, consistent operations.
               </p>
               <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">
-                Every program is delivered on site, at your plant, in three-hour sessions about a week apart. Between
-                sessions, participants put what they learned to work on their own shift, and structured follow-ups
+                Every program is delivered on site at manufacturers across {serviceArea}, in three-hour sessions about a
+                week apart. Between sessions, participants put what they learned to work on their own shift, and structured follow-ups
                 after the program keep the habits in place.
               </p>
             </div>

@@ -15,12 +15,15 @@ import { Spark } from "./ui";
 export function PageHero({
   crumb,
   title,
+  tagline,
   intro,
   actions,
   aside,
 }: {
   crumb: string;
   title: ReactNode;
+  /** the page's slogan, under a longer, descriptive headline, which is set smaller to fit */
+  tagline?: string;
   intro?: ReactNode;
   actions?: ReactNode;
   aside?: ReactNode;
@@ -68,11 +71,16 @@ export function PageHero({
                 <li aria-current="page">{crumb}</li>
               </ol>
             </nav>
-            <h1 data-split className="display mt-8 text-[clamp(2.9rem,7.6vw,7.4rem)]">
+            <h1 data-split className={`display mt-8 ${tagline ? "text-[clamp(2.35rem,5.3vw,5rem)]" : "text-[clamp(2.9rem,7.6vw,7.4rem)]"}`}>
               {title}
             </h1>
+            {tagline && (
+              <p data-fade className="wide mt-6 text-[clamp(1.25rem,2.1vw,1.8rem)] leading-tight font-extrabold tracking-[-0.025em] text-gold">
+                {tagline}
+              </p>
+            )}
             {intro && (
-              <p data-fade className="mt-8 max-w-2xl text-lg leading-relaxed text-white/75 sm:text-xl">
+              <p data-fade className={`${tagline ? "mt-5" : "mt-8"} max-w-2xl text-lg leading-relaxed text-white/75 sm:text-xl`}>
                 {intro}
               </p>
             )}

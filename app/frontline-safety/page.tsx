@@ -21,9 +21,10 @@ export default function Page() {
         d={safetyDetail}
         title={
           <>
-            Own it, communicate it, <Mark>sustain it</Mark>
+            <Mark>Safety</Mark> Leadership Training for Manufacturing Teams
           </>
         }
+        tagline="Own it, communicate it, sustain it"
         signature={<SafetyCadence />}
         ctaTitle={
           <>

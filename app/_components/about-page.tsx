@@ -91,12 +91,15 @@ function Hero() {
                 <li aria-current="page">About</li>
               </ol>
             </nav>
-            <h1 id="about-title" data-split className="display mt-8 text-[clamp(2.9rem,7.4vw,7.2rem)]">
-              Plant-floor experience, <Mark>Navy discipline</Mark>
+            <h1 id="about-title" data-split className="display mt-8 text-[clamp(2.35rem,5.3vw,5rem)]">
+              Steven Wieske, <Mark>Veteran-Owned</Mark> Manufacturing Consultant
             </h1>
-            <p data-fade className="mt-8 max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
-              Lyric Performance Group is a Wisconsin-based operational leadership and business performance advisory
-              firm serving industrial and manufacturing organizations.
+            <p data-fade className="wide mt-6 text-[clamp(1.25rem,2.1vw,1.8rem)] leading-tight font-extrabold tracking-[-0.025em] text-gold">
+              Plant-floor experience, Navy discipline
+            </p>
+            <p data-fade className="mt-5 max-w-xl text-lg leading-relaxed text-white/75 sm:text-xl">
+              Lyric Performance Group is a veteran-owned operational leadership and business performance advisory
+              firm based in Pewaukee, Wisconsin, serving industrial and manufacturing organizations.
             </p>
             <div data-fade className="mt-10 flex flex-wrap gap-3">
               <Button href="/contact">Talk to Steven</Button>
@@ -187,8 +190,8 @@ function Profile() {
           <p data-fade className="eyebrow mb-5 text-white/60">
             <Spark className="size-3 text-gold" /> Managing Principal
           </p>
-          <h2 id="profile-title" data-split className="display text-[clamp(2.6rem,5.4vw,4.8rem)]">
-            Meet Steven <Mark>Wieske</Mark>
+          <h2 id="profile-title" data-split className="display text-[clamp(2.2rem,3.8vw,3.4rem)]">
+            Meet Steven Wieske: <Mark>Navy veteran</Mark> and former plant manager
           </h2>
           <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
             {expertise.map((group) => (

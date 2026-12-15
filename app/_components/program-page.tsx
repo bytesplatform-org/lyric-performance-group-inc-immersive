@@ -3,6 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, type ReactNode } from "react";
+import { contact } from "../content";
 import { programDetails, type ProgramDetail } from "../program-content";
 import { CrossRibbons } from "./cross-ribbons";
 import { gsap, useGSAP, MQ } from "./gsap";
@@ -21,12 +22,14 @@ import { ArrowSwap, Button, CircleBadge, Mark, Spark } from "./ui";
 export function ProgramPage({
   d,
   title,
+  tagline,
   signature,
   overlay,
   ctaTitle,
 }: {
   d: ProgramDetail;
   title: ReactNode;
+  tagline: string;
   /** the section that belongs to this program alone */
   signature: ReactNode;
   /** something laid over the hero photo */
@@ -38,12 +41,16 @@ export function ProgramPage({
       <PageHero
         crumb={d.program.name}
         title={title}
+        tagline={tagline}
         intro={d.intro}
         actions={
           <>
-            <Button href="/contact">Ask about this program</Button>
+            <Button href="/contact">Request a consultation</Button>
             <Button href="#sessions" tone="ghost">
               See the sessions
+            </Button>
+            <Button href={contact.phoneHref} tone="ghost">
+              {contact.phone}
             </Button>
           </>
         }
@@ -54,7 +61,8 @@ export function ProgramPage({
       {signature}
       <Sessions d={d} />
       <Takeaway d={d} />
-      <Cta shader={false} kicker={`Bring ${d.program.name} to your site`} title={ctaTitle} />
+      <ServiceArea d={d} />
+      <Cta shader={false} kicker={d.ctaKicker} title={ctaTitle} />
     </>
   );
 }
@@ -118,7 +126,7 @@ function Glance({ d }: { d: ProgramDetail }) {
       <div className="mx-auto max-w-[1240px]">
         <div className="mb-10 grid gap-6 px-2 lg:grid-cols-[1fr_1.3fr] lg:items-end">
           <p data-fade className="eyebrow text-white/60">
-            <Spark className="size-3 text-gold" /> Who it’s for
+            <Spark className="size-3 text-gold" /> {d.audienceLabel ?? "Who it’s for"}
           </p>
           <p data-fade className="text-[clamp(1.3rem,2.1vw,1.8rem)] leading-[1.35] font-medium tracking-[-0.015em]">
             {d.audience}
@@ -189,10 +197,10 @@ function Sessions({ d }: { d: ProgramDetail }) {
       <div className="mx-auto max-w-[1240px]">
         <div className="mb-14 grid gap-6 px-2 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <h2 id="sessions-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-            Session by <Mark>session</Mark>
+            {d.topic}, session by <Mark>session</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70">
-            Three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.
+            {d.sessionsIntro}
           </p>
         </div>
 
@@ -327,7 +335,7 @@ function Takeaway({ d }: { d: ProgramDetail }) {
           <div className="grid gap-14 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-20">
             <div>
               <p data-fade className="eyebrow mb-5 text-navy-2">
-                <Spark className="size-3 text-gold" /> What they leave with
+                <Spark className="size-3 text-gold" /> What you get
               </p>
               <h2 id="takeaway-title" data-split className="display text-[clamp(2.5rem,5.6vw,5.2rem)]">
                 Built in the room, <Mark dark>used on the floor</Mark>
@@ -449,6 +457,26 @@ function Takeaway({ d }: { d: ProgramDetail }) {
             </ul>
           </div>
         </div>
+      </div>
+    </section>
+  );
+}
+
+/* ----------------------------------------------------------- service area */
+
+/** Where the program is delivered, on the same light sheet, just above the closing banner. */
+function ServiceArea({ d }: { d: ProgramDetail }) {
+  const root = useRef<HTMLElement>(null);
+  useReveal(root);
+  return (
+    <section ref={root} className="light bg-fog px-5 pb-20 text-ink sm:px-8 sm:pb-28" aria-labelledby="area-title">
+      <div className="mx-auto grid max-w-[1240px] gap-6 border-t border-ink/10 pt-16 lg:grid-cols-[1.3fr_1fr] lg:items-end lg:gap-16">
+        <h2 id="area-title" data-split className="display text-[clamp(2.1rem,4.4vw,3.8rem)]">
+          {d.area.title}
+        </h2>
+        <p data-fade className="max-w-xl text-lg leading-relaxed text-navy-2">
+          {d.area.text}
+        </p>
       </div>
     </section>
   );

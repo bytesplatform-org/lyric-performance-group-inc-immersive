@@ -7,6 +7,10 @@ export const contact = {
   email: "stevenw@lyricperformancegroupinc.com",
 };
 
+// Where Lyric works, as used in every service-area line on the site. Steven still has
+// to confirm the full list of counties and cities; widen it here once he has.
+export const serviceArea = "Waukesha County and the Milwaukee area";
+
 // `mobile` is the fuller label used in the mobile menu, where there is room for it.
 export const navLinks: { label: string; mobile?: string; href: string }[] = [
   { label: "About", href: "/about" },
@@ -81,23 +85,23 @@ export const programs: Program[] = [
   },
 ];
 
-// Four NCO tools adapted for manufacturing in Frontline Leader. Each keeps its
-// military name, paired with the plant-floor name that says what it does.
-// After Action Review is already used widely outside the military, so it has none.
-export const ncoTools: { name: string; civilian?: string; does: string }[] = [
+// Four NCO tools adapted for manufacturing in Frontline Leader. Each leads with its
+// plant-floor name, the one buyers search for, and credits the Navy tool it comes from.
+// After Action Review goes by the same name in both, so it has no origin label.
+export const ncoTools: { name: string; navy?: string; does: string }[] = [
   {
-    name: "Commander’s Intent",
-    civilian: "Purpose & End State",
+    name: "Purpose & End State",
+    navy: "Commander’s Intent",
     does: "Explain why the work matters and what success looks like, so people can make good decisions when the plan changes.",
   },
   {
-    name: "Brief-Back",
-    civilian: "Confirm-Back",
+    name: "Confirm-Back",
+    navy: "Brief-Back",
     does: "The team repeats the plan in their own words, so the leader knows it landed and wasn’t just heard.",
   },
   {
-    name: "Watch Turnover",
-    civilian: "Shift Handoff",
+    name: "Shift Handoff",
+    navy: "Watch Turnover",
     does: "A structured pass-down of status, open issues and risks, so nothing gets lost between shifts.",
   },
   {
@@ -136,13 +140,13 @@ export const legalLinks = [
 
 /* ------------------------------------------------------------ inner pages */
 
-// About page: Steven's full bio, in the client's words.
+// About page: Steven's full bio.
 export const bio = [
-  "Steven Wieske is the Managing Principal of Lyric Performance Group, a Wisconsin-based operational leadership and business performance advisory firm serving industrial and manufacturing organizations. With more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through fractional executive leadership and practical operational guidance.",
+  "Steven Wieske is the Managing Principal of Lyric Performance Group, a veteran-owned firm in Pewaukee, Wisconsin, serving industrial and manufacturing organizations. A former Plant Manager and Director of Operations with more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through frontline leadership training, fractional executive leadership and practical operational guidance.",
   "His experience spans continuous-process manufacturing, aviation, industrial fabrication, construction products, and flexible packaging. He has led multi-site operations and developed high-functioning leadership teams.",
   "Steven’s work has produced measurable results, including shorter order and value-stream cycle times, production schedule attainment at industry-leading levels, significant savings and higher gross margins. He has managed the scaling of several organizations in different industry sectors.",
-  "Before founding Lyric Performance Group, Steven held leadership positions in manufacturing companies producing aviation components, machined parts, industrial processing and metal fabrication. His U.S. Navy service shaped the operational discipline, accountability, servant leadership, and people-development principles that guide his work today.",
-  "Steven partners with business and leadership teams to strengthen systems, close performance gaps, and turn strategy into action.",
+  "Before founding Lyric Performance Group, Steven held leadership positions in manufacturing companies producing aviation components, machined parts, industrial processing and metal fabrication. He is a U.S. Navy veteran who deployed three times aboard guided-missile cruisers, and that service shaped the operational discipline, accountability, servant leadership, and people-development principles that guide his work today.",
+  "Steven partners with business and leadership teams at manufacturers across southeast Wisconsin to strengthen systems, close performance gaps, and turn strategy into action.",
 ];
 
 export const roles = ["Director of Operations", "Plant Manager", "Operations Manager", "Multi-Site Operations Leader"];

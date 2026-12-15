@@ -21,9 +21,10 @@ export default function Page() {
         d={performanceDetail}
         title={
           <>
-            Lead from the board, <Mark>shift by shift</Mark>
+            KPI Training for Supervisors: Leading With <Mark>Data</Mark>
           </>
         }
+        tagline="Lead from the board, shift by shift"
         signature={<PerformanceSignature />}
         overlay={<RunChartCard />}
         ctaTitle={

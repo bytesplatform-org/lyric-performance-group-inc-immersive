@@ -17,9 +17,10 @@ export function ContactPage() {
         crumb="Contact"
         title={
           <>
-            Bring frontline leadership to <Mark>your team</Mark>
+            Talk to a Manufacturing Training Consultant in the <Mark>Milwaukee</Mark> Area
           </>
         }
+        tagline="Bring frontline leadership to your team"
         intro="Tell us about your plant, your leaders and what you want to change. Steven will get back to you by email or phone."
         aside={<Direct />}
       />
@@ -95,9 +96,9 @@ function Direct() {
       </div>
       <div data-direct-badge className="absolute -right-8 -bottom-28 hidden text-white sm:block">
         <CircleBadge
-          text="Send an inquiry • On site at your plant • "
+          text="Request a consultation • On site • "
           href="#inquiry"
-          label="Go to the inquiry form"
+          label="Go to the consultation form"
           className="bg-ink/80 backdrop-blur-md"
         />
       </div>
@@ -197,7 +198,7 @@ function Inquiry() {
           <div data-pop className="relative overflow-hidden rounded-[28px] bg-gold p-6 text-ink">
             <Spark className="spin-slower absolute -top-4 -right-4 size-20 text-ink/10" />
             <p className="text-lg leading-snug font-semibold">
-              Based in Wisconsin. Every program is delivered on site, at your plant.
+              Based in Pewaukee, serving manufacturers in Waukesha County, Lake Country and the Milwaukee area. Every program is delivered on site, at your plant.
             </p>
           </div>
         </div>
@@ -228,7 +229,7 @@ function Inquiry() {
           ) : (
             <form onSubmit={submit} className="grid gap-5 sm:grid-cols-2">
               <h2 id="inquiry-title" className="text-[1.75rem] leading-tight font-semibold tracking-[-0.03em] sm:col-span-2">
-                Send an inquiry
+                Request a consultation
               </h2>
               <Field label="First name" name="first" required autoComplete="given-name" />
               <Field label="Last name" name="last" required autoComplete="family-name" />
@@ -266,8 +267,8 @@ function Inquiry() {
                   Sending opens your email app with this inquiry written out. Have files to share? Attach them there.
                 </p>
                 <button type="submit" className="btn self-start sm:self-auto" data-magnetic>
-                  <span className="btn-label" data-text="Send inquiry">
-                    <span>Send inquiry</span>
+                  <span className="btn-label" data-text="Request a consultation">
+                    <span>Request a consultation</span>
                   </span>
                   <span className="btn-dot">
                     <ArrowSwap className="size-4" />

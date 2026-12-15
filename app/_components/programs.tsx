@@ -109,8 +109,8 @@ export function Programs() {
 
         <div className="relative px-5 py-12 sm:px-10 sm:py-16 xl:pl-28">
           <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-end">
-            <h2 id="programs-title" data-split className="display text-[clamp(2.8rem,7vw,6.6rem)]">
-              Four <Mark>programs</Mark>, one way of leading
+            <h2 id="programs-title" data-split className="display text-[clamp(2.3rem,4.6vw,4.4rem)]">
+              Leadership <Mark>development</Mark> for manufacturers: four programs, one way of leading
             </h2>
             <div className="max-w-md lg:justify-self-end">
               <p data-fade className="text-lg leading-relaxed text-white/70">

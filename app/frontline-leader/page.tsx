@@ -21,9 +21,10 @@ export default function Page() {
         d={leaderDetail}
         title={
           <>
-            Lead yourself, your people, <Mark>the mission</Mark>
+            Supervisor &amp; Team Lead Training for Manufacturers in <Mark>Waukesha</Mark> County
           </>
         }
+        tagline="Lead yourself, your people, the mission"
         signature={<LeaderStairs />}
         ctaTitle={
           <>

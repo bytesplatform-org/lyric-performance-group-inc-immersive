@@ -1,4 +1,4 @@
-import { leader, programs, type Program } from "./content";
+import { leader, programs, serviceArea, type Program } from "./content";
 
 /*
  * The four program pages, from each program's curriculum blueprint.
@@ -22,8 +22,16 @@ export type ProgramDetail = {
   image: string;
   imageAlt: string;
   intro: string;
-  /** who the program is for, in a sentence */
+  /** who the program is for, in a sentence, under its label */
   audience: string;
+  audienceLabel?: string;
+  /** what the training is called in the sessions heading, e.g. "Supervisor training" */
+  topic: string;
+  sessionsIntro: string;
+  /** the short "where we deliver it" section above the closing banner */
+  area: { title: string; text: string };
+  /** the line above the closing banner's heading */
+  ctaKicker: string;
   stats: Stat[];
   /** short tool names for the white ribbon */
   tools: string[];
@@ -45,8 +53,18 @@ export const leaderDetail: ProgramDetail = {
   image: "/images/programs/leader-coach.jpg",
   imageAlt: "A frontline supervisor coaching a team member on the plant floor",
   intro:
-    "For new and developing supervisors and leads, including people just promoted from the floor. They learn to lead themselves first, then their people, then the mission, where the work gets done.",
-  audience: "New and developing frontline supervisors and leads, including people recently promoted from the floor.",
+    "On-site supervisor training for new and developing supervisors and team leads, including people just promoted from the floor. They learn to lead themselves first, then their people, then the mission, where the work gets done.",
+  audienceLabel: "Who this new supervisor training is for",
+  audience:
+    "New and developing frontline supervisors and team leads at manufacturers, machine shops and distributors, including people recently promoted from the floor.",
+  topic: "Supervisor training",
+  sessionsIntro:
+    "Three sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
+  area: {
+    title: "Frontline supervisor training near Milwaukee and Waukesha",
+    text: `Lyric Performance Group delivers frontline supervisor training on site for manufacturers in ${serviceArea}. Training runs at your plant, around your shifts.`,
+  },
+  ctaKicker: "Bring supervisor training to your plant in Waukesha County",
   stats: [
     { value: 3, label: "Sessions of three hours, about a week apart" },
     { value: 9, label: "Contact hours, about 60% of them hands-on practice" },
@@ -97,14 +115,14 @@ export const leaderDetail: ProgramDetail = {
     {
       title: "Lead the Mission",
       tag: "Pillar three",
-      text: "Running the shift: the huddle, the scoreboard and the watch turnover. The capstone case brings it together, then each leader builds a 30-Day Action Plan and the group graduates with an After Action Review.",
-      tools: ["Start-of-Shift Huddle", "Team Scoreboard", "Watch Turnover", "30-Day Action Plan", "After Action Review"],
+      text: "Running the shift: the huddle, the scoreboard and the shift handoff (adapted from Navy Watch Turnover). The capstone case brings it together, then each leader builds a 30-Day Action Plan and the group graduates with an After Action Review.",
+      tools: ["Start-of-Shift Huddle", "Team Scoreboard", "Shift Handoff (Navy Watch Turnover)", "30-Day Action Plan", "After Action Review"],
     },
   ],
   leaves: {
     name: "30-Day Action Plan",
-    text: "Each leader leaves with their top three priorities turned into weekly actions, with dates and the support they need. The plan is reviewed at Day 30 and carried into both follow-ups.",
-    items: ["Top three priorities as weekly actions", "Commitment Cards and a graduation commitment", "Pocket Tools for the floor", "A Watch Turnover pass-down log"],
+    text: "Every participant gets three on-site sessions, a 30-Day Action Plan, and follow-ups at Day 30 and Day 60. Each leader leaves with their top three priorities turned into weekly actions, with dates and the support they need. The plan is reviewed at Day 30 and carried into both follow-ups.",
+    items: ["Top three priorities as weekly actions", "Commitment Cards and a graduation commitment", "Pocket Tools for the floor", "A shift handoff (Watch Turnover) pass-down log"],
   },
   timeline: [
     { when: "Before", title: "Pre-work", text: "About 20 minutes: a 16-behavior leadership baseline and the participant’s real leadership challenge." },
@@ -121,8 +139,18 @@ export const managerDetail: ProgramDetail = {
   image: "/images/programs/manager-walk.jpg",
   imageAlt: "A frontline manager walking the floor with the leads who report to her",
   intro:
-    "For leads and supervisors newly promoted into a manager’s role. They learn to own the area’s results, lead through other leaders, make sound trade-offs and build the people who will replace them.",
-  audience: "Leads and supervisors newly promoted into frontline management, leading supervisors, leads or several shifts.",
+    "On-site new manager training for leads and supervisors promoted into a manager’s role. They learn to own the area’s results, lead through other leaders, make sound trade-offs and build the people who will replace them.",
+  audienceLabel: "Who this production manager development is for",
+  audience:
+    "Leads and supervisors newly promoted into frontline or production management at a manufacturer, leading supervisors, leads or several shifts.",
+  topic: "Manager training",
+  sessionsIntro:
+    "Six sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
+  area: {
+    title: "Manager training for manufacturers in southeast Wisconsin",
+    text: `Lyric Performance Group delivers Frontline Manager on site for manufacturers in ${serviceArea}. Sessions run at your plant, around your shifts.`,
+  },
+  ctaKicker: "Bring manager training to your manufacturing plant",
   stats: [
     { value: 6, label: "Weekly sessions of three hours, with work in between" },
     { value: 18, label: "Contact hours, built around one case plant" },
@@ -201,7 +229,7 @@ export const managerDetail: ProgramDetail = {
   ],
   leaves: {
     name: "Manager Portfolio",
-    text: "Every worksheet that matters, built week by week on the manager’s own area, and a 90-Day Plan with at least one bench action. The sponsor reviews it at Day 30.",
+    text: "Every participant gets six on-site sessions, a Manager Portfolio and sponsor reviews at Day 30, Day 60 and Day 90. The portfolio holds every worksheet that matters, built week by week on the manager’s own area, and a 90-Day Plan with at least one bench action.",
     items: ["Role Charter and Operating Plan", "Delegation and Coaching Plan", "Handoff Agreement", "Decision Brief and Pilot Plan", "Bench Map and Bench Plan", "Capstone briefing and 90-Day Plan"],
   },
   timeline: [
@@ -219,9 +247,17 @@ export const safetyDetail: ProgramDetail = {
   image: "/images/programs/safety-briefing.jpg",
   imageAlt: "A supervisor leading a safety conversation with a crew at the start of a shift",
   intro:
-    "Who owns what on safety at each level, how a concern on the floor reaches the person who can act and how the answer gets back, and the meeting rhythm that keeps it going every shift.",
+    "Safety leadership training for every level of the site: who owns what on safety, how a concern on the floor reaches the person who can act and how the answer gets back, and the meeting rhythm that keeps it going every shift.",
   audience:
     "Leads and supervisors, managers, the site’s safety personnel and executives, in one mixed group, ideally a vertical slice of one organization.",
+  topic: "Safety leadership training",
+  sessionsIntro:
+    "Three sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
+  area: {
+    title: "Safety leadership training on site in southeast Wisconsin",
+    text: `Lyric Performance Group delivers Frontline Safety on site for manufacturers in ${serviceArea}. Every level of your site trains together, at your plant.`,
+  },
+  ctaKicker: "Bring safety leadership training to your plant",
   stats: [
     { value: 3, label: "Sessions of three hours, about a week apart" },
     { value: 4, label: "Levels of the site, at mixed-level tables" },
@@ -272,16 +308,16 @@ export const safetyDetail: ProgramDetail = {
     {
       title: "Sustain It: Run the Safety Cadence",
       tag: "Sustain It",
-      text: "Build the meeting rhythm for every level, practice brief, execute, debrief, and build the site’s own Safety Cadence Plan as the capstone.",
+      text: "Build the meeting rhythm for every level, practice the pre-job briefing, the work and the after action review (brief, execute, debrief), and build the site’s own Safety Cadence Plan as the capstone.",
       tools: ["Cadence Meeting Cards", "Leading Indicator Board", "Brief Triggers", "Pre-Work Brief", "Debrief and After Action Review"],
     },
   ],
   leaves: {
     name: "Safety Cadence Plan",
-    text: "The site’s own plan, built together and briefed to the sponsor, who agrees a start date before the session ends. Each person also leaves with a 30-Day Safety Leadership Plan: one action per pillar, with dates.",
+    text: "Every participant gets three on-site sessions and follow-ups at Day 30 and Day 60. The group builds the site’s own Safety Cadence Plan together and briefs it to the sponsor, who agrees a start date before the session ends. Each person also leaves with a 30-Day Safety Leadership Plan: one action per pillar, with dates.",
     items: [
       "An owner, a time and an agenda for every tier",
-      "Shift start and handoff included",
+      "Shift start and shift handoff included",
       "How concerns move up and decisions come back down",
       "The site’s own list of brief triggers",
     ],
@@ -300,8 +336,16 @@ export const performanceDetail: ProgramDetail = {
   image: "/images/programs/performance-floor.jpg",
   imageAlt: "A lead and a manager reviewing the shift’s numbers at a board on the plant floor",
   intro:
-    "Leading with the data the plant already has. Leads and managers learn to read their board, see problems coming, act on what it shows and talk about the numbers without blame.",
+    "KPI training for supervisors, leads and managers, built on leading with the data the plant already has. They learn to read their board, see problems coming, act on what it shows and talk about the production metrics without blame.",
   audience: "Plant teams: a manager or supervisor with the leads who report to them, in one cohort.",
+  topic: "KPI training",
+  sessionsIntro:
+    "Three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
+  area: {
+    title: "KPI training for supervisors at Wisconsin manufacturers",
+    text: `Lyric Performance Group delivers Frontline Performance on site for manufacturers in ${serviceArea}. Sessions run on your team’s own boards and data.`,
+  },
+  ctaKicker: "Bring KPI training to your supervisors and leads",
   stats: [
     { value: 4, label: "Core sessions of three hours, a week apart" },
     { value: 65, after: "%", label: "Of the time is practice, on the team’s own boards" },
@@ -344,7 +388,7 @@ export const performanceDetail: ProgramDetail = {
     {
       title: "Act on It",
       tag: "Core",
-      text: "Data people trust because it is safe to be honest, tier meetings that end in action, problem solving at the board and handoffs that hold.",
+      text: "Data people trust because it is safe to be honest, tiered meetings that end in action, problem solving at the board and handoffs that hold.",
       tools: ["Data You Can Trust", "The Tier Meeting That Ends in Action", "Pareto and 5 Whys", "Handoffs That Hold"],
       field: {
         title: "End in owners and dates",
@@ -370,7 +414,7 @@ export const performanceDetail: ProgramDetail = {
   ],
   leaves: {
     name: "Board Playbook",
-    text: "One page per leader on how they lead from their own board, built across the sessions and put to work in the Live Board Review. Leads write it for their cell, managers for their area.",
+    text: "Every Core participant gets four on-site sessions, a Board Playbook and a Day 30 follow-up. Plus and Premium add a Day 60 follow-up. The Board Playbook is one page per leader on how they lead from their own board, built across the sessions and put to work in the Live Board Review. Leads write it for their cell, managers for their area.",
     items: ["What is on my board and how I read it", "When we review it", "How we act on it", "How I lead the handoffs", "How I lead the conversation"],
   },
   timeline: [

@@ -18,6 +18,8 @@ import {
 } from "./_components/sections";
 import { SmoothScroll } from "./_components/smooth-scroll";
 import { Trail } from "./_components/trail";
+import { Mark } from "./_components/ui";
+import { serviceArea } from "./content";
 
 export const metadata: Metadata = {
   // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
@@ -56,7 +58,14 @@ export default function Home() {
         <Heritage />
         <FractionalBand />
         <Posts />
-        <Cta />
+        <Cta
+          title={
+            <>
+              Bring frontline leadership training to <Mark>your plant</Mark>
+            </>
+          }
+          text={`Serving manufacturers across ${serviceArea}.`}
+        />
       </main>
       <Footer />
     </>

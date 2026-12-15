@@ -58,10 +58,10 @@ export function LeaderStairs() {
       <div className="mx-auto max-w-[1240px]">
         <div className="mb-14 grid gap-6 px-2 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <h2 id="stairs-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-            One step, <Mark>then the next</Mark>
+            Team lead training, one step <Mark>then the next</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70">
-            Built on how Navy NCOs lead: themselves first, then their people, then the mission. One pillar per session,
+            Supervisor and team lead training built on how Navy NCOs lead: themselves first, then their people, then the mission. One pillar per session,
             each resting on the one before.
           </p>
         </div>
@@ -146,11 +146,11 @@ export function BenchMap() {
             <Spark className="size-3 text-gold" /> The program’s signature
           </p>
           <h2 id="bench-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-            Build the <Mark>bench</Mark>
+            Build the bench: <Mark>succession</Mark> planning on the plant floor
           </h2>
           <p data-fade className="mt-6 max-w-lg text-lg leading-relaxed text-white/70">
-            Every petty officer trains their relief. In Frontline Manager every session from one to five carries a
-            Build the Bench module, and the Bench Map shows which routines still depend on one person.
+            Every petty officer trains their relief. Build the Bench is succession planning for the plant floor: every
+            session from one to five carries a Build the Bench module, and the Bench Map shows which routines still depend on one person.
           </p>
           <p data-fade className="wide mt-8 max-w-md text-[clamp(1.4rem,2.2vw,1.9rem)] leading-[1.1] font-extrabold tracking-[-0.025em] text-gold">
             “A manager who can’t be replaced can’t be promoted.”
@@ -231,8 +231,8 @@ export function BenchMap() {
 const levels = [
   { who: "Executives", meeting: "Weekly leadership review", does: "Ask the questions that bring bad news forward, then make and explain decisions." },
   { who: "Managers", meeting: "Daily review", does: "Connect shifts and areas, filter for decisions, carry concerns up and answers back." },
-  { who: "Leads and supervisors", meeting: "Shift huddle and handoff", does: "Run the safety part of every huddle and handoff, and close the loop with the crew." },
-  { who: "On the floor", meeting: "Pre-Work Brief and debrief", does: "Out-of-the-ordinary work always gets a brief. Concerns get raised, and answered." },
+  { who: "Leads and supervisors", meeting: "Shift huddle and shift handoff", does: "Run the safety part of every huddle and shift handoff, and close the loop with the crew." },
+  { who: "On the floor", meeting: "Pre-Work Brief and debrief", does: "Out-of-the-ordinary work always gets a pre-job briefing. Concerns get raised, and answered." },
 ];
 
 const safetyPillars = [
@@ -279,7 +279,7 @@ export function SafetyCadence() {
       <div className="mx-auto max-w-[1240px]">
         <div className="mb-14 grid gap-6 px-2 lg:grid-cols-[1.4fr_1fr] lg:items-end">
           <h2 id="cadence-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-            Concerns up, <Mark>decisions down</Mark>
+            Safety communication: concerns up, <Mark>decisions down</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70">
             On a Navy ship, no evolution happens without a brief. The Safety Cadence gives every level of the site its
@@ -437,7 +437,7 @@ export function RunChartCard() {
 const problems = [
   "Leads react to every bad hour and miss the trend.",
   "Boards are almost all lagging results.",
-  "Tier meetings report numbers and produce no action.",
+  "Tiered meetings report numbers and produce no action.",
   "Numbers get fudged because a bad number brings blame.",
   "Managers don’t coach leads from the board.",
   "Good leading behavior goes unrecognized.",
@@ -503,11 +503,11 @@ export function PerformanceSignature() {
         <div className="grid gap-14 lg:grid-cols-[1fr_1.2fr] lg:items-center lg:gap-16">
           <div className="px-2">
             <h2 id="signal-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-              Signal or <Mark>noise?</Mark>
+              Production metrics: signal or <Mark>noise?</Mark>
             </h2>
             <p data-fade className="mt-6 max-w-lg text-lg leading-relaxed text-white/70">
-              Almost nobody teaches a lead to stand at a board and lead from it. The plant usually has the data; what’s
-              missing is the leadership around it.
+              Almost nobody teaches a lead to stand at an SQDC board and lead from it. The plant usually has the
+              production metrics; what’s missing is the leadership around them.
             </p>
             <ul className="mt-8 grid gap-2.5">
               {problems.map((p) => (

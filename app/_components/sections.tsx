@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRef, type ReactNode } from "react";
-import { contact, facts, footerColumns, huddle, leader, legalLinks, ncoTools, programs } from "../content";
+import { contact, facts, footerColumns, huddle, leader, legalLinks, ncoTools, programs, serviceArea } from "../content";
 import { formatDate, postBodies, postHref } from "../post-content";
 import { GLPhoto } from "./gl-photo";
 import { GlowCanvas } from "./glow-canvas";
@@ -118,14 +118,14 @@ export function About() {
               <Spark className="size-3 text-gold" /> Who we are
             </p>
             <h2 id="about-title" data-split className="text-[clamp(2rem,4.3vw,3.9rem)] leading-[1.04] font-semibold tracking-[-0.035em]">
-              Lyric Performance Group helps industrial organizations strengthen frontline leadership{" "}
-              <Mark>where the work gets done.</Mark>
+              Lyric Performance Group delivers frontline leadership training for manufacturers,{" "}
+              where the <Mark>work gets done.</Mark>
             </h2>
           </div>
           <div className="flex flex-col justify-end gap-7">
             <p data-fade className="text-lg leading-relaxed text-white/70">
-              Every engagement is delivered on site, tailored to the plant, and built to leave lasting
-              capability, not dependence.
+              Based in Pewaukee, we serve manufacturers across {serviceArea}. Every engagement is delivered on site,
+              tailored to the plant, and built to leave lasting capability, not dependence.
             </p>
             <ul className="flex flex-wrap gap-2">
               {facts.map((f) => (
@@ -457,7 +457,8 @@ export function Heritage() {
                 More than 20 years leading manufacturing operations across multiple sites, from the plant floor to
                 the executive suite, including roles as Plant Manager and Director of Operations. He served in the
                 U.S. Navy and deployed three times aboard guided-missile cruisers. That service shaped the
-                discipline, accountability and people development at the core of every program he teaches.
+                discipline, accountability and people development at the core of every program he teaches. Lyric Performance
+                Group is veteran-owned and based in Pewaukee, Wisconsin.
               </p>
               <div className="mt-auto pt-6">
                 <Button href="/about" tone="dark">
@@ -478,9 +479,9 @@ export function Heritage() {
                   <Spark className="size-6 text-gold transition-transform duration-700 group-hover:rotate-180" />
                   <div>
                     <h3 className="text-2xl font-semibold tracking-tight">{tool.name}</h3>
-                    {tool.civilian && (
+                    {tool.navy && (
                       <p className="mt-2 inline-flex rounded-full bg-cream px-3 py-1 text-sm font-semibold text-navy transition-colors duration-500 group-hover:bg-gold group-hover:text-ink">
-                        {tool.civilian}
+                        Adapted from Navy {tool.navy}
                       </p>
                     )}
                     <p className="mt-3 text-[0.95rem] leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
