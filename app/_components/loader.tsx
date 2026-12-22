@@ -10,7 +10,7 @@ import { Spark } from "./ui";
 const words = ["Lead yourself", "Lead people", "Lead the mission"];
 
 /**
- * Opening curtain: a counter runs to 100 while the three Frontline Leader
+ * Opening curtain: a counter runs to 100 while the three Deckplate Leader
  * pillars flick past, then the ink panel and an gold panel behind it lift
  * away on a curve and hand the clock to the hero.
  */
@@ -130,7 +130,7 @@ export function Loader() {
 
         <div>
           <div className="mb-4 flex items-end justify-between">
-            <span className="text-sm text-ash">Frontline 360™</span>
+            <span className="text-sm text-ash">The Deckplate System</span>
             <span data-count-out className="wide text-[clamp(3rem,9vw,8rem)] leading-[0.8] font-extrabold text-gold tabular-nums">
               000
             </span>

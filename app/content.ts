@@ -14,7 +14,7 @@ export const serviceArea = "Waukesha County and the Milwaukee area";
 // `mobile` is the fuller label used in the mobile menu, where there is room for it.
 export const navLinks: { label: string; mobile?: string; href: string }[] = [
   { label: "About", href: "/about" },
-  { label: "Frontline 360", href: "/frontline-360" },
+  { label: "The Deckplate System", href: "/deckplate-system" },
   { label: "Programs", href: "/#programs" },
   { label: "Fractional Services", mobile: "Fractional Executive Services", href: "/fractional-executive-services" },
   { label: "Blog", href: "/blog" },
@@ -27,7 +27,7 @@ export const facts = [
   "Follow-ups 30 and 60 days after the program",
 ];
 
-// The start-of-shift huddle from Frontline Leader, Session 3.
+// The start-of-shift huddle from The Deckplate Leader, Session 3.
 export const huddle = ["Safety", "Results", "Plan", "Problems", "Recognition"];
 
 export type Program = {
@@ -42,8 +42,8 @@ export type Program = {
 
 export const leader: Program & { pillars: string[] } = {
   number: "01",
-  name: "Frontline Leader",
-  href: "/frontline-leader",
+  name: "The Deckplate Leader",
+  href: "/deckplate-leader",
   summary:
     "Turns a new supervisor into a leader who leads themselves first, then their people, then the mission.",
   audience: "New supervisors and leads",
@@ -55,8 +55,8 @@ export const leader: Program & { pillars: string[] } = {
 export const programs: Program[] = [
   {
     number: "02",
-    name: "Frontline Manager",
-    href: "/frontline-manager",
+    name: "The Deckplate Manager",
+    href: "/deckplate-manager",
     summary:
       "For the supervisor who now owns an area’s results, leads through other leaders and trains their own relief.",
     audience: "Newly promoted managers",
@@ -65,8 +65,8 @@ export const programs: Program[] = [
   },
   {
     number: "03",
-    name: "Frontline Safety",
-    href: "/frontline-safety",
+    name: "Deckplate Safety",
+    href: "/deckplate-safety",
     summary:
       "Who owns what on safety at each level, how concerns move up and decisions come back down, and the meeting rhythm that keeps it going.",
     audience: "Leads, managers, safety staff and executives, together",
@@ -75,8 +75,8 @@ export const programs: Program[] = [
   },
   {
     number: "04",
-    name: "Frontline Performance",
-    href: "/frontline-performance",
+    name: "Deckplate Data",
+    href: "/deckplate-data",
     summary:
       "Teaches leads and managers to lead with the numbers the plant already tracks: read them, see problems coming and act.",
     audience: "A manager and the leads who report to them",
@@ -85,7 +85,7 @@ export const programs: Program[] = [
   },
 ];
 
-// Four NCO tools adapted for manufacturing in Frontline Leader. Each leads with its
+// Four NCO tools adapted for manufacturing in The Deckplate Leader. Each leads with its
 // plant-floor name, the one buyers search for, and credits the Navy tool it comes from.
 // After Action Review goes by the same name in both, so it has no origin label.
 export const ncoTools: { name: string; navy?: string; does: string }[] = [
@@ -114,17 +114,17 @@ export const footerColumns = [
   {
     title: "Programs",
     links: [
-      { label: "Frontline Leader", href: "/frontline-leader" },
-      { label: "Frontline Manager", href: "/frontline-manager" },
-      { label: "Frontline Safety", href: "/frontline-safety" },
-      { label: "Frontline Performance", href: "/frontline-performance" },
+      { label: "The Deckplate Leader", href: "/deckplate-leader" },
+      { label: "The Deckplate Manager", href: "/deckplate-manager" },
+      { label: "Deckplate Safety", href: "/deckplate-safety" },
+      { label: "Deckplate Data", href: "/deckplate-data" },
     ],
   },
   {
     title: "Company",
     links: [
       { label: "About", href: "/about" },
-      { label: "What is Frontline 360?", href: "/frontline-360" },
+      { label: "What is The Deckplate System?", href: "/deckplate-system" },
       { label: "Fractional Executive Services", href: "/fractional-executive-services" },
       { label: "Blog", href: "/blog" },
       { label: "Contact", href: "/contact" },
@@ -159,12 +159,12 @@ export const industries = [
   "Flexible packaging",
 ];
 
-// Frontline 360 page: who each program is for and what they leave with, its focus
+// The Deckplate System page: who each program is for and what they leave with, its focus
 // in a few words, and its session format (from the program data above).
 export const foundations = [
   {
-    name: "Frontline Leader",
-    href: "/frontline-leader",
+    name: "The Deckplate Leader",
+    href: "/deckplate-leader",
     focus: "Leading people and crews on the floor",
     format: leader.format,
     text: "For new and developing supervisors and leads, including people just promoted from the floor. They learn to lead themselves, then their people, then the mission, and leave with a 30-Day Action Plan.",
@@ -172,8 +172,8 @@ export const foundations = [
     alt: "A supervisor going over paperwork with a team member in a plant aisle",
   },
   {
-    name: "Frontline Manager",
-    href: "/frontline-manager",
+    name: "The Deckplate Manager",
+    href: "/deckplate-manager",
     focus: "Managing teams, priorities, and processes",
     format: programs[0].format,
     text: "For leads and supervisors newly promoted into a manager’s role. They learn to own the area’s results, lead through other leaders, make sound trade-offs and build the bench, and leave with a Manager Portfolio.",
@@ -181,8 +181,8 @@ export const foundations = [
     alt: "A manager and a team member walking an aisle of warehouse racking together",
   },
   {
-    name: "Frontline Safety",
-    href: "/frontline-safety",
+    name: "Deckplate Safety",
+    href: "/deckplate-safety",
     focus: "Building safe work habits and accountability",
     format: programs[1].format,
     text: "For a mixed group from the floor to the executive team. Leaders learn who owns what on safety, how a concern reaches the person who can act and how the answer gets back. They leave with a Safety Cadence Plan.",
@@ -190,8 +190,8 @@ export const foundations = [
     alt: "A leader in a high-visibility vest briefing a crew in safety gear",
   },
   {
-    name: "Frontline Performance",
-    href: "/frontline-performance",
+    name: "Deckplate Data",
+    href: "/deckplate-data",
     focus: "Driving consistent operational results",
     format: programs[2].format,
     text: "For a manager or supervisor and the leads who report to them. They learn to read their board, see problems coming, act on what it shows and talk about the numbers without blame, and leave with a Board Playbook.",
@@ -200,9 +200,9 @@ export const foundations = [
   },
 ];
 
-export const interests = ["Frontline Leader", "Frontline Manager", "Frontline Safety", "Frontline Performance", "Fractional Executive Services", "Other"];
+export const interests = ["The Deckplate Leader", "The Deckplate Manager", "Deckplate Safety", "Deckplate Data", "Fractional Executive Services", "Other"];
 
-// Fractional Executive Services: a secondary offering alongside Frontline 360.
+// Fractional Executive Services: a secondary offering alongside The Deckplate System.
 // The headline, summary, advantage and closing lines are the client's words from
 // the old page. No prices or day counts: the old offer is out of date, so the
 // page leaves terms to the conversation.

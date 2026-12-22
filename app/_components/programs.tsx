@@ -103,7 +103,7 @@ export function Programs() {
         {/* side tab */}
         <div className="absolute top-0 bottom-0 left-0 hidden w-16 items-center justify-center border-r border-white/10 xl:flex">
           <span className="eyebrow -rotate-90 whitespace-nowrap text-white/60">
-            <Spark className="size-3 text-gold" /> Frontline 360 programs
+            <Spark className="size-3 text-gold" /> The Deckplate System programs
           </span>
         </div>
 
@@ -114,7 +114,11 @@ export function Programs() {
             </h2>
             <div className="max-w-md lg:justify-self-end">
               <p data-fade className="text-lg leading-relaxed text-white/70">
-                Every program runs as three-hour sessions about a week apart, with a field assignment on the
+                The Deckplate is the most important place in manufacturing: the floor where the work actually
+                happens. Every program in The Deckplate System is about leading there.
+              </p>
+              <p data-fade className="mt-4 text-lg leading-relaxed text-white/70">
+                Each one runs as three-hour sessions about a week apart, with a field assignment on the
                 participant’s own shift in between.
               </p>
             </div>

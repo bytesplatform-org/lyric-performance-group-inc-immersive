@@ -374,8 +374,8 @@ function Service() {
             <div className="absolute -top-14 right-6 hidden sm:block">
               <CircleBadge
                 text="From the deck • to the plant floor • "
-                href="/frontline-360"
-                label="See Frontline 360"
+                href="/deckplate-system"
+                label="See The Deckplate System"
                 className="bg-ink text-white"
               />
             </div>

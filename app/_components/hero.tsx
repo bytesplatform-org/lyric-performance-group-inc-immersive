@@ -98,7 +98,7 @@ function HeroVideos() {
 /**
  * The opening card: black-and-white plant footage over the crew photo, the tagline
  * with its two key words in pills, a turning badge down to the programs and
- * the three Frontline Leader pillars. Scrolling away, the card shrinks back
+ * the three Deckplate Leader pillars. Scrolling away, the card shrinks back
  * into the page and its corners round off.
  */
 export function Hero() {
@@ -227,7 +227,7 @@ export function Hero() {
 
         <div data-hero-badge className="absolute top-28 right-5 hidden text-white sm:block md:top-auto md:right-10 md:bottom-[42%]">
           <CircleBadge
-            text="Frontline 360 • On site • On shift • "
+            text="The Deckplate System • On site • On shift • "
             href="#programs"
             label="Scroll to the programs"
             className="bg-ink/30 backdrop-blur-md"

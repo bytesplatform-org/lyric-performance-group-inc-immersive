@@ -107,7 +107,7 @@ function HeroAside({ d, overlay }: { d: ProgramDetail; overlay?: ReactNode }) {
       </span>
       <div data-aside-badge className="absolute -top-12 -left-12 hidden text-white sm:block">
         <CircleBadge
-          text={`Frontline 360 • Program ${d.program.number} of 04 • `}
+          text={`The Deckplate System • Program ${d.program.number} of 04 • `}
           href="#sessions"
           label="Jump to the sessions"
         />
@@ -417,7 +417,7 @@ function Takeaway({ d }: { d: ProgramDetail }) {
                 One of four, <Mark dark>one system</Mark>
               </h3>
               <div data-fade>
-                <Button href="/frontline-360" tone="dark">
+                <Button href="/deckplate-system" tone="dark">
                   How the four fit together
                 </Button>
               </div>

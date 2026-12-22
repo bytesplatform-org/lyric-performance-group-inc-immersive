@@ -22,7 +22,7 @@ const constantine = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Lyric Performance Group | Frontline 360",
+    default: "Lyric Performance Group | The Deckplate System",
     template: "%s | Lyric Performance Group",
   },
   description:

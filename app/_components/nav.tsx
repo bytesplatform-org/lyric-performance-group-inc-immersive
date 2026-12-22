@@ -260,11 +260,11 @@ function ProgramsMenu({ href }: { href: string }) {
             ))}
           </ul>
           <Link
-            href="/frontline-360"
+            href="/deckplate-system"
             onClick={() => setOpen(false)}
             className="mt-1 flex items-center justify-between rounded-[20px] bg-navy px-5 py-3.5 text-[14px] font-semibold text-white transition-colors duration-300 hover:bg-gold hover:text-ink"
           >
-            How the four fit together: Frontline 360
+            How the four fit together: The Deckplate System
             <ArrowSwap className="size-3.5" />
           </Link>
         </div>

@@ -2,7 +2,7 @@ import { leader, programs, serviceArea, type Program } from "./content";
 
 /*
  * The four program pages, from each program's curriculum blueprint.
- * Frontline Safety copy follows that blueprint's language guardrails.
+ * Deckplate Safety copy follows that blueprint's language guardrails.
  */
 
 export type Session = {
@@ -135,7 +135,7 @@ export const leaderDetail: ProgramDetail = {
 };
 
 export const managerDetail: ProgramDetail = {
-  program: byHref("/frontline-manager"),
+  program: byHref("/deckplate-manager"),
   image: "/images/programs/manager-walk.jpg",
   imageAlt: "A frontline manager walking the floor with the leads who report to her",
   intro:
@@ -148,7 +148,7 @@ export const managerDetail: ProgramDetail = {
     "Six sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
   area: {
     title: "Manager training for manufacturers in southeast Wisconsin",
-    text: `Lyric Performance Group delivers Frontline Manager on site for manufacturers in ${serviceArea}. Sessions run at your plant, around your shifts.`,
+    text: `Lyric Performance Group delivers The Deckplate Manager on site for manufacturers in ${serviceArea}. Sessions run at your plant, around your shifts.`,
   },
   ctaKicker: "Bring manager training to your manufacturing plant",
   stats: [
@@ -243,7 +243,7 @@ export const managerDetail: ProgramDetail = {
 };
 
 export const safetyDetail: ProgramDetail = {
-  program: byHref("/frontline-safety"),
+  program: byHref("/deckplate-safety"),
   image: "/images/programs/safety-briefing.jpg",
   imageAlt: "A supervisor leading a safety conversation with a crew at the start of a shift",
   intro:
@@ -255,7 +255,7 @@ export const safetyDetail: ProgramDetail = {
     "Three sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
   area: {
     title: "Safety leadership training on site in southeast Wisconsin",
-    text: `Lyric Performance Group delivers Frontline Safety on site for manufacturers in ${serviceArea}. Every level of your site trains together, at your plant.`,
+    text: `Lyric Performance Group delivers Deckplate Safety on site for manufacturers in ${serviceArea}. Every level of your site trains together, at your plant.`,
   },
   ctaKicker: "Bring safety leadership training to your plant",
   stats: [
@@ -332,7 +332,7 @@ export const safetyDetail: ProgramDetail = {
 };
 
 export const performanceDetail: ProgramDetail = {
-  program: byHref("/frontline-performance"),
+  program: byHref("/deckplate-data"),
   image: "/images/programs/performance-floor.jpg",
   imageAlt: "A lead and a manager reviewing the shift’s numbers at a board on the plant floor",
   intro:
@@ -343,7 +343,7 @@ export const performanceDetail: ProgramDetail = {
     "Three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
   area: {
     title: "KPI training for supervisors at Wisconsin manufacturers",
-    text: `Lyric Performance Group delivers Frontline Performance on site for manufacturers in ${serviceArea}. Sessions run on your team’s own boards and data.`,
+    text: `Lyric Performance Group delivers Deckplate Data on site for manufacturers in ${serviceArea}. Sessions run on your team’s own boards and data.`,
   },
   ctaKicker: "Bring KPI training to your supervisors and leads",
   stats: [

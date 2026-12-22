@@ -164,7 +164,7 @@ export const terms: LegalDoc = {
       id: "ownership",
       heading: "Our content",
       body: [
-        "The text, design, graphics, program names, curricula and other materials on this site belong to Lyric Performance Group or its licensors and are protected by copyright and trademark law. Frontline 360™ and Leadership at the Point of Execution™ are trademarks of Lyric Performance Group.",
+        "The text, design, graphics, program names, curricula and other materials on this site belong to Lyric Performance Group or its licensors and are protected by copyright and trademark law. Leadership at the Point of Execution™ is a trademark of Lyric Performance Group.",
         "You may view and print pages for your own use in considering our services. You may not copy, republish, sell or build training materials from them without our written permission.",
       ],
     },

@@ -20,7 +20,7 @@ export const entranceDelay = () => (covering ? 0.45 : 0);
 const names: Record<string, string> = {
   "/": "Home",
   "/about": "About",
-  "/frontline-360": "Frontline 360",
+  "/deckplate-system": "The Deckplate System",
   "/blog": "Blog",
   "/contact": "Contact",
   "/privacy-policy": "Privacy",

@@ -212,9 +212,9 @@ function Body({ post, body, headings }: { post: Post; body: PostBlock[]; heading
               <span aria-hidden className="fold bg-gold" />
               <p className="wide pr-10 text-xl leading-tight font-extrabold tracking-[-0.02em]">Lead at the point of execution</p>
               <p className="mt-3 text-sm leading-relaxed text-white/70">
-                Frontline 360 brings this thinking to your plant floor, in four practical programs.
+                The Deckplate System brings this thinking to your plant floor, in four practical programs.
               </p>
-              <Button href="/frontline-360" className="mt-5">
+              <Button href="/deckplate-system" className="mt-5">
                 See the programs
               </Button>
             </div>

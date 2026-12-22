@@ -15,7 +15,7 @@ import { ArrowSwap, Button, Mark, Spark } from "./ui";
 
 /**
  * Fractional Executive Services: a secondary offering, so it lives off the
- * main nav and points back to Frontline 360. Same language as the other
+ * main nav and points back to The Deckplate System. Same language as the other
  * inner pages, no WebGL.
  */
 export function FractionalPage() {
@@ -257,7 +257,7 @@ function Advantage() {
 
 /* ------------------------------------------------------------- alongside */
 
-/** Frontline 360 stays the main offer: a fractional role can sit next to it. */
+/** The Deckplate System stays the main offer: a fractional role can sit next to it. */
 function Alongside() {
   const root = useRef<HTMLElement>(null);
   useReveal(root);
@@ -265,7 +265,7 @@ function Alongside() {
   return (
     <section ref={root} className="light bg-fog px-5 pb-24 text-ink sm:px-8 sm:pb-28" aria-labelledby="alongside-title">
       <Link
-        href="/frontline-360"
+        href="/deckplate-system"
         data-pop
         className="group relative mx-auto grid max-w-[1240px] gap-8 overflow-hidden rounded-[32px] bg-white p-7 transition-colors duration-500 hover:bg-ink hover:text-white sm:p-12 lg:grid-cols-[1.4fr_1fr] lg:items-center"
       >
@@ -274,7 +274,7 @@ function Alongside() {
             Works well with
           </span>
           <span id="alongside-title" className="wide mt-3 block text-[clamp(2rem,4vw,3.4rem)] leading-[1.02] font-extrabold tracking-[-0.04em]">
-            Frontline 360
+            The Deckplate System
           </span>
           <span className="mt-4 block max-w-xl text-lg leading-relaxed text-navy-2 transition-colors duration-500 group-hover:text-white/70">
             Our four training programs for supervisors, managers, safety and performance. A fractional role can run

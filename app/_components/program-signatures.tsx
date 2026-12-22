@@ -7,7 +7,7 @@ import { useReveal } from "./reveal";
 import { Mark, Spark } from "./ui";
 
 /* =====================================================================
-   Frontline Leader: the three pillars as a staircase, one session per step
+   The Deckplate Leader: the three pillars as a staircase, one session per step
    ===================================================================== */
 
 const steps = [
@@ -100,7 +100,7 @@ export function LeaderStairs() {
 }
 
 /* =====================================================================
-   Frontline Manager: the Bench Map, filling in as it scrolls by
+   The Deckplate Manager: the Bench Map, filling in as it scrolls by
    ===================================================================== */
 
 const pillars = [
@@ -225,7 +225,7 @@ export function BenchMap() {
 }
 
 /* =====================================================================
-   Frontline Safety: the cadence, information up and decisions down
+   Deckplate Safety: the cadence, information up and decisions down
    ===================================================================== */
 
 const levels = [
@@ -359,7 +359,7 @@ export function SafetyCadence() {
         >
           <Spark className="mt-0.5 size-4 shrink-0 text-gold" />
           <p>
-            Frontline Safety is a leadership development program. It strengthens how leaders communicate, follow up and
+            Deckplate Safety is a leadership development program. It strengthens how leaders communicate, follow up and
             hold each other accountable on safety. It does not provide regulatory, compliance or technical safety
             guidance, which remains the responsibility of each organization and its safety professionals.
           </p>
@@ -370,7 +370,7 @@ export function SafetyCadence() {
 }
 
 /* =====================================================================
-   Frontline Performance: signal or noise, and the three tiers
+   Deckplate Data: signal or noise, and the three tiers
    ===================================================================== */
 
 // one measure, shift by shift: the dips are noise, one point is a signal
@@ -577,8 +577,11 @@ export function PerformanceSignature() {
                     <span key={l.name} className="h-2.5 flex-1 rounded-full border border-current/20" />
                   ))}
                 </div>
-                <p className="wide mt-8 text-[clamp(2rem,3vw,2.8rem)] leading-none font-extrabold tracking-[-0.035em]">
-                  {t.name}
+                <p className="mt-8 leading-none font-extrabold tracking-[-0.035em]">
+                  <span className={`block text-sm font-semibold tracking-normal ${i === 2 ? "text-ink/70" : "text-white/60"}`}>
+                    Deckplate Data
+                  </span>
+                  <span className="wide mt-2 block text-[clamp(2rem,3vw,2.8rem)]">{t.name}</span>
                 </p>
                 <p className={`mt-2 font-semibold ${i === 2 ? "" : "text-gold"}`}>{t.title}</p>
                 <p className={`mt-4 leading-relaxed ${i === 2 ? "text-ink/75" : "text-white/65"}`}>{t.fit}</p>

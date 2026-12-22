@@ -174,7 +174,7 @@ export function About() {
           </div>
 
           <div data-float-b className="spot relative flex flex-col gap-5 rounded-[28px] border border-white/10 bg-coal p-6 md:mt-40">
-            <p className="text-sm text-white/60">The start-of-shift huddle, from Frontline Leader</p>
+            <p className="text-sm text-white/60">The start-of-shift huddle, from The Deckplate Leader</p>
             <ol className="flex flex-col gap-2">
               {huddle.map((h, i) => (
                 <li
@@ -298,7 +298,7 @@ export function HowItRuns() {
             Taught in the room, <Mark>used on the shift</Mark>
           </h2>
           <p data-fade className="max-w-sm text-lg leading-relaxed text-white/70">
-            Frontline Leader on a calendar: three sessions a week apart, field work in between, and follow-ups
+            The Deckplate Leader on a calendar: three sessions a week apart, field work in between, and follow-ups
             30 and 60 days after the program ends.
           </p>
         </div>
@@ -398,7 +398,7 @@ export function Heritage() {
               Built on how <Mark dark>Navy NCOs</Mark> lead
             </h2>
             <p data-fade className="max-w-md text-lg leading-relaxed text-navy-2 lg:justify-self-end">
-              Four NCO tools, adapted for the plant floor. Supervisors practice all four in Frontline Leader, then
+              Four NCO tools, adapted for the plant floor. Supervisors practice all four in The Deckplate Leader, then
               use them on their own shift.
             </p>
           </div>
@@ -500,7 +500,7 @@ export function Heritage() {
 
 /* -------------------------------------------------------------- fractional */
 
-/** A short band pointing to Fractional Executive Services, the offer beside Frontline 360. */
+/** A short band pointing to Fractional Executive Services, the offer beside The Deckplate System. */
 export function FractionalBand() {
   const root = useRef<HTMLElement>(null);
   useReveal(root);
@@ -522,7 +522,7 @@ export function FractionalBand() {
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-white/75">
             Fractional Executive Services brings experienced operational leadership into your business on a part-time
             basis, to guide strategy, stabilize operations and strengthen leadership teams. It can run alongside
-            Frontline 360 or on its own.
+            The Deckplate System or on its own.
           </p>
         </div>
         <div className="relative">

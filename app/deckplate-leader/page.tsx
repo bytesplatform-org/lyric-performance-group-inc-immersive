@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "On-site supervisor and team lead training for manufacturers in Waukesha and the Milwaukee area. Three sessions plus follow-ups. Request a consultation.",
   keywords: ["supervisor training Waukesha"],
-  alternates: { canonical: "/frontline-leader" },
+  alternates: { canonical: "/deckplate-leader" },
 };
 
 export default function Page() {

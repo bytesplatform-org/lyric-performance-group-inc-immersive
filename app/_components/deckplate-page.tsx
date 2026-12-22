@@ -12,18 +12,18 @@ import { useReveal } from "./reveal";
 import { Cta } from "./sections";
 import { ArrowSwap, Button, CircleBadge, Mark, Spark } from "./ui";
 
-export function FrontlinePage() {
+export function DeckplatePage() {
   return (
     <>
       <PageHero
-        crumb="Frontline 360"
+        crumb="The Deckplate System"
         title={
           <>
-            Frontline 360: A <Mark>Leadership</Mark> Development Program for Manufacturers
+            The Deckplate System: A <Mark>Leadership</Mark> Development Program for Manufacturers
           </>
         }
         tagline="Lead where work happens"
-        intro="A practical leadership development program for those who lead work at the point of execution. Four connected programs. One system built for manufacturing and industrial teams."
+        intro="The Deckplate is the most important place in manufacturing: the floor where the work actually happens. The Deckplate System is a practical leadership development program for leading there. Four connected programs, one system built for manufacturing and industrial teams."
         actions={
           <>
             <Button href="/contact">Talk to Steven</Button>
@@ -59,20 +59,20 @@ export function FrontlinePage() {
         }
       />
       <CrossRibbons
-        label="Frontline Leader, Frontline Manager, Frontline Safety, Frontline Performance"
+        label="The Deckplate Leader, The Deckplate Manager, Deckplate Safety, Deckplate Data"
         white={foundations.map((f) => f.focus)}
         gold={foundations.map((f) => f.name)}
       />
       <Foundations />
       <Why />
       <Cta
-        kicker="Frontline 360"
+        kicker="The Deckplate System"
         title={
           <>
             Ready to build stronger leadership at the point of <Mark>execution?</Mark>
           </>
         }
-        text="Talk with Steven about putting Frontline 360 to work across your leaders, managers, safety, and performance."
+        text="Talk with Steven about putting The Deckplate System to work across your leaders, managers, safety, and performance."
         action="Talk to Steven"
         shader={false}
       />
@@ -135,7 +135,7 @@ function Wheel({ active }: { active: number }) {
   );
 
   return (
-    <svg viewBox="0 0 400 400" className="w-full" role="img" aria-label={`Frontline 360: ${foundations.map((f) => f.name).join(", ")}`}>
+    <svg viewBox="0 0 400 400" className="w-full" role="img" aria-label={`The Deckplate System: ${foundations.map((f) => f.name).join(", ")}`}>
       <circle cx="200" cy="200" r="190" fill="none" stroke="rgb(255 255 255 / 0.12)" strokeDasharray="2 7" />
       <g ref={ring}>
         {foundations.map((f, i) => (
@@ -157,15 +157,15 @@ function Wheel({ active }: { active: number }) {
           textAnchor="middle"
           className={`text-[15px] font-bold transition-[fill] duration-500 ${i === active ? "fill-ink" : "fill-white/70"}`}
         >
-          {f.name.replace("Frontline ", "")}
+          {f.name.replace(/^(The )?Deckplate /, "")}
         </text>
       ))}
       <circle cx="200" cy="200" r="104" className="fill-ink" />
-      <text x="200" y="214" textAnchor="middle" className="wide fill-white text-[64px] font-extrabold tracking-[-0.05em]">
-        360
+      <text x="200" y="206" textAnchor="middle" className="wide fill-white text-[28px] font-extrabold tracking-[-0.04em]">
+        Deckplate
       </text>
-      <text x="200" y="248" textAnchor="middle" className="fill-gold text-[13px] font-semibold">
-        Frontline
+      <text x="200" y="240" textAnchor="middle" className="fill-gold text-[13px] font-semibold">
+        The system
       </text>
     </svg>
   );
@@ -202,7 +202,7 @@ function Foundations() {
             One system. <Mark>Four foundations.</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70 lg:justify-self-end">
-            Frontline 360 is Lyric Performance Group’s supervisor and manager development program for the people who
+            The Deckplate System is Lyric Performance Group’s supervisor and manager development program for the people who
             lead work at the point of execution. Four connected programs build the skills your supervisors, managers and teams use on the
             floor every shift.
           </p>
@@ -306,13 +306,13 @@ function Why() {
           <div className="grid gap-12 lg:grid-cols-[1.25fr_1fr] lg:items-center">
             <div>
               <h2 id="why-title" data-split className="display text-[clamp(2.6rem,6vw,5.6rem)]">
-                Why <Mark dark>Frontline 360</Mark> for plant leadership training?
+                Why The Deckplate System for plant <Mark dark>leadership</Mark> training?
               </h2>
               <p data-fade className="mt-8 max-w-xl text-xl leading-relaxed text-ink">
                 Results on the floor depend on the supervisors, leads, and managers running each shift.
               </p>
               <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">
-                Frontline 360 connects four focused programs into one system of plant leadership training, so your
+                The Deckplate System connects four focused programs into one system of plant leadership training, so your
                 people build the skills they need for safe, efficient, consistent operations.
               </p>
               <p data-fade className="mt-4 max-w-xl text-lg leading-relaxed text-navy-2">

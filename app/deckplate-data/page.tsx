@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "KPI training that teaches supervisors and managers to lead with the production metrics your plant already tracks. On site in Wisconsin. Get in touch.",
   keywords: ["KPI training for supervisors"],
-  alternates: { canonical: "/frontline-performance" },
+  alternates: { canonical: "/deckplate-data" },
 };
 
 export default function Page() {

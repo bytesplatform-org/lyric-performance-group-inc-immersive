@@ -6,11 +6,11 @@ type Entry = MetadataRoute.Sitemap[number];
 
 const pages: { path: string; changeFrequency: Entry["changeFrequency"]; priority: number }[] = [
   { path: "/", changeFrequency: "monthly", priority: 1 },
-  { path: "/frontline-360", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/frontline-leader", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/frontline-manager", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/frontline-safety", changeFrequency: "monthly", priority: 0.8 },
-  { path: "/frontline-performance", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/deckplate-system", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/deckplate-leader", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/deckplate-manager", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/deckplate-safety", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/deckplate-data", changeFrequency: "monthly", priority: 0.8 },
   { path: "/fractional-executive-services", changeFrequency: "monthly", priority: 0.8 },
   { path: "/about", changeFrequency: "yearly", priority: 0.7 },
   { path: "/contact", changeFrequency: "yearly", priority: 0.7 },
