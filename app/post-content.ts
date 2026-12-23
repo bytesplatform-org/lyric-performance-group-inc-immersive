@@ -1,14 +1,22 @@
 /*
  * The blog posts, in the client's own words from their current site.
  * Generated once from the live posts; edit freely from here on.
+ * Paragraphs and list items may use **bold** and [link text](/path).
  */
 
 export type PostBlock =
-  { k: "p" | "h2" | "h3"; text: string } | { k: "ul"; items: string[] };
+  | { k: "p" | "h2" | "h3"; text: string }
+  /** `marked` items carry their own **bold**, so no label is picked out for them */
+  | { k: "ul"; items: string[]; marked?: true }
+  | { k: "ol"; items: string[] };
 
 export type Post = {
   slug: string;
   title: string;
+  /** the full search-result title, where it differs from the headline */
+  metaTitle?: string;
+  /** the main search keyword */
+  keyword?: string;
   /** publish date as YYYY-MM-DD */
   date: string;
   /** a line or two for cards and search results */
@@ -22,6 +30,805 @@ export type Post = {
 };
 
 const allPostBodies: Post[] = [
+  {
+    slug: "supervisory-skills",
+    title: "What Are Supervisory Skills? Seven Every New Supervisor Needs",
+    metaTitle: "What Are Supervisory Skills? A Guide for Manufacturers",
+    keyword: "supervisory skills",
+    date: "2026-12-23",
+    excerpt:
+      "Supervisory skills explained: the seven skills new supervisors need on the plant floor, and how supervisor training builds them.",
+    topic: "Frontline leadership",
+    image: null,
+    imageAlt: null,
+    minutes: 6,
+    body: [
+      {
+        k: "p",
+        text: "Your best operator just became a supervisor. On Friday she ran the fastest changeovers in the building. On Monday she’s responsible for eleven people, a production schedule, and a second-shift problem nobody warned her about. Nothing about Friday prepared her for Monday.",
+      },
+      {
+        k: "p",
+        text: "That gap is where supervisory skills come in. Most plants promote for technical ability and then hope the leadership part shows up by itself. Sometimes it does. More often, the new supervisor keeps doing the work instead of leading it, the crew gets mixed signals, and a strong operator turns into a frustrated boss.",
+      },
+      {
+        k: "p",
+        text: "This guide covers what supervisory skills are, why capable people struggle without them, the seven that matter most on a plant floor, and how to build them in the people you’ve already promoted.",
+      },
+      {
+        k: "h2",
+        text: "What are supervisory skills?",
+      },
+      {
+        k: "p",
+        text: "Supervisory skills are the abilities a person needs to get work done through other people. That’s the whole shift in one sentence. An operator is measured on what they produce. A supervisor is measured on what the crew produces, how safely they do it, and whether the next shift can pick up where they left off.",
+      },
+      {
+        k: "p",
+        text: "They aren’t the same as technical skills, and they aren’t personality traits. Nobody is born knowing how to give a clear directive or hold a hard conversation. These are learned behaviors. That’s good news, because anything learned can be taught.",
+      },
+      {
+        k: "p",
+        text: "In manufacturing, supervisory skills fall into three groups: leading yourself, leading people, and leading the mission. Each group rests on the one before it. A supervisor who can’t keep their own word won’t get far asking the crew to keep theirs.",
+      },
+      {
+        k: "h2",
+        text: "Why do good operators struggle as new supervisors?",
+      },
+      {
+        k: "p",
+        text: "Because the job changed and nobody told them how. The habits that made them the best operator on the line are the same habits that hold them back as a leader. Three patterns show up again and again:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**They keep doing the work.** When the line backs up, they jump on a machine. It feels productive. Meanwhile nobody is watching the other ten people, and the crew learns that the boss will bail them out.",
+          "**They avoid the hard conversation.** Yesterday’s lunch-table friends are today’s direct reports. Correcting a friend is uncomfortable, so the late arrivals and skipped checks slide for weeks.",
+          "**They lead by reaction.** Without a plan for the shift, every hour is a new fire. They go home exhausted and can’t say what the crew accomplished.",
+        ],
+      },
+      {
+        k: "p",
+        text: "None of this is a character flaw. It’s missing training. We covered the wider problem in [Who Is Training the Frontline Leader?](/post/who-is-training-the-frontline-leader), and the short version is that most companies invest in executives and leave supervisors to learn by trial and error.",
+      },
+      {
+        k: "h2",
+        text: "Which supervisory skills matter most on the plant floor?",
+      },
+      {
+        k: "p",
+        text: "There are long lists of leadership competencies out there. A supervisor running a shift doesn’t need forty. These seven supervisory skills cover what the job demands every day.",
+      },
+      {
+        k: "h3",
+        text: "1. Moving from doing to leading",
+      },
+      {
+        k: "p",
+        text: "This is the first skill because every other one depends on it. A new supervisor has to see that their output is now the crew’s output. One practical test: keep a log for three shifts of time spent doing work versus leading it. Most people are surprised by the split, and one changed habit is enough to start.",
+      },
+      {
+        k: "h3",
+        text: "2. Earning trust by keeping your word",
+      },
+      {
+        k: "p",
+        text: "Crews don’t follow titles. They follow people who do what they said they’d do. The fastest way to build that trust is small and visible. Make one promise in front of the team, like getting an answer on the broken fixture by Thursday, and then deliver it on Thursday.",
+      },
+      {
+        k: "h3",
+        text: "3. Giving direction people can act on",
+      },
+      {
+        k: "p",
+        text: "“Keep an eye on line three” is not a directive. A good one covers the task, the reason, the standard, and the deadline. Then comes the step most people skip: ask the person to say the plan back in their own words. If what you hear doesn’t match what you meant, you found out in thirty seconds instead of at the end of the shift.",
+      },
+      {
+        k: "h3",
+        text: "4. Giving feedback that’s specific",
+      },
+      {
+        k: "p",
+        text: "“Good job today” and “you need to step it up” teach nothing. Useful feedback names the behavior, explains its impact, and agrees on the next step. It works the same way for praise and for correction, and a supervisor should be giving both every week.",
+      },
+      {
+        k: "h3",
+        text: "5. Having the conversation you’ve been avoiding",
+      },
+      {
+        k: "p",
+        text: "Every supervisor has one. The longer it waits, the worse it gets, and the rest of the crew is watching to see whether the standard is real. The skill is in the preparation: know the facts, open plainly, listen to the answer, and close with a clear agreement.",
+      },
+      {
+        k: "h3",
+        text: "6. Running the shift",
+      },
+      {
+        k: "p",
+        text: "A supervisor needs a rhythm that doesn’t depend on memory. That starts with a ten-minute huddle covering safety, results, the plan, problems, and recognition. Add a scoreboard with three priorities the crew can see, and people know whether they’re winning before the supervisor has to say a word.",
+      },
+      {
+        k: "h3",
+        text: "7. Handing off cleanly",
+      },
+      {
+        k: "p",
+        text: "The shift isn’t finished when the clock runs out. It’s finished when the next leader knows the status, the open issues, and the risks, and has confirmed it. A weak handoff makes the incoming supervisor start blind, and a good one protects everything the crew did that day.",
+      },
+      {
+        k: "h2",
+        text: "Can supervisory skills be taught?",
+      },
+      {
+        k: "p",
+        text: "Yes. But not in a single classroom day, and not with a slide deck.",
+      },
+      {
+        k: "p",
+        text: "Supervisory skills are behaviors, and behaviors change through practice. A supervisor has to use the skill on their own shift, with their own crew, and then come back and talk about what happened. That’s why the best supervisor training is spaced out. A session, a week on the floor, another session.",
+      },
+      {
+        k: "p",
+        text: "That’s how we built [The Deckplate Leader](/deckplate-leader), our supervisor and team lead training for manufacturers. It runs as three three-hour sessions about a week apart, with field work on the participant’s own shift in between and follow-ups at Day 30 and Day 60. The follow-ups matter as much as the sessions. Anyone can use a new skill for a week. The question is whether it’s still there two months later.",
+      },
+      {
+        k: "h2",
+        text: "How do you build supervisory skills across your plant?",
+      },
+      {
+        k: "p",
+        text: "You don’t need a corporate university. You need a plan that fits around production. Here’s a practical way to start.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**Start with the people you promoted most recently.** They’re still forming habits, so the training lands before the bad ones set.",
+          "**Work on one skill at a time.** A supervisor who practices clear directives for a week gets more out of it than one who hears about ten topics in a day.",
+          "**Bring their manager into it.** If the plant manager never asks about the training, the supervisor learns it doesn’t matter. A five-minute check-in each week changes that.",
+          "**Measure something on the floor.** Pick one thing the crew can see, such as on-time huddles or handoffs confirmed, and track it.",
+          "**Come back at 30 and 60 days.** Review what stuck, what didn’t, and what the supervisor will work on next.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Supervisors are also only one level of the plant. When managers, safety leads, and supervisors all use the same language, the skills hold. That’s the idea behind [The Deckplate System](/deckplate-system), which connects supervisor training with programs for managers, safety, and performance.",
+      },
+      {
+        k: "h2",
+        text: "The takeaway on supervisory skills",
+      },
+      {
+        k: "p",
+        text: "Three points are worth keeping.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Supervisory skills are learned. Your best operators can become strong leaders, but only if someone teaches them how the job changed.",
+          "Seven skills carry most of the load: leading instead of doing, keeping your word, clear direction, specific feedback, hard conversations, running the shift, and clean handoffs.",
+          "Practice on the floor beats time in a classroom. Space the training out and follow up.",
+        ],
+      },
+      {
+        k: "p",
+        text: "The supervisors you promoted this year will run your shifts for the next ten. Give them the supervisory skills to do it well. If you’d like help building those skills at your plant in Waukesha County or the Milwaukee area, [request a consultation](/contact) and tell us about your team.",
+      },
+    ],
+  },
+  {
+    slug: "shift-handover",
+    title: "What Is a Shift Handover? Why So Many Break Down and How to Fix Yours",
+    metaTitle: "What Is a Shift Handover? Why They Fail and How to Fix It",
+    keyword: "shift handover",
+    date: "2026-12-23",
+    excerpt:
+      "What a shift handover is, why it breaks down, and the six items a good shift handoff covers before the next crew takes over.",
+    topic: "Frontline leadership",
+    image: null,
+    imageAlt: null,
+    minutes: 5,
+    body: [
+      {
+        k: "p",
+        text: "Second shift walks in at 2:45. First shift is already at the time clock. The outgoing supervisor shouts “line four’s been acting up” over his shoulder, and that’s the briefing. Two hours later line four goes down, and nobody on the floor knows what was already checked.",
+      },
+      {
+        k: "p",
+        text: "That’s a shift handover. It just isn’t a good one.",
+      },
+      {
+        k: "p",
+        text: "Every plant that runs more than one shift does this exchange hundreds of times a year. When it works, the incoming crew starts at full speed. When it doesn’t, they spend the first hour rediscovering what the last crew already knew. This article explains what a shift handover is, why so many of them fail, what a strong one covers, and how to make the habit stick on your floor.",
+      },
+      {
+        k: "h2",
+        text: "What is a shift handover?",
+      },
+      {
+        k: "p",
+        text: "A shift handover is the transfer of responsibility for an operation from one crew to the next. You’ll also hear it called a shift handoff, a pass-down, or a shift change briefing. The names differ from plant to plant. The job is the same.",
+      },
+      {
+        k: "p",
+        text: "Notice the word responsibility. It isn’t only a transfer of information. The outgoing leader is accountable for the area until the incoming leader understands its condition and accepts it. Until that moment, nobody has really taken over.",
+      },
+      {
+        k: "p",
+        text: "A complete handover answers three questions for the person coming on. What’s the status right now? What’s still open? And what could go wrong in the next eight hours?",
+      },
+      {
+        k: "h2",
+        text: "Why do shift handovers break down?",
+      },
+      {
+        k: "p",
+        text: "Rarely because people don’t care. They break down because the process leaves too much to chance. Four causes account for most of the trouble.",
+      },
+      {
+        k: "h3",
+        text: "It’s verbal, and only verbal",
+      },
+      {
+        k: "p",
+        text: "A spoken update on a loud floor at the end of a long shift loses detail quickly. What the incoming supervisor remembers an hour later is a fraction of what was said. If the only record is somebody’s memory, the information is gone by first break.",
+      },
+      {
+        k: "h3",
+        text: "Everyone is in a hurry",
+      },
+      {
+        k: "p",
+        text: "The outgoing crew wants to go home. The incoming crew wants to get running. With no time set aside, the handoff gets squeezed into a sentence in the parking lot.",
+      },
+      {
+        k: "h3",
+        text: "There’s no standard",
+      },
+      {
+        k: "p",
+        text: "One supervisor gives a thorough briefing. Another says “nothing to report” every single day. When the content depends on who’s working, the incoming shift never knows what they didn’t hear.",
+      },
+      {
+        k: "h3",
+        text: "Nobody confirms",
+      },
+      {
+        k: "p",
+        text: "This is the big one. The outgoing leader talks, the incoming leader nods, and both assume the message landed. Often it didn’t. Without a check, a misunderstanding stays hidden until it turns into scrap or downtime.",
+      },
+      {
+        k: "p",
+        text: "Poor handoffs are also a safety issue, not only a production one. A hazard noticed at 1:00 that isn’t passed along at 3:00 is still a hazard. We wrote about the wider picture in [Boost Safety Standards in Industrial Manufacturing Today](/post/boost-safety-standards-in-industrial-manufacturing-today).",
+      },
+      {
+        k: "h2",
+        text: "What should a shift handover cover?",
+      },
+      {
+        k: "p",
+        text: "A good shift handover is short, but it’s complete. The incoming leader should hear about six things, in the same order every day.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**Safety.** Any incident, near miss, or new hazard. Any guard, lockout, or temporary fix still in place.",
+          "**Equipment status.** What’s running, what’s down, and what’s running but not right.",
+          "**Open issues.** Problems that aren’t resolved, what has been done so far, and who owns the next step.",
+          "**Quality.** Holds, rework, and anything the customer is waiting on.",
+          "**People.** Who’s out, who’s covering, and who’s new on a job.",
+          "**What’s next.** The plan for the coming shift and the risks most likely to disrupt it.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Keep the order fixed. When the format never changes, a missing item stands out, and a tired supervisor doesn’t have to remember what to say.",
+      },
+      {
+        k: "h2",
+        text: "How does the Navy handle a watch turnover?",
+      },
+      {
+        k: "p",
+        text: "On a Navy ship, the watch never stops. Someone is always responsible for the engine room, the bridge, and the radar. So the Navy treats the change of watch as one of the highest-risk moments of the day, and it has a strict routine for it.",
+      },
+      {
+        k: "p",
+        text: "The outgoing watchstander briefs the status, the open issues, and the risks. The person coming on asks questions until they understand the situation. Then they say, out loud, that they have the watch. Only at that point is the first person relieved.",
+      },
+      {
+        k: "p",
+        text: "That last step is what most plants are missing. Responsibility doesn’t transfer because the clock says so. It transfers when the incoming leader confirms they understand what they’re taking on.",
+      },
+      {
+        k: "p",
+        text: "A plant-floor handover can work the same way. In our [Deckplate Leader](/deckplate-leader) program, supervisors practice a shift handoff adapted from the Navy watch turnover: a structured pass-down of status, open issues, and risks that the next leader confirms before taking the floor.",
+      },
+      {
+        k: "h2",
+        text: "How long should a shift handover take?",
+      },
+      {
+        k: "p",
+        text: "Ten minutes is enough for most areas. Five is possible on a quiet day. If it regularly runs past fifteen, the handover has turned into a problem-solving meeting, and those belong somewhere else.",
+      },
+      {
+        k: "p",
+        text: "The time has to be protected, though. That usually means a short overlap between shifts. Plants that say they can’t afford ten minutes of overlap are already paying for it, in the first hour of every shift, while the new crew works out what happened before they arrived.",
+      },
+      {
+        k: "h2",
+        text: "How do you make a shift handover stick?",
+      },
+      {
+        k: "p",
+        text: "Writing a procedure is the easy part. Getting forty supervisors to follow it on a bad day is harder. These five practices make the difference.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**Use a written pass-down log.** One page, the same six sections, filled in by the outgoing leader before the handoff starts. It backs up the conversation and it’s there at 3:00 a.m. when a question comes up.",
+          "**Do it at the workplace.** Walk the area together when you can. Pointing at the machine beats describing it.",
+          "**Leader to leader, face to face.** Operators can hand over their own stations, but the two supervisors need to talk to each other directly.",
+          "**Require the confirm-back.** The incoming leader repeats the open issues and the top risk in their own words. If it doesn’t match, fix it before anyone leaves.",
+          "**Check one handover a week.** A manager who listens in on one handover every week sends a clear message that it matters.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Safety deserves its own attention here. In [Deckplate Safety](/deckplate-safety), the safety part of every huddle and handoff gets a defined owner, so a concern raised on one shift reaches the person who can act on it and the answer comes back to the crew.",
+      },
+      {
+        k: "h2",
+        text: "The takeaway on shift handovers",
+      },
+      {
+        k: "p",
+        text: "A shift handover is a transfer of responsibility, and it’s one of the cheapest places in the plant to stop losing time. Three points to remember:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Most handovers fail because they’re verbal, rushed, inconsistent, and unconfirmed. Fix those four things and most of the problem goes away.",
+          "Cover the same six items in the same order every day: safety, equipment, open issues, quality, people, and what’s next.",
+          "The handover isn’t finished until the incoming leader says back what they heard and accepts the floor.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Start with one area and one pair of shifts. Run the new routine for two weeks and count how many surprises show up in the first hour. That number tells you whether it’s working.",
+      },
+      {
+        k: "p",
+        text: "If you’d like your supervisors and team leads to learn this alongside the other skills of running a shift, [talk to Steven about on-site training](/contact) for your plant.",
+      },
+    ],
+  },
+  {
+    slug: "leading-indicators",
+    title: "What Are Leading Indicators? A Plant Supervisor’s Guide to Seeing Problems Early",
+    metaTitle: "What Are Leading Indicators? A Plant Supervisor’s Guide",
+    keyword: "leading indicators",
+    date: "2026-12-23",
+    excerpt:
+      "Leading indicators show problems before results slip. See how they differ from lagging indicators and which to check each shift.",
+    topic: "Efficiency",
+    image: null,
+    imageAlt: null,
+    minutes: 6,
+    body: [
+      {
+        k: "p",
+        text: "Walk up to the board in almost any plant and you’ll see yesterday. Yesterday’s output. Last week’s scrap. Last month’s recordable injuries. All of it accurate, and all of it too late to change.",
+      },
+      {
+        k: "p",
+        text: "That’s the limit of running a shift on results alone. By the time a number turns red, the thing that caused it happened hours or days ago. Leading indicators fix that. They show you what’s about to happen while there’s still time to do something about it.",
+      },
+      {
+        k: "p",
+        text: "This guide explains what leading indicators are, how they differ from lagging ones, which ones a supervisor can watch during a shift, and how to find the right ones for your own area. It also covers the mistake that makes them useless.",
+      },
+      {
+        k: "h2",
+        text: "What are leading indicators?",
+      },
+      {
+        k: "p",
+        text: "Leading indicators are measures that change before your results change. They track the conditions and activities that produce an outcome, not the outcome itself.",
+      },
+      {
+        k: "p",
+        text: "Think about a car. The fuel gauge is a leading indicator. Running out of gas on the highway is the result. One gives you a chance to act. The other only tells you that you didn’t.",
+      },
+      {
+        k: "p",
+        text: "On a plant floor, a result might be units shipped, scrap rate, or injuries. What comes first is different: whether the right people showed up qualified for their jobs, whether start-up checks were done, whether a small stop keeps repeating on the same machine. Each one can be seen during the shift, by the supervisor, at the workplace.",
+      },
+      {
+        k: "p",
+        text: "A useful one has three features. It’s connected to a result you care about. It can be checked often, ideally every shift. And the team can do something about it today.",
+      },
+      {
+        k: "h2",
+        text: "What’s the difference between leading and lagging indicators?",
+      },
+      {
+        k: "p",
+        text: "Lagging indicators look backward. They measure what already happened. Leading indicators look forward and measure what makes the result likely.",
+      },
+      {
+        k: "p",
+        text: "Here are a few pairs to make it concrete.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**Lagging:** on-time delivery for the week. **Leading:** jobs started on schedule each shift.",
+          "**Lagging:** scrap rate for the month. **Leading:** first-piece checks completed at every changeover.",
+          "**Lagging:** injuries recorded. **Leading:** concerns raised by the crew, and how many got an answer.",
+          "**Lagging:** overtime hours. **Leading:** positions covered by a qualified person at shift start.",
+        ],
+      },
+      {
+        k: "p",
+        text: "You need both. Lagging indicators tell you whether you’re winning. Leading indicators tell you whether you’re about to. A plant that tracks only results is driving by the rear-view mirror, and a plant that tracks only activity never learns whether the activity worked.",
+      },
+      {
+        k: "h2",
+        text: "Why do most plant boards show only lagging results?",
+      },
+      {
+        k: "p",
+        text: "Because results are easy to count. The business system already produces them. Output, scrap, and downtime come out of a report every morning, so they go on the board.",
+      },
+      {
+        k: "p",
+        text: "Forward-looking measures take more thought. Somebody has to decide what actually predicts the result in this area, and then somebody has to check it every shift. That somebody is usually the supervisor, and most supervisors were never taught how.",
+      },
+      {
+        k: "p",
+        text: "So the board fills up with history. The morning meeting turns into a review of what went wrong yesterday, and the conversation is about explaining the miss instead of preventing the next one. For more ways to tighten day-to-day operations, see [Enhancing Efficiency in Manufacturing Operations: Top Strategies](/post/enhancing-efficiency-in-manufacturing-operations-top-strategies).",
+      },
+      {
+        k: "h2",
+        text: "Which leading indicators should a supervisor watch?",
+      },
+      {
+        k: "p",
+        text: "The right list depends on your process, but a few apply in nearly every plant. Start with two or three. A board with fifteen measures gets ignored.",
+      },
+      {
+        k: "h3",
+        text: "Present and qualified at shift start",
+      },
+      {
+        k: "p",
+        text: "Is every position filled, and is each person trained for the job they’re standing at today? This one predicts more bad shifts than anything else. A line running with an unqualified fill-in will show it in quality and output a few hours later.",
+      },
+      {
+        k: "h3",
+        text: "Start-up and changeover checks completed",
+      },
+      {
+        k: "p",
+        text: "Were the first-piece checks, settings, and material verifications done before the run started? A skipped check is invisible at 7:00 and expensive at 11:00.",
+      },
+      {
+        k: "h3",
+        text: "Repeating small stops",
+      },
+      {
+        k: "p",
+        text: "A jam that clears in thirty seconds doesn’t make the downtime report. Five of them in an hour on the same station is a warning. Counting them takes a tally sheet and a pencil.",
+      },
+      {
+        k: "h3",
+        text: "Concerns raised and answered",
+      },
+      {
+        k: "p",
+        text: "How many problems or hazards did the crew bring up this week, and how many got a reply? When the number raised drops to zero, it rarely means there are no problems. It usually means people stopped believing anyone would act.",
+      },
+      {
+        k: "h3",
+        text: "Handoff quality",
+      },
+      {
+        k: "p",
+        text: "Did the last shift pass down the open issues, and did this shift confirm them? A missed handoff is one of the most reliable predictors of a rough first hour.",
+      },
+      {
+        k: "h2",
+        text: "How do you find leading indicators for your own area?",
+      },
+      {
+        k: "p",
+        text: "Ask one question, and keep asking it: what happens before?",
+      },
+      {
+        k: "p",
+        text: "Take a result you want to improve. Say it’s late orders. What happens before an order ships late? The job started late. What happens before a job starts late? Material wasn’t staged. What happens before that? The pick list was printed after the shift began.",
+      },
+      {
+        k: "p",
+        text: "Now you have something to measure. “Pick lists ready before shift start” is a measure a supervisor can check in one minute, every day, and fix on the spot.",
+      },
+      {
+        k: "p",
+        text: "This is the method we teach in [Deckplate Data](/deckplate-data), our KPI training for supervisors, leads, and managers. Teams bring their own boards, work backward from one result that matters, and track a leading indicator against that result for a week to see whether it really predicts anything. Some don’t. Finding that out is part of the work.",
+      },
+      {
+        k: "h2",
+        text: "How should you react when a leading indicator moves?",
+      },
+      {
+        k: "p",
+        text: "Carefully. Not every dip is a signal.",
+      },
+      {
+        k: "p",
+        text: "Every measure bounces around a little from shift to shift for no particular reason. A supervisor who reacts to each bad hour will wear out the crew chasing noise, and miss the trend that matters. The tool for telling the difference is a run chart: plot the measure every shift, mark its usual range, and react when a point falls outside that range or when several points drift the same way.",
+      },
+      {
+        k: "p",
+        text: "That discipline takes practice. It’s also what separates a leader who uses the board from one who’s ruled by it.",
+      },
+      {
+        k: "h2",
+        text: "What makes leading indicators fail?",
+      },
+      {
+        k: "p",
+        text: "Blame. Nothing else comes close.",
+      },
+      {
+        k: "p",
+        text: "These measures depend on honest data, and people stop being honest the moment a bad number gets them in trouble. If a supervisor reports two unqualified fill-ins and gets yelled at, next week the report will say zero. The board looks better. The plant is worse off, because now nobody can see the problem coming.",
+      },
+      {
+        k: "p",
+        text: "The fix is leadership, not measurement. A manager has to respond to a bad number with “thanks, what do you need?” before anything else. The same goes for safety concerns. In [Deckplate Safety](/deckplate-safety), every concern gets an owner, a date, and a reply, because people keep reporting only when reporting leads somewhere.",
+      },
+      {
+        k: "h2",
+        text: "The takeaway on leading indicators",
+      },
+      {
+        k: "p",
+        text: "Results tell you what happened. Leading indicators tell you what’s coming, while you can still act. Three things to remember:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Pick two or three leading indicators tied to a result you care about, and check them every shift.",
+          "Find them by asking “what happens before?” until you reach something the team can fix today.",
+          "Protect honest numbers. The first time bad news is punished is the last time you’ll hear it.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Most plants already have the data. What’s usually missing is a supervisor who knows how to stand at the board and lead from it. If you’d like to build that in your team, [request a consultation](/contact) and we’ll talk through what your boards are telling you.",
+      },
+    ],
+  },
+  {
+    slug: "tier-meetings",
+    title: "What Are Tier Meetings? How to Run One That Ends in Action",
+    metaTitle: "What Are Tier Meetings? How to Run One That Ends in Action",
+    keyword: "tier meetings",
+    date: "2026-12-23",
+    excerpt:
+      "Tier meetings move problems from the floor to plant leaders. See what each tier covers and how a daily huddle ends in action.",
+    topic: "Frontline leadership",
+    image: null,
+    imageAlt: null,
+    minutes: 6,
+    body: [
+      {
+        k: "p",
+        text: "A forklift mast has been leaking since Tuesday. The operator told his lead. The lead mentioned it to the supervisor. The supervisor meant to bring it up, but Wednesday was busy. It’s now Friday, the plant manager has never heard about it, and the operator has decided there’s no point reporting things.",
+      },
+      {
+        k: "p",
+        text: "Nobody in that story did anything wrong on purpose. The plant just has no reliable path for a problem to travel from the floor to someone who can fix it. Tier meetings are that path.",
+      },
+      {
+        k: "p",
+        text: "Done well, they take about ten minutes a level and move an issue from the line to plant leadership in a single morning. Done badly, they’re three more meetings where people read numbers off a board. This article covers what tier meetings are, what each tier is for, why so many of them stall, and how to run one that ends with something getting done.",
+      },
+      {
+        k: "h2",
+        text: "What are tier meetings?",
+      },
+      {
+        k: "p",
+        text: "Tier meetings are short, daily stand-up meetings held at each level of a plant, in sequence, so that information moves up and help moves down. You’ll also hear them called tiered meetings, daily huddles, or daily management meetings.",
+      },
+      {
+        k: "p",
+        text: "The structure is what makes them work. Each meeting feeds the next one. The crew meets first. Their supervisor carries what couldn’t be solved to the next level. That group carries what it can’t solve to plant leadership. Decisions and answers then travel back the same way.",
+      },
+      {
+        k: "p",
+        text: "Three things set tier meetings apart from a regular production meeting. They’re brief, usually ten to fifteen minutes. They happen standing, at a board, in the work area. And they follow the same agenda every day, so nobody has to prepare a presentation.",
+      },
+      {
+        k: "h2",
+        text: "What does each tier cover?",
+      },
+      {
+        k: "p",
+        text: "Most plants run three levels. Larger sites add a fourth. The names vary, but the purpose of each level is consistent.",
+      },
+      {
+        k: "h3",
+        text: "Tier 1: the crew at the start of the shift",
+      },
+      {
+        k: "p",
+        text: "This is the supervisor or team lead with the people who do the work. It covers safety, yesterday’s results, today’s plan, and anything standing in the way. Problems the crew can fix get fixed. Anything that needs outside help gets written down and carried up.",
+      },
+      {
+        k: "h3",
+        text: "Tier 2: supervisors with their manager",
+      },
+      {
+        k: "p",
+        text: "Here the supervisors and leads from an area meet with the area manager and support functions such as maintenance, quality, and scheduling. The focus is on problems that cross shift or department lines, and on getting resources to the teams that asked for them.",
+      },
+      {
+        k: "h3",
+        text: "Tier 3: plant leadership",
+      },
+      {
+        k: "p",
+        text: "The plant manager and staff look at the whole site. They deal with issues that need a decision, a budget, or a priority call, and they explain those decisions so the reasons travel back down with the answer.",
+      },
+      {
+        k: "p",
+        text: "The timing matters. If Tier 1 runs at 6:15, Tier 2 at 8:00, and Tier 3 at 9:30, a problem raised at shift start reaches the plant manager before mid-morning. Compare that with the forklift.",
+      },
+      {
+        k: "h2",
+        text: "Why do tier meetings turn into status reports?",
+      },
+      {
+        k: "p",
+        text: "It’s the most common failure, and you can spot it in a minute. Somebody reads the numbers. Heads nod. Everyone leaves. Nothing was decided, and tomorrow the same numbers get read again.",
+      },
+      {
+        k: "p",
+        text: "There are four usual reasons.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**The board shows results only.** If every measure is yesterday’s output, there’s nothing to act on today. A board needs at least one leading indicator the team can influence this shift.",
+          "**Problems are named but not owned.** “Line two is short on totes again” is an observation. Without a name and a date next to it, it’s also tomorrow’s observation.",
+          "**Bad news gets punished.** When a red number earns a lecture, people learn to explain it away or stop reporting it.",
+          "**Nothing comes back down.** A crew that escalates three issues and never hears an answer won’t escalate a fourth.",
+        ],
+      },
+      {
+        k: "p",
+        text: "The underlying cause is nearly always the same. The plant built the meeting structure and skipped the leadership skill. We described that gap in [The Leadership Gap Starts at the Point of Execution](/post/the-leadership-gap-starts-at-the-point-of-execution): the point of execution is where a team decides whether a problem gets raised, and it deserves more attention than it usually gets.",
+      },
+      {
+        k: "h2",
+        text: "What should a Tier 1 meeting agenda look like?",
+      },
+      {
+        k: "p",
+        text: "Five steps, in the same order, every shift. Ten minutes total.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**Safety.** Any incident, near miss, or new hazard since the last shift. One concern from the crew.",
+          "**Results.** How did the last shift do against its three priorities? Numbers only, no stories.",
+          "**Plan.** What’s running today, who’s where, and what changed.",
+          "**Problems.** What’s in the way? What can we fix ourselves, and what needs to go up?",
+          "**Recognition.** One specific thing someone did well, by name.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Recognition isn’t a nice extra. It’s how a crew learns which behaviors the supervisor wants more of, and it takes thirty seconds.",
+      },
+      {
+        k: "p",
+        text: "Keep the meeting at the board, on your feet, and on the clock. A Tier 1 that drifts to twenty-five minutes will be cancelled the first time the schedule gets tight. Supervisors learn this five-step huddle, and practice running it with their own crew, in our [Deckplate Leader](/deckplate-leader) program.",
+      },
+      {
+        k: "h2",
+        text: "How do you make tier meetings end in action?",
+      },
+      {
+        k: "p",
+        text: "This is where tier meetings either earn their time or waste it. Four habits make the difference.",
+      },
+      {
+        k: "h3",
+        text: "End every problem with an owner and a date",
+      },
+      {
+        k: "p",
+        text: "No exceptions. If a problem is worth saying out loud, it’s worth writing down with one person’s name and a day next to it. “Maintenance” is not a name. “Dave, by Thursday” is.",
+      },
+      {
+        k: "h3",
+        text: "Agree on what gets escalated",
+      },
+      {
+        k: "p",
+        text: "Supervisors shouldn’t have to guess. Set clear triggers: a safety concern the crew can’t resolve, a problem open more than two days, anything that will miss a customer date. When a trigger is met, it goes to the next tier that morning.",
+      },
+      {
+        k: "h3",
+        text: "Close the loop",
+      },
+      {
+        k: "p",
+        text: "Every escalated item gets an answer, even if the answer is “not this month, and here’s why.” Start each tier meeting by reporting back on what went up yesterday. This one habit does more for trust than any poster on the wall.",
+      },
+      {
+        k: "h3",
+        text: "Put managers in the Tier 1 meeting",
+      },
+      {
+        k: "p",
+        text: "Not to run it. To listen. A manager who stands at the back of two Tier 1 huddles a week learns what the board isn’t showing, and the crew sees that the meeting matters to the people upstairs.",
+      },
+      {
+        k: "p",
+        text: "All four are leadership behaviors, not meeting mechanics. That’s why [Deckplate Data](/deckplate-data) teaches tiered meetings alongside reading the numbers, solving problems at the board, and talking about results without blame. Teams run their own tier meeting for a week between sessions and end each one with owners and dates.",
+      },
+      {
+        k: "h2",
+        text: "Do small plants need tier meetings?",
+      },
+      {
+        k: "p",
+        text: "Yes, though they may only need two tiers.",
+      },
+      {
+        k: "p",
+        text: "A shop with thirty people doesn’t need a four-level structure. It does need a crew huddle at the start of the shift and a short daily meeting where the owner or plant manager hears what the floor couldn’t solve. That’s a tier system. It’s just a compact one.",
+      },
+      {
+        k: "p",
+        text: "Small plants often get more out of it, too. With fewer layers, an issue raised at 6:15 can have a decision by 7:00.",
+      },
+      {
+        k: "h2",
+        text: "The takeaway on tier meetings",
+      },
+      {
+        k: "p",
+        text: "Tier meetings are a daily routine for moving problems up and answers down. They work when the leaders running them know what to do at the board. Three things to carry with you:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Hold them in sequence, at the same time each day, so one level feeds the next.",
+          "Use a fixed agenda: safety, results, plan, problems, recognition.",
+          "End every problem with an owner and a date, and report back on what was escalated.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Pick one area and run a Tier 1 meeting this way for two weeks. Count the actions closed, not the meetings held. If you’d like your supervisors and managers trained to lead tier meetings on your own boards, [request a consultation](/contact) and tell us how your mornings run today.",
+      },
+    ],
+  },
   {
     slug: "the-leadership-gap-starts-at-the-point-of-execution",
     title: "The Leadership Gap Starts at the Point of Execution",

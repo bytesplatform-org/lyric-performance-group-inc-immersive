@@ -136,6 +136,31 @@ function Header({ post, lede }: { post: Post; lede: string }) {
   );
 }
 
+/** Text with its **bold** and [link](/path) marks turned into elements. */
+function Rich({ text }: { text: string }) {
+  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/).map((part, i) => {
+    const bold = part.match(/^\*\*([^*]+)\*\*$/);
+    if (bold)
+      return (
+        <strong key={i} className="font-semibold text-ink">
+          {bold[1]}
+        </strong>
+      );
+    const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (link)
+      return (
+        <Link
+          key={i}
+          href={link[2]}
+          className="font-semibold text-ink underline decoration-gold decoration-2 underline-offset-4 transition-colors hover:text-gold-2"
+        >
+          {link[1]}
+        </Link>
+      );
+    return part;
+  });
+}
+
 /** "Label: the rest" list items get their label set in bold. */
 function Item({ text }: { text: string }) {
   const m = text.match(/^([^:]{2,60}):\s+([\s\S]*)$/);
@@ -167,18 +192,32 @@ function Body({ post, body, headings }: { post: Post; body: PostBlock[]; heading
                 </h2>
               )}
               {b.k === "h3" && <h3 className="mt-10 text-xl font-bold tracking-tight">{b.text}</h3>}
-              {b.k === "p" && <p className="mt-5 text-lg leading-[1.75] text-navy-2">{b.text}</p>}
+              {b.k === "p" && <p className="mt-5 text-lg leading-[1.75] text-navy-2"><Rich text={b.text} /></p>}
               {b.k === "ul" && (
                 <ul className="mt-5 grid gap-3">
                   {b.items.map((it) => (
                     <li key={it} className="flex gap-3 text-lg leading-[1.7] text-navy-2">
                       <Spark className="mt-2.5 size-3 shrink-0 text-gold" />
                       <span>
-                        <Item text={it} />
+                        {b.marked ? <Rich text={it} /> : <Item text={it} />}
                       </span>
                     </li>
                   ))}
                 </ul>
+              )}
+              {b.k === "ol" && (
+                <ol className="mt-5 grid gap-3">
+                  {b.items.map((it, n) => (
+                    <li key={it} className="flex gap-3 text-lg leading-[1.7] text-navy-2">
+                      <span aria-hidden className="w-6 shrink-0 font-bold text-ink tabular-nums">
+                        {n + 1}.
+                      </span>
+                      <span>
+                        <Rich text={it} />
+                      </span>
+                    </li>
+                  ))}
+                </ol>
               )}
             </Fragment>
           ))}

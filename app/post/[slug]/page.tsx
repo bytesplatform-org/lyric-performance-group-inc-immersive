@@ -14,8 +14,10 @@ export async function generateMetadata({ params }: PageProps<"/post/[slug]">): P
   if (!post) return {};
   const excerpt = post.excerpt;
   return {
-    title: post.title,
+    // A post's own search title is used in full, without the "| Lyric Performance Group" suffix.
+    title: post.metaTitle ? { absolute: post.metaTitle } : post.title,
     description: excerpt,
+    keywords: post.keyword ? [post.keyword] : undefined,
     alternates: { canonical: postHref(post.slug) },
     openGraph: { type: "article", title: post.title, description: excerpt, images: post.image ? [post.image] : undefined },
   };
