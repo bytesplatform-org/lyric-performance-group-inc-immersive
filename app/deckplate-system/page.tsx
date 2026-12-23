@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DeckplatePage } from "../_components/deckplate-page";
 import { InnerShell } from "../_components/inner/shell";
+import { JsonLd, breadcrumb } from "../structured-data";
 
 export const metadata: Metadata = {
   // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <InnerShell>
+      <JsonLd data={breadcrumb(["The Deckplate System", "/deckplate-system"])} />
       <DeckplatePage />
     </InnerShell>
   );

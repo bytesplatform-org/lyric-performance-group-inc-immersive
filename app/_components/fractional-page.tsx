@@ -25,9 +25,10 @@ export function FractionalPage() {
         crumb="Fractional Executive Services"
         title={
           <>
-            Strategic capacity without the full-time <Mark>overhead</Mark>
+            Fractional Operations Executive for <Mark>Wisconsin</Mark> Manufacturers
           </>
         }
+        tagline="Strategic capacity without the full-time overhead"
         intro={fractional.summary}
         actions={
           <>
@@ -88,7 +89,7 @@ function Roster() {
         <span aria-hidden className="fold bg-gold" />
         <div className="flex items-center gap-4 pr-10">
           <span className="relative size-14 shrink-0 overflow-hidden rounded-full bg-coal">
-            <Image src="/images/portrait.jpg" alt="" fill sizes="56px" className="object-cover object-top" />
+            <Image src="/images/portrait.jpg" alt="Steven Wieske" fill sizes="56px" className="object-cover object-top" />
           </span>
           <span className="leading-tight">
             <span className="block font-semibold tracking-tight">Steven Wieske</span>

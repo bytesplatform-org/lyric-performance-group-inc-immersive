@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { InnerShell } from "../../_components/inner/shell";
 import { PostPage } from "../../_components/post-page";
 import { postBodies, postHref } from "../../post-content";
+import { JsonLd, postGraph } from "../../structured-data";
 
 export function generateStaticParams() {
   return postBodies.map((p) => ({ slug: p.slug }));
@@ -12,14 +13,23 @@ export async function generateMetadata({ params }: PageProps<"/post/[slug]">): P
   const { slug } = await params;
   const post = postBodies.find((p) => p.slug === slug);
   if (!post) return {};
-  const excerpt = post.excerpt;
+  const description = post.metaDescription ?? post.excerpt;
   return {
     // A post's own search title is used in full, without the "| Lyric Performance Group" suffix.
     title: post.metaTitle ? { absolute: post.metaTitle } : post.title,
-    description: excerpt,
+    description,
     keywords: post.keyword ? [post.keyword] : undefined,
     alternates: { canonical: postHref(post.slug) },
-    openGraph: { type: "article", title: post.title, description: excerpt, images: post.image ? [post.image] : undefined },
+    // Replaces the layout's openGraph as a whole, so the site name is repeated here.
+    openGraph: {
+      type: "article",
+      siteName: "Lyric Performance Group",
+      locale: "en_US",
+      title: post.title,
+      description,
+      publishedTime: post.date,
+      images: [post.image ?? "/images/hero.jpg"],
+    },
   };
 }
 
@@ -31,6 +41,7 @@ export default async function Page({ params }: PageProps<"/post/[slug]">) {
   const next = [1, 2].map((k) => postBodies[(i + k) % postBodies.length]);
   return (
     <InnerShell>
+      <JsonLd data={postGraph(postBodies[i])} />
       <PostPage post={postBodies[i]} next={next} />
     </InnerShell>
   );

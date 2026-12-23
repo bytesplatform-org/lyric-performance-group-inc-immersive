@@ -55,7 +55,7 @@ function Direct() {
         <div data-direct-line className="flex items-center gap-4">
           <Image
             src="/images/portrait.jpg"
-            alt=""
+            alt="Steven Wieske"
             width={402}
             height={540}
             sizes="64px"

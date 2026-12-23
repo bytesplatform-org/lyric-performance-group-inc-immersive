@@ -4,6 +4,7 @@ import { ProgramPage } from "../_components/program-page";
 import { SafetyCadence } from "../_components/program-signatures";
 import { Mark } from "../_components/ui";
 import { safetyDetail } from "../program-content";
+import { JsonLd, programGraph } from "../structured-data";
 
 export const metadata: Metadata = {
   // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <InnerShell>
+      <JsonLd data={programGraph(safetyDetail)} />
       <ProgramPage
         d={safetyDetail}
         title={

@@ -4,6 +4,9 @@ import { siteUrl } from "./site";
 
 type Entry = MetadataRoute.Sitemap[number];
 
+// The day the main pages were last rewritten; update it when their copy changes.
+const pagesUpdated = "2026-12-23";
+
 const pages: { path: string; changeFrequency: Entry["changeFrequency"]; priority: number }[] = [
   { path: "/", changeFrequency: "monthly", priority: 1 },
   { path: "/deckplate-system", changeFrequency: "monthly", priority: 0.9 },
@@ -25,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...pages.map((p) => ({
       url: `${siteUrl}${p.path === "/" ? "" : p.path}`,
-      ...(p.path === "/" || p.path === "/blog" ? { lastModified: latest } : {}),
+      ...(p.path === "/" || p.path === "/blog" ? { lastModified: latest } : p.priority > 0.2 ? { lastModified: pagesUpdated } : {}),
       changeFrequency: p.changeFrequency,
       priority: p.priority,
     })),

@@ -16,6 +16,16 @@ const nextConfig: NextConfig = {
       ["/frontline-performance", "/deckplate-data"],
     ].map(([source, destination]) => ({ source, destination, permanent: true }));
   },
+  /* Demo and preview copies on vercel.app stay out of search results; only the real domain is indexed. */
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
+    ];
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {

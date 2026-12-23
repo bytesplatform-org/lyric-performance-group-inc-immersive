@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { FractionalPage } from "../_components/fractional-page";
 import { InnerShell } from "../_components/inner/shell";
+import { JsonLd, fractionalGraph } from "../structured-data";
 
 export const metadata: Metadata = {
   // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <InnerShell>
+      <JsonLd data={fractionalGraph} />
       <FractionalPage />
     </InnerShell>
   );

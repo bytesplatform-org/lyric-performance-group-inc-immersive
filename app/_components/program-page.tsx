@@ -432,7 +432,7 @@ function Takeaway({ d }: { d: ProgramDetail }) {
                     <span className="relative block aspect-[16/10] overflow-hidden rounded-[20px] bg-coal">
                       <Image
                         src={o.image}
-                        alt=""
+                        alt={o.imageAlt}
                         fill
                         sizes="(min-width: 768px) 30vw, 100vw"
                         className="object-cover transition-transform duration-[1.2s] ease-(--ease-out) group-hover:scale-110"

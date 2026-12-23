@@ -15,6 +15,8 @@ export type Post = {
   title: string;
   /** the full search-result title, where it differs from the headline */
   metaTitle?: string;
+  /** the search-result description, where the excerpt is too long or too general for one */
+  metaDescription?: string;
   /** the main search keyword */
   keyword?: string;
   /** publish date as YYYY-MM-DD */
@@ -832,6 +834,10 @@ const allPostBodies: Post[] = [
   {
     slug: "the-leadership-gap-starts-at-the-point-of-execution",
     title: "The Leadership Gap Starts at the Point of Execution",
+    metaTitle: "Frontline Leadership: The Gap at the Point of Execution",
+    metaDescription:
+      "Frontline leadership is where strategy becomes daily behavior. See why the gap opens with supervisors and how to close it.",
+    keyword: "frontline leadership",
     date: "2026-11-17",
     excerpt:
       "The point of execution is where strategy becomes daily behavior. It is where a team decides whether a standard will be followed, whether a problem will be raised, and whether a customer commitment will be met.",
@@ -872,11 +878,19 @@ const allPostBodies: Post[] = [
         k: "p",
         text: "When frontline leaders are developed at the point of execution, organizations strengthen the link between strategy and results.",
       },
+      {
+        k: "p",
+        text: "See how [The Deckplate System](/deckplate-system) develops leaders at every level of a plant, or start with [the supervisory skills every new supervisor needs](/post/supervisory-skills).",
+      },
     ],
   },
   {
     slug: "who-is-training-the-frontline-leader",
     title: "Who Is Training the Frontline Leader?",
+    metaTitle: "Frontline Leader Training: Who Trains Your Supervisors?",
+    metaDescription:
+      "Frontline leader training is often left to trial and error. See why new supervisors struggle and what practical training does.",
+    keyword: "frontline leader training",
     date: "2026-11-17",
     excerpt:
       "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error.",
@@ -917,12 +931,20 @@ const allPostBodies: Post[] = [
         k: "p",
         text: "The question is not whether frontline leaders matter. It is whether organizations are giving them the support they need to lead well.",
       },
+      {
+        k: "p",
+        text: "[The Deckplate Leader](/deckplate-leader) is our on-site supervisor training for manufacturers. For the skills it builds, read [What Are Supervisory Skills?](/post/supervisory-skills)",
+      },
     ],
   },
   {
     slug: "executive-coaching-for-the-fewpractical-leadership-support-for-the-many",
     title:
       "Executive Coaching for the Few—Practical Leadership Support for the Many",
+    metaTitle: "Leadership Support for Supervisors, Not Only Executives",
+    metaDescription:
+      "Leadership support for supervisors is rare, while executive coaching goes to a few. See what practical support looks like.",
+    keyword: "leadership support for supervisors",
     date: "2026-11-17",
     excerpt:
       "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of frontline leaders make decisions every day without comparable support.",
@@ -963,11 +985,19 @@ const allPostBodies: Post[] = [
         k: "p",
         text: "If executive coaching develops a few leaders at the top, practical frontline leadership development helps strengthen the organization from the point of execution upward.",
       },
+      {
+        k: "p",
+        text: "[The Deckplate Manager](/deckplate-manager) and [The Deckplate Leader](/deckplate-leader) bring that support on site, to the people running each shift.",
+      },
     ],
   },
   {
     slug: "investing-in-employee-development-for-manufacturing-success",
     title: "Investing in Employee Development for Manufacturing Success",
+    metaTitle: "Employee Development in Manufacturing: A Practical Guide",
+    metaDescription:
+      "Employee development in manufacturing: why it matters, how to assess training needs, and ways to build skills on the floor.",
+    keyword: "employee development in manufacturing",
     date: "2026-10-27",
     excerpt:
       "The key to sustained success in manufacturing lies not just in advanced machinery or innovative products, but in the people behind them.",
@@ -1166,11 +1196,19 @@ const allPostBodies: Post[] = [
         k: "p",
         text: "Now is the time to take action. Evaluate your current employee development strategies and consider how you can enhance them to foster a more skilled and engaged workforce. The future of your manufacturing success depends on it.",
       },
+      {
+        k: "p",
+        text: "Developing the people who lead each shift is a good place to start. See [The Deckplate System](/deckplate-system), our leadership development program for manufacturers, and [What Are Supervisory Skills?](/post/supervisory-skills)",
+      },
     ],
   },
   {
     slug: "boost-safety-standards-in-industrial-manufacturing-today",
     title: "Boost Safety Standards in Industrial Manufacturing Today",
+    metaTitle: "How to Improve Manufacturing Safety Standards on the Floor",
+    metaDescription:
+      "Manufacturing safety depends on daily habits. See practical ways to raise standards, from training to safety communication.",
+    keyword: "manufacturing safety",
     date: "2026-10-27",
     excerpt:
       "With more complex operations and new technology on the floor, the need for robust safety standards has never been more critical.",
@@ -1399,11 +1437,19 @@ const allPostBodies: Post[] = [
         k: "p",
         text: "Now is the time to assess your current safety standards and make the necessary changes to protect your workforce. What steps will you take today to enhance safety in your organization?",
       },
+      {
+        k: "p",
+        text: "Safety holds when leaders talk about it every shift. See [Deckplate Safety](/deckplate-safety), our safety leadership training, and read about [leading indicators](/post/leading-indicators) and [shift handover](/post/shift-handover).",
+      },
     ],
   },
   {
     slug: "enhancing-efficiency-in-manufacturing-operations-top-strategies",
     title: "Enhancing Efficiency in Manufacturing Operations: Top Strategies",
+    metaTitle: "Manufacturing Efficiency: Practical Strategies for Plants",
+    metaDescription:
+      "Manufacturing efficiency improves when problems surface early. See practical strategies to cut waste and run a better plant.",
+    keyword: "manufacturing efficiency",
     date: "2026-10-27",
     excerpt:
       "Manufacturing operations often face challenges that hold back productivity. Practical strategies, with examples, to help a plant run better.",
@@ -1677,6 +1723,10 @@ const allPostBodies: Post[] = [
       {
         k: "p",
         text: "As you consider these strategies, think about how you can apply them in your own operations. Start small, measure your progress, and continuously seek ways to improve. The path to enhanced efficiency is a journey worth taking.",
+      },
+      {
+        k: "p",
+        text: "Efficiency gains last when leads and managers can act on the numbers. See [Deckplate Data](/deckplate-data), our KPI training for supervisors, and read about [tier meetings](/post/tier-meetings) and [leading indicators](/post/leading-indicators).",
       },
     ],
   },
