@@ -61,7 +61,7 @@ export default function Home() {
         <Cta
           title={
             <>
-              Bring frontline leadership training to <Mark>your plant</Mark>
+              Bring deckplate leadership training to <Mark>your plant</Mark>
             </>
           }
           text={`Serving manufacturers across ${serviceArea}.`}

@@ -40,7 +40,7 @@ const allPostBodies: Post[] = [
     date: "2026-12-23",
     excerpt:
       "Supervisory skills explained: the seven skills new supervisors need on the plant floor, and how supervisor training builds them.",
-    topic: "Frontline leadership",
+    topic: "Deckplate leadership",
     image: null,
     imageAlt: null,
     minutes: 6,
@@ -92,7 +92,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "None of this is a character flaw. It’s missing training. We covered the wider problem in [Who Is Training the Frontline Leader?](/post/who-is-training-the-frontline-leader), and the short version is that most companies invest in executives and leave supervisors to learn by trial and error.",
+        text: "None of this is a character flaw. It’s missing training. We covered the wider problem in [Who Is Training the Deckplate Leader?](/post/who-is-training-the-deckplate-leader), and the short version is that most companies invest in executives and leave supervisors to learn by trial and error.",
       },
       {
         k: "h2",
@@ -227,7 +227,7 @@ const allPostBodies: Post[] = [
     date: "2026-12-23",
     excerpt:
       "What a shift handover is, why it breaks down, and the six items a good shift handoff covers before the next crew takes over.",
-    topic: "Frontline leadership",
+    topic: "Deckplate leadership",
     image: null,
     imageAlt: null,
     minutes: 5,
@@ -627,7 +627,7 @@ const allPostBodies: Post[] = [
     date: "2026-12-23",
     excerpt:
       "Tier meetings move problems from the floor to plant leaders. See what each tier covers and how a daily huddle ends in action.",
-    topic: "Frontline leadership",
+    topic: "Deckplate leadership",
     image: null,
     imageAlt: null,
     minutes: 6,
@@ -834,14 +834,14 @@ const allPostBodies: Post[] = [
   {
     slug: "the-leadership-gap-starts-at-the-point-of-execution",
     title: "The Leadership Gap Starts at the Point of Execution",
-    metaTitle: "Frontline Leadership: The Gap at the Point of Execution",
+    metaTitle: "Deckplate Leadership: The Gap at the Point of Execution",
     metaDescription:
-      "Frontline leadership is where strategy becomes daily behavior. See why the gap opens with supervisors and how to close it.",
-    keyword: "frontline leadership",
+      "Deckplate leadership is where strategy becomes daily behavior. See why the gap opens with supervisors and how to close it.",
+    keyword: "deckplate leadership",
     date: "2026-11-17",
     excerpt:
       "The point of execution is where strategy becomes daily behavior. It is where a team decides whether a standard will be followed, whether a problem will be raised, and whether a customer commitment will be met.",
-    topic: "Frontline leadership",
+    topic: "Deckplate leadership",
     image: null,
     imageAlt: null,
     minutes: 1,
@@ -852,7 +852,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "h2",
-        text: "Frontline leaders carry the daily mission",
+        text: "Deckplate leaders carry the daily mission",
       },
       {
         k: "p",
@@ -860,7 +860,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "This creates a leadership gap. Organizations may have a clear strategy, but the message can weaken as it moves toward the floor. A frontline leader must translate priorities into clear expectations, listen to concerns, and help the team act with purpose.",
+        text: "This creates a leadership gap. Organizations may have a clear strategy, but the message can weaken as it moves toward the floor. A deckplate leader must translate priorities into clear expectations, listen to concerns, and help the team act with purpose.",
       },
       {
         k: "h2",
@@ -876,7 +876,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "When frontline leaders are developed at the point of execution, organizations strengthen the link between strategy and results.",
+        text: "When deckplate leaders are developed at the point of execution, organizations strengthen the link between strategy and results.",
       },
       {
         k: "p",
@@ -885,23 +885,23 @@ const allPostBodies: Post[] = [
     ],
   },
   {
-    slug: "who-is-training-the-frontline-leader",
-    title: "Who Is Training the Frontline Leader?",
-    metaTitle: "Frontline Leader Training: Who Trains Your Supervisors?",
+    slug: "who-is-training-the-deckplate-leader",
+    title: "Who Is Training the Deckplate Leader?",
+    metaTitle: "Deckplate Leader Training: Who Trains Your Supervisors?",
     metaDescription:
-      "Frontline leader training is often left to trial and error. See why new supervisors struggle and what practical training does.",
-    keyword: "frontline leader training",
+      "Deckplate leader training is often left to trial and error. See why new supervisors struggle and what practical training does.",
+    keyword: "deckplate leader training",
     date: "2026-11-17",
     excerpt:
       "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error.",
-    topic: "Frontline leadership",
+    topic: "Deckplate leadership",
     image: null,
     imageAlt: null,
     minutes: 1,
     body: [
       {
         k: "p",
-        text: "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error. The frontline leader—the lead, supervisor, or first-line team leader—translates plans into action where performance, safety, and culture are shaped.",
+        text: "Organizations invest heavily in executive development, but the people leading work every day are often left to learn by trial and error. The deckplate leader—the lead, supervisor, or first-line team leader—translates plans into action where performance, safety, and culture are shaped.",
       },
       {
         k: "h2",
@@ -909,7 +909,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "Many new frontline leaders are promoted because they were strong individual contributors. Technical skill may earn the promotion, but it does not automatically prepare someone to set expectations, give feedback, handle conflict, or build trust.",
+        text: "Many new deckplate leaders are promoted because they were strong individual contributors. Technical skill may earn the promotion, but it does not automatically prepare someone to set expectations, give feedback, handle conflict, or build trust.",
       },
       {
         k: "p",
@@ -921,7 +921,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "Frontline leadership development works best when it is practical, connected to real work, and reinforced after the training ends. Leaders need opportunities to practice communication, accountability, coaching, safety leadership, and decision-making with the people they actually lead.",
+        text: "Deckplate leadership development works best when it is practical, connected to real work, and reinforced after the training ends. Leaders need opportunities to practice communication, accountability, coaching, safety leadership, and decision-making with the people they actually lead.",
       },
       {
         k: "p",
@@ -929,7 +929,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "The question is not whether frontline leaders matter. It is whether organizations are giving them the support they need to lead well.",
+        text: "The question is not whether deckplate leaders matter. It is whether organizations are giving them the support they need to lead well.",
       },
       {
         k: "p",
@@ -947,7 +947,7 @@ const allPostBodies: Post[] = [
     keyword: "leadership support for supervisors",
     date: "2026-11-17",
     excerpt:
-      "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of frontline leaders make decisions every day without comparable support.",
+      "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders. Meanwhile, thousands of deckplate leaders make decisions every day without comparable support.",
     topic: "Coaching",
     image: null,
     imageAlt: null,
@@ -955,7 +955,7 @@ const allPostBodies: Post[] = [
     body: [
       {
         k: "p",
-        text: "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders and selected high-potential employees. Meanwhile, thousands of frontline leaders are making decisions every day without comparable support.",
+        text: "Executive coaching can be valuable, but access to high-touch leadership support is often concentrated among senior leaders and selected high-potential employees. Meanwhile, thousands of deckplate leaders are making decisions every day without comparable support.",
       },
       {
         k: "h2",
@@ -963,7 +963,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "A frontline supervisor may be responsible for staffing, safety, quality, output, customer commitments, and team morale—often while learning a new leadership role for the first time. The conversations they have on a shift can shape retention, engagement, and performance.",
+        text: "A deckplate supervisor may be responsible for staffing, safety, quality, output, customer commitments, and team morale—often while learning a new leadership role for the first time. The conversations they have on a shift can shape retention, engagement, and performance.",
       },
       {
         k: "p",
@@ -983,7 +983,7 @@ const allPostBodies: Post[] = [
       },
       {
         k: "p",
-        text: "If executive coaching develops a few leaders at the top, practical frontline leadership development helps strengthen the organization from the point of execution upward.",
+        text: "If executive coaching develops a few leaders at the top, practical deckplate leadership development helps strengthen the organization from the point of execution upward.",
       },
       {
         k: "p",

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   // Full title: skips the "| Lyric Performance Group" suffix to stay under 60 characters.
   title: { absolute: "Manufacturing Leadership Blog | Notes from the Deckplate" },
   description:
-    "Practical articles on frontline leadership, plant safety and production performance for supervisors and managers at manufacturers. Read the latest posts.",
+    "Practical articles on deckplate leadership, plant safety and production performance for supervisors and managers at manufacturers. Read the latest posts.",
   keywords: ["manufacturing leadership blog"],
   alternates: { canonical: "/blog" },
 };

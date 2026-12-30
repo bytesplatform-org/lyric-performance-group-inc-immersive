@@ -56,7 +56,7 @@ export function FractionalPage() {
             Discuss your <Mark>executive needs</Mark>
           </>
         }
-        text="From frontline leadership development to fractional executive support."
+        text="From deckplate leadership development to fractional executive support."
         action="Talk to Steven"
       />
     </>
@@ -138,7 +138,7 @@ function Does() {
             Senior leadership, <Mark>part time</Mark>
           </h2>
           <p data-fade className="max-w-md text-lg leading-relaxed text-white/70 lg:justify-self-end">
-            Specific executive roles and frontline support built on Navy NCO principles of discipline, accountability,
+            Specific executive roles and deckplate support built on Navy NCO principles of discipline, accountability,
             and execution.
           </p>
         </div>

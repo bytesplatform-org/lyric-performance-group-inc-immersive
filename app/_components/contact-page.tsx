@@ -20,7 +20,7 @@ export function ContactPage() {
             Talk to a Manufacturing Training Consultant in the <Mark>Milwaukee</Mark> Area
           </>
         }
-        tagline="Bring frontline leadership to your team"
+        tagline="Bring deckplate leadership to your team"
         intro="Tell us about your plant, your leaders and what you want to change. Steven will get back to you by email or phone."
         aside={<Direct />}
       />

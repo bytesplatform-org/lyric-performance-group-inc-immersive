@@ -51,18 +51,18 @@ const byHref = (href: string) => programs.find((p) => p.href === href)!;
 export const leaderDetail: ProgramDetail = {
   program: leader,
   image: "/images/programs/leader-coach.jpg",
-  imageAlt: "A frontline supervisor coaching a team member on the plant floor",
+  imageAlt: "A deckplate supervisor coaching a team member on the plant floor",
   intro:
     "On-site supervisor training for new and developing supervisors and team leads, including people just promoted from the floor. They learn to lead themselves first, then their people, then the mission, where the work gets done.",
   audienceLabel: "Who this new supervisor training is for",
   audience:
-    "New and developing frontline supervisors and team leads at manufacturers, machine shops and distributors, including people recently promoted from the floor.",
+    "New and developing deckplate supervisors and team leads at manufacturers, machine shops and distributors, including people recently promoted from the floor.",
   topic: "Supervisor training",
   sessionsIntro:
     "Three sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",
   area: {
-    title: "Frontline supervisor training near Milwaukee and Waukesha",
-    text: `Lyric Performance Group delivers frontline supervisor training on site for manufacturers in ${serviceArea}. Training runs at your plant, around your shifts.`,
+    title: "Deckplate supervisor training near Milwaukee and Waukesha",
+    text: `Lyric Performance Group delivers deckplate supervisor training on site for manufacturers in ${serviceArea}. Training runs at your plant, around your shifts.`,
   },
   ctaKicker: "Bring supervisor training to your plant in Waukesha County",
   stats: [
@@ -137,12 +137,12 @@ export const leaderDetail: ProgramDetail = {
 export const managerDetail: ProgramDetail = {
   program: byHref("/deckplate-manager"),
   image: "/images/programs/manager-walk.jpg",
-  imageAlt: "A frontline manager walking the floor with the leads who report to her",
+  imageAlt: "A deckplate manager walking the floor with the leads who report to her",
   intro:
     "On-site new manager training for leads and supervisors promoted into a manager’s role. They learn to own the area’s results, lead through other leaders, make sound trade-offs and build the people who will replace them.",
   audienceLabel: "Who this production manager development is for",
   audience:
-    "Leads and supervisors newly promoted into frontline or production management at a manufacturer, leading supervisors, leads or several shifts.",
+    "Leads and supervisors newly promoted into deckplate or production management at a manufacturer, leading supervisors, leads or several shifts.",
   topic: "Manager training",
   sessionsIntro:
     "Six sessions of three hours each, mostly practice. Between sessions, everyone takes the work back to the floor and tries it.",

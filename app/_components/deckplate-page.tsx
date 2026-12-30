@@ -39,7 +39,7 @@ export function DeckplatePage() {
           <div className="relative mx-auto max-w-[480px] lg:mr-0">
             <Photo
               onLoad
-              src="/images/frontline-360/board.jpg"
+              src="/images/deckplate-system/board.jpg"
               alt="A Lyric Performance Group leader walking a crew through the safety, quality, delivery and cost board"
               sizes="(min-width: 1024px) 480px, 90vw"
               className="aspect-square rounded-[32px]"
@@ -323,8 +323,8 @@ function Why() {
             </div>
             <figure className="relative">
               <Photo
-                src="/images/frontline-360/safety-lead.jpg"
-                alt="A frontline safety lead in a hard hat and high-visibility vest on the plant floor"
+                src="/images/deckplate-system/safety-lead.jpg"
+                alt="A deckplate safety lead in a hard hat and high-visibility vest on the plant floor"
                 sizes="(min-width: 1024px) 40vw, 100vw"
                 className="aspect-[4/5] rounded-[28px] sm:aspect-[4/3] lg:aspect-[4/5]"
               />

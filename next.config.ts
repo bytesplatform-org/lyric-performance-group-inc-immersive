@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
       ["/frontline-manager", "/deckplate-manager"],
       ["/frontline-safety", "/deckplate-safety"],
       ["/frontline-performance", "/deckplate-data"],
+      ["/post/who-is-training-the-frontline-leader", "/post/who-is-training-the-deckplate-leader"],
     ].map(([source, destination]) => ({ source, destination, permanent: true }));
   },
   /* Demo and preview copies on vercel.app stay out of search results; only the real domain is indexed. */

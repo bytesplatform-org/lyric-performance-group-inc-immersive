@@ -22,7 +22,7 @@ export function BlogPage() {
             Notes from the <Mark>Deckplate</Mark>
           </>
         }
-        intro="Short reads on leading at the point of execution: who trains the frontline leader, what good support looks like, and how plants raise their standards on safety and efficiency."
+        intro="Short reads on leading at the point of execution: who trains the deckplate leader, what good support looks like, and how plants raise their standards on safety and efficiency."
         aside={<Stack />}
       />
       <CrossRibbons
@@ -36,7 +36,7 @@ export function BlogPage() {
   );
 }
 
-const topics = ["Frontline leadership", "Safety", "Efficiency", "Employee development", "Coaching"];
+const topics = ["Deckplate leadership", "Safety", "Efficiency", "Employee development", "Coaching"];
 
 /** The three newest articles as cards dealt one under another as the page arrives. */
 function Stack() {

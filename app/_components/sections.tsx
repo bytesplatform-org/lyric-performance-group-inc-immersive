@@ -118,7 +118,7 @@ export function About() {
               <Spark className="size-3 text-gold" /> Who we are
             </p>
             <h2 id="about-title" data-split className="text-[clamp(2rem,4.3vw,3.9rem)] leading-[1.04] font-semibold tracking-[-0.035em]">
-              Lyric Performance Group delivers frontline leadership training for manufacturers,{" "}
+              Lyric Performance Group delivers deckplate leadership training for manufacturers,{" "}
               where the <Mark>work gets done.</Mark>
             </h2>
           </div>
@@ -584,7 +584,7 @@ export function Cta({
   kicker = "Ready when your team is",
   title = (
     <>
-      Bring frontline leadership to <Mark>your plant</Mark>
+      Bring deckplate leadership to <Mark>your plant</Mark>
     </>
   ),
   text,

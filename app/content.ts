@@ -142,7 +142,7 @@ export const legalLinks = [
 
 // About page: Steven's full bio.
 export const bio = [
-  "Steven Wieske is the Managing Principal of Lyric Performance Group, a veteran-owned firm in Pewaukee, Wisconsin, serving industrial and manufacturing organizations. A former Plant Manager and Director of Operations with more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through frontline leadership training, fractional executive leadership and practical operational guidance.",
+  "Steven Wieske is the Managing Principal of Lyric Performance Group, a veteran-owned firm in Pewaukee, Wisconsin, serving industrial and manufacturing organizations. A former Plant Manager and Director of Operations with more than 20 years of executive and operations leadership experience, Steven helps companies improve safety, productivity, profitability, and sustainable growth through deckplate leadership training, fractional executive leadership and practical operational guidance.",
   "His experience spans continuous-process manufacturing, aviation, industrial fabrication, construction products, and flexible packaging. He has led multi-site operations and developed high-functioning leadership teams.",
   "Steven’s work has produced measurable results, including shorter order and value-stream cycle times, production schedule attainment at industry-leading levels, significant savings and higher gross margins. He has managed the scaling of several organizations in different industry sectors.",
   "Before founding Lyric Performance Group, Steven held leadership positions in manufacturing companies producing aviation components, machined parts, industrial processing and metal fabrication. He is a U.S. Navy veteran who deployed three times aboard guided-missile cruisers, and that service shaped the operational discipline, accountability, servant leadership, and people-development principles that guide his work today.",
@@ -212,7 +212,7 @@ export const fractional = {
   summary:
     "Experienced operational leadership on a part-time basis to guide strategy, stabilize operations, and strengthen leadership teams.",
   advantage:
-    "Get senior-level leadership, safety and operational expertise exactly when you need it, without the cost and commitment of a full-time hire. Fractional support plugs proven, Navy NCO-grounded leadership directly into your frontline, builds lasting capability in your teams, and scales up or down as your operation evolves.",
+    "Get senior-level leadership, safety and operational expertise exactly when you need it, without the cost and commitment of a full-time hire. Fractional support plugs proven, Navy NCO-grounded leadership directly onto your deckplate, builds lasting capability in your teams, and scales up or down as your operation evolves.",
   does: [
     {
       title: "Guide strategy",
