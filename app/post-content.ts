@@ -33,6 +33,835 @@ export type Post = {
 
 const allPostBodies: Post[] = [
   {
+    slug: "after-action-review",
+    title: "What Is an After Action Review? How to Run One in Ten Minutes",
+    metaTitle: "What Is an After Action Review? A Guide for Supervisors",
+    keyword: "after action review",
+    date: "2026-12-30",
+    excerpt:
+      "An after action review asks four questions so your crew learns from every shift. See how a supervisor can run one in ten minutes.",
+    topic: "Deckplate leadership",
+    image: null,
+    imageAlt: null,
+    minutes: 5,
+    body: [
+      {
+        k: "p",
+        text: "The changeover took ninety minutes. It was planned for forty-five. By the time the line was running again, everyone was too busy catching up to talk about why. Next month the same crew will do the same changeover, and there’s a good chance it will take ninety minutes again.",
+      },
+      {
+        k: "p",
+        text: "Most plants are full of lessons like that. They get learned by one or two people, muttered about at lunch, and lost by Friday. An after action review catches them while they’re fresh. It takes ten minutes, needs no software, and any supervisor can lead one.",
+      },
+      {
+        k: "p",
+        text: "Here’s what an after action review is, the four questions that drive it, how to keep it from turning into a blame session, and how to make sure something changes afterward.",
+      },
+      {
+        k: "h2",
+        text: "What is an after action review?",
+      },
+      {
+        k: "p",
+        text: "An after action review, or AAR, is a short, structured conversation held right after a piece of work. The people who did the work compare what they planned with what happened, work out why the two were different, and agree on what to do next time.",
+      },
+      {
+        k: "p",
+        text: "The method came out of the U.S. Army in the 1970s and has spread well beyond the military since. It works on a plant floor for the same reason it works in the field. The people closest to the job know the most about how it went, and they rarely get asked.",
+      },
+      {
+        k: "p",
+        text: "It helps to be clear about what it isn’t. It isn’t a performance review, because nobody is being rated. It isn’t a formal root cause investigation either. If a serious incident happens, your site’s investigation process takes over. The after action review is for ordinary work, the kind that goes a little right and a little wrong every day.",
+      },
+      {
+        k: "h2",
+        text: "What are the four questions in an after action review?",
+      },
+      {
+        k: "p",
+        text: "Every after action review runs on the same four questions, asked in the same order.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**What did we plan to do?** Start with the target. How long, how many, to what standard? If the crew gives three different answers, you’ve already found your first lesson.",
+          "**What happened?** Facts only. Times, counts, and events, in the order they occurred. Save the opinions for the next question.",
+          "**Why was there a difference?** This is where the learning is. Ask it about the things that went well, too. A job that finished early deserves the same curiosity as one that ran late.",
+          "**What will we do next time?** Pick one or two changes. Put a name and a date on each.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Order matters here. Crews naturally jump from question one to question four, and they end up fixing a problem they haven’t described yet.",
+      },
+      {
+        k: "h2",
+        text: "When should you hold one?",
+      },
+      {
+        k: "p",
+        text: "Right after the work, while people still remember the details. Waiting until the weekly meeting costs you half the information.",
+      },
+      {
+        k: "p",
+        text: "You don’t need one for everything. Good moments include:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "A changeover, start-up, or shutdown",
+          "The end of a rough shift, or an unusually good one",
+          "The first run of a new product or a new fixture",
+          "A job that involved two departments or a contractor",
+          "A near miss, once your site’s own reporting steps are done",
+        ],
+      },
+      {
+        k: "p",
+        text: "Start with one a week. A supervisor who runs a short, useful review every Thursday will build a stronger habit than one who tries to hold them daily and gives up by the second week.",
+      },
+      {
+        k: "h2",
+        text: "How do you run an after action review in ten minutes?",
+      },
+      {
+        k: "p",
+        text: "Keep it tight. The time limit is a feature, because people will show up for something that ends when you said it would.",
+      },
+      {
+        k: "h3",
+        text: "Set it up in one minute",
+      },
+      {
+        k: "p",
+        text: "Gather the people who did the work, at the place they did it. Standing is fine. Say what you’re reviewing and why: “We’re looking at this morning’s changeover so the next one goes better. Nobody’s in trouble.”",
+      },
+      {
+        k: "h3",
+        text: "Spend three minutes on plan versus actual",
+      },
+      {
+        k: "p",
+        text: "Get the target and the facts on a whiteboard or a sheet of paper. Writing it down stops people from arguing about what the number was.",
+      },
+      {
+        k: "h3",
+        text: "Spend four minutes on why",
+      },
+      {
+        k: "p",
+        text: "This is the supervisor’s real job. Ask, then be quiet. Call on the person who hasn’t spoken. If someone says “maintenance was late,” ask what maintenance knew and when they knew it. You’re looking for the gap in the process, not the person standing next to it.",
+      },
+      {
+        k: "h3",
+        text: "Close in two minutes",
+      },
+      {
+        k: "p",
+        text: "Choose the one or two changes worth making. Read them back with names and dates. Then thank people for something specific they said, so they’ll say it again next time.",
+      },
+      {
+        k: "h2",
+        text: "How do you keep an after action review from turning into blame?",
+      },
+      {
+        k: "p",
+        text: "The leader goes first. If a supervisor opens with “I gave you the wrong setup sheet, and that cost us fifteen minutes,” the rest of the crew learns that honesty is safe here. If the supervisor opens with “so who forgot the tooling?”, the review is over, whatever the clock says.",
+      },
+      {
+        k: "p",
+        text: "Three ground rules help:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**Talk about the work, not the worker.** “The tooling wasn’t staged” is useful. “Mike didn’t stage the tooling” makes Mike defend himself.",
+          "**Rank stays outside the circle.** The newest operator’s view counts as much as the lead’s.",
+          "**What’s said gets used to improve the job, not to discipline people.** Break this rule once and you won’t get a second honest review.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Trust like that takes practice. It draws on the same habits we covered in [What Are Supervisory Skills?](/post/supervisory-skills): keeping your word, asking good questions, and giving feedback that’s specific.",
+      },
+      {
+        k: "h2",
+        text: "Why do after action reviews fade out?",
+      },
+      {
+        k: "p",
+        text: "Because nothing changes. A crew will answer four questions honestly about three times. If the same tooling is missing on the fourth changeover, they’ll stop talking, and they’ll be right to.",
+      },
+      {
+        k: "p",
+        text: "So the follow-through matters more than the meeting. Post the agreed change where the crew can see it. Open the next review by reporting on the last one: here’s what we said we’d do, and here’s what got done. If something couldn’t be done, say why.",
+      },
+      {
+        k: "p",
+        text: "It also pays to pass lessons across shifts. What first shift worked out at noon is worth a line in the pass-down at three. Our guide to [shift handover](/post/shift-handover) shows where that fits.",
+      },
+      {
+        k: "h2",
+        text: "Can supervisors learn to lead one?",
+      },
+      {
+        k: "p",
+        text: "Yes, and faster than most leadership skills. The format is easy to remember. The hard part is staying quiet, staying curious, and admitting your own mistakes in front of your crew, and those get easier with repetition.",
+      },
+      {
+        k: "p",
+        text: "That’s why it’s one of the tools in [The Deckplate Leader](/deckplate-leader), our on-site supervisor and team lead training. Participants use it during the program, then again at the Day 30 follow-up, where the group reviews its own first month of leading differently.",
+      },
+      {
+        k: "h2",
+        text: "Start with your next changeover",
+      },
+      {
+        k: "p",
+        text: "You don’t need a rollout plan. Pick one job this week that didn’t go the way you expected, good or bad, and ask the four questions before people walk away.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Hold it right after the work, with the people who did it.",
+          "Go in order: plan, actual, why, next time.",
+          "Leave with one or two changes that have names and dates, and report back on them.",
+        ],
+      },
+      {
+        k: "p",
+        text: "An after action review won’t fix a plant in a day. It will stop you from paying for the same lesson twice. If you want your supervisors leading reviews like this on their own shifts, [request a consultation](/contact) and tell us about your team.",
+      },
+    ],
+  },
+  {
+    slug: "pre-job-briefing",
+    title: "What Is a Pre-Job Briefing? Seven Questions to Ask Before Work Starts",
+    metaTitle: "What Is a Pre-Job Briefing? Seven Questions to Ask",
+    keyword: "pre-job briefing",
+    date: "2026-12-30",
+    excerpt:
+      "A pre-job briefing puts the whole crew on one plan. See seven questions to ask and how better safety communication gets answers.",
+    topic: "Safety",
+    image: null,
+    imageAlt: null,
+    minutes: 5,
+    body: [
+      {
+        k: "p",
+        text: "Nobody holds a meeting about the job they do every day, and they don’t need to. The trouble starts with the other jobs. The pump that gets pulled once a year. The rush order on a machine nobody has run since spring. The contractor working above an active aisle.",
+      },
+      {
+        k: "p",
+        text: "Those jobs feel almost normal, and that’s what makes them risky. Each person has a slightly different picture of what’s about to happen, and nobody finds out until the work is underway. A pre-job briefing puts everyone in the same picture first.",
+      },
+      {
+        k: "p",
+        text: "This article explains what a pre-job briefing is, which jobs need one, seven questions that make it useful, and how to get a quiet crew to speak up. It’s about how leaders communicate. The technical controls for any job come from your own procedures and safety professionals.",
+      },
+      {
+        k: "h2",
+        text: "What is a pre-job briefing?",
+      },
+      {
+        k: "p",
+        text: "A pre-job briefing is a short conversation held just before a task starts, with everyone who will take part in it. The crew agrees on what’s being done, who’s doing which part, what could go wrong, and what would make them stop.",
+      },
+      {
+        k: "p",
+        text: "You may hear it called a pre-work brief, a job brief, or a tailgate talk. The name doesn’t matter much. The timing does. It happens at the job, minutes before the work, because that’s when people can still see the conditions they’re talking about.",
+      },
+      {
+        k: "p",
+        text: "It’s different from the start-of-shift huddle. The huddle covers the whole shift for the whole crew. A pre-job briefing covers one task, for the people doing it.",
+      },
+      {
+        k: "h2",
+        text: "Which jobs need a pre-job briefing?",
+      },
+      {
+        k: "p",
+        text: "Not every job. If you brief everything, the briefings turn into background noise within a month. The better approach is to agree on triggers ahead of time, so nobody has to decide on the spot whether today counts.",
+      },
+      {
+        k: "p",
+        text: "Common triggers include:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Work the crew does rarely, or has never done together",
+          "A change to the usual plan, crew, equipment, or materials",
+          "More than one group in the same area, including contractors",
+          "Restarting after a long stop or a repair",
+          "Anything where one person’s action could put another at risk",
+          "Anyone on the crew saying, “Can we talk this through first?”",
+        ],
+      },
+      {
+        k: "p",
+        text: "That last one belongs on every list. Write your site’s triggers on one card and post it where work gets assigned. When a job matches, the briefing happens. No debate.",
+      },
+      {
+        k: "h2",
+        text: "What questions should a pre-job briefing answer?",
+      },
+      {
+        k: "p",
+        text: "Seven will cover most work. Ask them out loud, and get the answers from the crew instead of giving them.",
+      },
+      {
+        k: "h3",
+        text: "1. What are we doing, and what does done look like?",
+      },
+      {
+        k: "p",
+        text: "One or two sentences. If the crew can’t describe the finished job, they aren’t ready to begin it.",
+      },
+      {
+        k: "h3",
+        text: "2. Who’s doing what?",
+      },
+      {
+        k: "p",
+        text: "Name the person for each part. “Somebody will watch the aisle” means nobody will.",
+      },
+      {
+        k: "h3",
+        text: "3. What’s different today?",
+      },
+      {
+        k: "p",
+        text: "New person, wet floor, borrowed tool, short crew. Familiar jobs go wrong because of the one thing that changed.",
+      },
+      {
+        k: "h3",
+        text: "4. Which steps can’t we take back?",
+      },
+      {
+        k: "p",
+        text: "Every job has a point where a mistake becomes hard to undo. Find it before you reach it, and decide who confirms that you’re ready.",
+      },
+      {
+        k: "h3",
+        text: "5. What could hurt someone, and what’s in place to prevent it?",
+      },
+      {
+        k: "p",
+        text: "Walk through the hazards and the controls your procedure calls for. Check that they’re really there, not only listed.",
+      },
+      {
+        k: "h3",
+        text: "6. What would make us stop?",
+      },
+      {
+        k: "p",
+        text: "Agree on it now. A crew that has already said “if the pressure moves, we stop” will stop. A crew that hasn’t will talk itself into five more minutes.",
+      },
+      {
+        k: "h3",
+        text: "7. Who do we call, and how?",
+      },
+      {
+        k: "p",
+        text: "Know who makes the decision if the plan falls apart, and make sure that person can be reached.",
+      },
+      {
+        k: "h2",
+        text: "How long should it take?",
+      },
+      {
+        k: "p",
+        text: "Five minutes for most jobs, and up to fifteen for a complicated one. If a pre-job briefing runs longer than that, the plan isn’t finished, and planning should happen somewhere else with fewer people standing around.",
+      },
+      {
+        k: "p",
+        text: "The time also depends on where you hold it. Stand close enough to see the job, but far enough from the noise that nobody has to shout. If people can’t hear each other, they’ll nod along to words they missed.",
+      },
+      {
+        k: "p",
+        text: "Shorter than two minutes is a warning sign too. It usually means the supervisor talked and everyone else nodded.",
+      },
+      {
+        k: "h2",
+        text: "How do you get the crew to talk?",
+      },
+      {
+        k: "p",
+        text: "This is where most briefings fail. The supervisor reads a sheet, asks “any questions?”, hears nothing, and says “all right, let’s go.” Silence gets mistaken for agreement.",
+      },
+      {
+        k: "p",
+        text: "Try these changes instead:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**Ask questions that can’t be answered with yes.** “What’s the first thing that could go wrong here?” gets a better answer than “everybody good?”",
+          "**Start with the newest person.** They’ll notice what the veterans stopped seeing, and they won’t be repeating what the lead already said.",
+          "**Have someone brief it back.** Ask one person to describe the plan in their own words. If it doesn’t match yours, you just saved yourself a problem.",
+          "**Thank the person who slows you down.** The first time somebody raises a concern and gets an eye roll, you’ve taught the whole crew to stay quiet.",
+        ],
+      },
+      {
+        k: "p",
+        text: "On a Navy ship, no evolution happens without a brief. It isn’t paperwork. It’s how a group of people with different jobs starts at the same moment with the same plan.",
+      },
+      {
+        k: "h2",
+        text: "What happens after the job?",
+      },
+      {
+        k: "p",
+        text: "Go back to the brief for two minutes. What did we expect, what happened, and what should we do differently next time? Those answers make the next pre-job briefing sharper, and they cost almost nothing while the crew is still standing there.",
+      },
+      {
+        k: "p",
+        text: "If a concern came up that the crew couldn’t settle, it needs an owner and an answer. A short daily meeting between levels is the usual route, and we explained how that works in [What Are Tier Meetings?](/post/tier-meetings) It’s also worth counting how many briefings happened when a trigger said they should. That’s a useful early signal, and there are others in our guide to [leading indicators](/post/leading-indicators).",
+      },
+      {
+        k: "h2",
+        text: "How do you build the habit across a plant?",
+      },
+      {
+        k: "p",
+        text: "Slowly, and from the top. If a manager walks past a job that met a trigger and doesn’t ask about the briefing, the crew notices. If the manager stops and listens to one, they notice that as well.",
+      },
+      {
+        k: "p",
+        text: "In [Deckplate Safety](/deckplate-safety), leads, managers, safety staff, and executives work on this together. The group practices the pre-job briefing, the work, and the review afterward, then writes the site’s own list of brief triggers as part of its Safety Cadence Plan. People follow a list more readily when they helped write it.",
+      },
+      {
+        k: "h2",
+        text: "Put it to work this week",
+      },
+      {
+        k: "p",
+        text: "Choose one upcoming job that isn’t routine. Before it starts, gather the crew at the site and ask the seven questions. Let them do most of the talking.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Brief the unusual jobs, using triggers everyone knows in advance.",
+          "Ask what’s different today and what would make us stop.",
+          "Finish with one person describing the plan back to you.",
+        ],
+      },
+      {
+        k: "p",
+        text: "A good pre-job briefing costs five minutes, and it pays for itself the first time somebody says, “Hold on, that’s not how I understood it.” If you’d like leaders at every level of your plant to run them well, [talk to Steven about on-site training](/contact).",
+      },
+    ],
+  },
+  {
+    slug: "succession-planning",
+    title: "What Is Succession Planning? A Practical Guide for the Plant Floor",
+    metaTitle: "What Is Succession Planning? A Guide for Manufacturers",
+    keyword: "succession planning",
+    date: "2026-12-30",
+    excerpt:
+      "Succession planning on the plant floor starts with routines. Learn to find gaps, use cross-training and prepare the next leads.",
+    topic: "Employee development",
+    image: null,
+    imageAlt: null,
+    minutes: 5,
+    body: [
+      {
+        k: "p",
+        text: "Ask a plant manager who would replace the CEO and you’ll often get a name. Ask who would run line changeovers if the second-shift lead gave notice tomorrow, and you’ll get a long pause.",
+      },
+      {
+        k: "p",
+        text: "That pause is the problem. Succession planning tends to live in a binder about executives, while the jobs that stop production when someone leaves are three levels down. One retirement, one injury, or one good offer from the shop across town, and a routine that ran quietly for ten years is suddenly nobody’s.",
+      },
+      {
+        k: "p",
+        text: "This guide covers what succession planning means on a plant floor, how to find the routines that depend on one person, how to prepare the people who’ll take them over, and what to do when a strong candidate doesn’t want the job.",
+      },
+      {
+        k: "h2",
+        text: "What is succession planning?",
+      },
+      {
+        k: "p",
+        text: "Succession planning is the work of preparing people to take over important roles before those roles are empty. It answers three questions. Which jobs can’t we afford to leave uncovered? Who could step in? And what do they still need to learn?",
+      },
+      {
+        k: "p",
+        text: "It isn’t the same as replacement hiring. Hiring starts when somebody leaves. Succession planning starts long before that, while the person who knows the job is still there to teach it.",
+      },
+      {
+        k: "p",
+        text: "It isn’t a promise, either. Preparing someone for a role doesn’t guarantee they’ll get it. Say so early, and you’ll avoid a hard conversation later.",
+      },
+      {
+        k: "h2",
+        text: "Why does it matter below the executive level?",
+      },
+      {
+        k: "p",
+        text: "Because that’s where the knowledge is thinnest on paper and thickest in people’s heads. A lead who has run the same area for fifteen years knows which supplier’s material runs hot, which machine needs an extra minute, and who to call at 2:00 a.m. Very little of that is written down.",
+      },
+      {
+        k: "p",
+        text: "Smaller manufacturers feel this most. In a plant of sixty people, there may be exactly one person who can schedule overtime, one who can train new hires, and one who can set up the older press. Nobody planned it that way. It just happened, one good employee at a time.",
+      },
+      {
+        k: "p",
+        text: "There’s a cost for the good employee, too. A person who can’t be replaced can’t be promoted, and can’t take a real vacation. Many of them know it.",
+      },
+      {
+        k: "h2",
+        text: "Where should succession planning start?",
+      },
+      {
+        k: "p",
+        text: "Start with routines, not job titles. “Supervisor” is too big to plan around. “Runs the shift start-up” is something you can teach, watch, and check off.",
+      },
+      {
+        k: "p",
+        text: "List the ten or fifteen routines that would hurt most if they stopped. Then rate the best backup for each one, using a scale like this:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**0:** Nobody else can do it.",
+          "**1:** Someone has seen it done, or could do parts of it with help.",
+          "**2:** Someone can do it alone.",
+          "**3:** Someone can do it fully and could teach it to another person.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Any routine with no backup at 2 or higher is a gap. Most plants find more of them than they expected, and usually a few that surprise them.",
+      },
+      {
+        k: "p",
+        text: "We call this a Bench Map. It fits on one page, and it turns succession planning from a yearly discussion into something a manager can work on this month.",
+      },
+      {
+        k: "h2",
+        text: "How do you choose who to develop?",
+      },
+      {
+        k: "p",
+        text: "Technical skill is the obvious filter, and it’s only half of it. The best operator isn’t always the best future lead. Look for people who already do small pieces of the job without being asked:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "They explain things to new hires patiently.",
+          "Coworkers go to them with questions.",
+          "They bring up problems along with an idea for fixing them.",
+          "They keep their word on small things.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Then ask them. This step gets skipped all the time. A manager decides that Dana is next in line, never mentions it, and is shocked when Dana takes another job or says no thanks. A ten-minute career conversation tells you what someone wants, what worries them about the role, and whether the timing is right.",
+      },
+      {
+        k: "h2",
+        text: "How do you prepare someone to take over?",
+      },
+      {
+        k: "p",
+        text: "Not by sending them to a class and hoping. People learn a routine by doing it with support, and then doing it without.",
+      },
+      {
+        k: "h3",
+        text: "Teach one routine at a time",
+      },
+      {
+        k: "p",
+        text: "Pick a gap from your map and give it to one person. Shift start-up is a common first choice, because it happens every day and the results show quickly.",
+      },
+      {
+        k: "h3",
+        text: "Hand over the outcome, not only the task",
+      },
+      {
+        k: "p",
+        text: "“Print the schedule” is an errand. “Make sure every station is covered by a qualified person at 6:00” is a responsibility. The second one makes people think, and it tells you whether they’re ready for more.",
+      },
+      {
+        k: "h3",
+        text: "Agree on the checkpoints",
+      },
+      {
+        k: "p",
+        text: "Decide when you’ll check in and what decisions they can make alone. Then leave the work with them. Taking it back at the first wobble teaches them that you never meant it.",
+      },
+      {
+        k: "h3",
+        text: "Let them run it while you’re there",
+      },
+      {
+        k: "p",
+        text: "Have the backup lead the routine for a week while the usual owner watches. The questions that come up are the ones nobody would have thought to write down.",
+      },
+      {
+        k: "h2",
+        text: "What if a strong candidate doesn’t want to lead?",
+      },
+      {
+        k: "p",
+        text: "Respect it, and find out why. Sometimes the answer is final. Plenty of excellent people want to stay excellent at the job they have, and they can still teach it, which makes them valuable to your bench.",
+      },
+      {
+        k: "p",
+        text: "Sometimes it’s a fixable worry. They’ve watched supervisors get blamed from both directions, or they’ve never been shown how to have a difficult conversation. The most common worry is leading former coworkers. Training helps with that, and so does an honest talk about what the first few months are like. Our article on [supervisory skills](/post/supervisory-skills) is a good thing to hand someone who’s on the fence.",
+      },
+      {
+        k: "h2",
+        text: "How do you keep succession planning alive?",
+      },
+      {
+        k: "p",
+        text: "The usual failure is a neat plan that nobody opens again. Three habits prevent that.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**Give every manager one bench action at a time.** One routine, one person, one date. When it’s done, pick the next.",
+          "**Review the map monthly.** Ask what moved from a 1 to a 2. If nothing did, ask why.",
+          "**Test it.** When the owner takes a week off, let the backup run the routine for real. That’s the only proof that counts.",
+        ],
+      },
+      {
+        k: "p",
+        text: "It should also be part of how managers are judged. If a manager’s results depend entirely on being present, those results are fragile, however good they look this quarter.",
+      },
+      {
+        k: "p",
+        text: "That idea runs through [The Deckplate Manager](/deckplate-manager), our on-site manager training for manufacturers. In the Navy, every petty officer trains their relief, and the program brings that expectation to the plant. Managers build a Bench Map for their own area, hold the career conversations, and leave with a 90-Day Plan that includes at least one bench action. For the wider case for growing your own people, see [Employee Development in Manufacturing](/post/investing-in-employee-development-for-manufacturing-success).",
+      },
+      {
+        k: "h2",
+        text: "Your first step",
+      },
+      {
+        k: "p",
+        text: "Succession planning on a plant floor doesn’t need a thick binder. It needs an honest list and steady follow-up.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "Map routines, not titles, and rate the best backup for each.",
+          "Talk to the people you’re counting on before you count on them.",
+          "Close one gap at a time, and test it while the expert is still around.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Take fifteen minutes today and write down the routines only one person can do. If the list is longer than you’d like, [request a consultation](/contact) and we’ll talk about building your bench.",
+      },
+    ],
+  },
+  {
+    slug: "fractional-coo",
+    title: "What Is a Fractional COO? A Guide for Small Manufacturers",
+    metaTitle: "What Is a Fractional COO? A Guide for Manufacturers",
+    keyword: "fractional COO",
+    date: "2026-12-30",
+    excerpt:
+      "A fractional COO is a part-time operations leader. See what one does in a small plant, when it fits and what to ask first.",
+    topic: "Fractional leadership",
+    image: null,
+    imageAlt: null,
+    minutes: 5,
+    body: [
+      {
+        k: "p",
+        text: "Many small manufacturers reach a point where the owner is also the head of operations, and neither job is getting done well. Mornings go to expediting. Afternoons go to customers. The plan to fix the scheduling problem has been on the whiteboard since last winter.",
+      },
+      {
+        k: "p",
+        text: "Hiring a full-time operations executive would help, but a company with fifty employees may not have a full-time executive’s worth of work or budget. A fractional COO sits in the space between those two choices.",
+      },
+      {
+        k: "p",
+        text: "This guide explains what a fractional COO does, how the role differs from a consultant or an interim leader, the signs that it fits, the signs that it doesn’t, and what to ask before you bring one in.",
+      },
+      {
+        k: "h2",
+        text: "What is a fractional COO?",
+      },
+      {
+        k: "p",
+        text: "A fractional COO is an experienced operations leader who works for your company part time, on an ongoing basis. You get senior judgment for a share of the week or month, instead of a full-time salary and a permanent seat.",
+      },
+      {
+        k: "p",
+        text: "COO stands for chief operating officer, though smaller manufacturers often use other titles for the same work. You’ll see fractional operations executive, fractional director of operations, or part-time operations leader. What matters is the responsibility. This person helps lead the operation. They don’t only comment on it.",
+      },
+      {
+        k: "p",
+        text: "“Ongoing” is the other key word. A fractional leader attends the same meetings every week, learns your people’s names, and is still there in month four when the first plan needs changing.",
+      },
+      {
+        k: "h2",
+        text: "What does a fractional COO do in a plant?",
+      },
+      {
+        k: "p",
+        text: "The work depends on what the business needs, but it tends to fall into three areas.",
+      },
+      {
+        k: "h3",
+        text: "Guide strategy",
+      },
+      {
+        k: "p",
+        text: "Owners usually know where they want to go. What’s missing is the link between that goal and Tuesday’s production schedule. A fractional leader helps the team choose a few priorities, say no to the rest, and turn the plan into work a shift can carry out.",
+      },
+      {
+        k: "h3",
+        text: "Stabilize operations",
+      },
+      {
+        k: "p",
+        text: "This means finding where the plant loses time, safety, or money, then putting a standard and a steady meeting rhythm in place to hold the gains. It’s rarely dramatic. A lot of it is making sure problems raised on Monday have an owner by Tuesday.",
+      },
+      {
+        k: "h3",
+        text: "Strengthen the leadership team",
+      },
+      {
+        k: "p",
+        text: "A good fractional COO makes the leaders you already have better at their jobs. They coach the plant manager through a tough decision, sit in on a supervisor’s huddle, and leave more capability behind than they found.",
+      },
+      {
+        k: "h2",
+        text: "How is a fractional COO different from a consultant or an interim COO?",
+      },
+      {
+        k: "p",
+        text: "The three get mixed up often, and the differences affect what you’re paying for.",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "**A consultant** studies a problem and recommends a solution. The engagement usually has a defined project and an end date. Your team does most of the carrying out.",
+          "**An interim COO** fills an empty chair, normally full time, until you hire a permanent leader.",
+          "**A fractional COO** shares responsibility for running the operation, part time, for as long as it’s useful.",
+        ],
+      },
+      {
+        k: "p",
+        text: "A quick test: if you need an answer, look for a consultant. If you’ve lost a leader, look for an interim. If you’ve never had enough senior operations leadership and can’t justify a full-time hire, fractional is worth a look.",
+      },
+      {
+        k: "h2",
+        text: "When does a small manufacturer need one?",
+      },
+      {
+        k: "p",
+        text: "There’s no revenue figure that settles it. Look at how the place runs. These are common signs:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "The owner is the only person who can settle a dispute between production, quality, and shipping.",
+          "The company has grown, but the way it plans and schedules hasn’t.",
+          "Good supervisors keep bringing the same problems to the same meeting.",
+          "Improvement projects start well and stall after six weeks.",
+          "A strong plant manager is ready for more and has nobody to learn it from.",
+        ],
+      },
+      {
+        k: "p",
+        text: "One of these is a bad month. Three or four, for most of a year, is a leadership gap.",
+      },
+      {
+        k: "h2",
+        text: "When is it the wrong choice?",
+      },
+      {
+        k: "p",
+        text: "It’s fair to ask, because a fractional COO isn’t the answer to everything.",
+      },
+      {
+        k: "p",
+        text: "If the plant is in a crisis that needs someone on site every day, part time won’t be enough. If the real issue is one weak supervisor, train the supervisor. And if the owner isn’t ready to share decisions, no outside leader will change much. They’ll make good suggestions, the suggestions will wait for approval, and everyone will be frustrated by spring.",
+      },
+      {
+        k: "p",
+        text: "There’s also a point where you outgrow the arrangement. When the work fills most of a week, every week, it’s time to consider a full-time hire. A good fractional leader will tell you so.",
+      },
+      {
+        k: "h2",
+        text: "What should you ask before hiring a fractional COO?",
+      },
+      {
+        k: "p",
+        text: "Titles are easy to print on a business card. These questions get past them.",
+      },
+      {
+        k: "ol",
+        items: [
+          "**What plants have you run, and what did you own there?** You want someone who has carried the result, not only advised on it.",
+          "**How will you spend your first thirty days?** Listen for time on the floor and conversations with supervisors, not only reports.",
+          "**What decisions will you make, and which stay with me?** Put the answer in writing before the work begins.",
+          "**How will we know it’s working?** Agree on two or three measures you already track.",
+          "**What will my team be able to do when you leave that they can’t do now?** This may be the most revealing question on the list.",
+        ],
+      },
+      {
+        k: "p",
+        text: "Ask about availability as well. Part time should still mean someone answers the phone when a shift is in trouble.",
+      },
+      {
+        k: "h2",
+        text: "How do you get the most from the arrangement?",
+      },
+      {
+        k: "p",
+        text: "Start by telling your team who this person is and what they’re allowed to decide. A leader who arrives without an introduction spends the first month explaining themselves.",
+      },
+      {
+        k: "p",
+        text: "Then keep the list short. Two or three priorities at a time is plenty for someone who isn’t there every day. Hold a fixed weekly check-in with the owner, and use a daily routine that carries on when they’re not in the building. A set of short [tier meetings](/post/tier-meetings) is one of the best ways to do that, because issues keep moving up and answers keep coming down whoever is on site.",
+      },
+      {
+        k: "p",
+        text: "Finally, don’t leave the deckplate out. Priorities set by a senior leader still have to be carried out by supervisors, shift after shift. Lyric’s [Fractional Executive Services](/fractional-executive-services) can run alongside [The Deckplate System](/deckplate-system), our leadership development program for manufacturers, so the habits supervisors learn in training are backed up by the person leading operations.",
+      },
+      {
+        k: "h2",
+        text: "Is a fractional COO right for your plant?",
+      },
+      {
+        k: "p",
+        text: "If your operation depends on the owner solving every problem, part-time leadership can give you senior help without a full-time commitment. Before you decide, be clear on three things:",
+      },
+      {
+        k: "ul",
+        marked: true,
+        items: [
+          "What you need led, not only what you need fixed",
+          "Which decisions you’re willing to hand over",
+          "What your own team should be able to do by the end",
+        ],
+      },
+      {
+        k: "p",
+        text: "Steven Wieske has worked as a Plant Manager and Director of Operations, with more than 20 years in operations leadership. If you’re weighing up a part-time operations leader for a plant in southeast Wisconsin, [talk to Steven](/contact) about what you’re trying to solve.",
+      },
+    ],
+  },
+  {
     slug: "supervisory-skills",
     title: "What Are Supervisory Skills? Seven Every New Supervisor Needs",
     metaTitle: "What Are Supervisory Skills? A Guide for Manufacturers",

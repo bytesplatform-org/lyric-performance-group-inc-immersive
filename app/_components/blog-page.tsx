@@ -36,7 +36,7 @@ export function BlogPage() {
   );
 }
 
-const topics = ["Deckplate leadership", "Safety", "Efficiency", "Employee development", "Coaching"];
+const topics = ["Deckplate leadership", "Safety", "Efficiency", "Employee development", "Coaching", "Fractional leadership"];
 
 /** The three newest articles as cards dealt one under another as the page arrives. */
 function Stack() {
